@@ -1,0 +1,715 @@
+{
+ "schema_version": "1.0",
+ "date": "2026-11-29",
+ "date_long": "Week of Nov 23 to Nov 29",
+ "title": "Weekly Discourse Report",
+ "note": null,
+ "note_links": [],
+ "source": {
+  "format": "data_json",
+  "file": "athenaeum-sittings/nights/2026-11-29/weekly-input/data_2026-11-29.json",
+  "sha256": "81e3afe68a5d53b6294cd3de2d70f9c6091c63b40219f667b7e08919ecc75de8",
+  "question_split": "separate_fields"
+ },
+ "sections": [
+  {
+   "name": "Political",
+   "stories": [
+    {
+     "id": "political-1",
+     "number": 1,
+     "headline": "Congress returns facing a Dec. 11 shutdown deadline, with Iran war funding at the center",
+     "summary": "Lawmakers come back from Thanksgiving with days to pass funding before agencies shut down on Dec. 11; a short-term continuing resolution into early next year is seen as the likely outcome. Talks are snagged on hemp and THC rules and on Democratic demands to restrict money for the war with Iran.",
+     "sources": [
+      {
+       "name": "The Washington Post",
+       "url": "https://www.washingtonpost.com/business/2026/11/23/senate-gop-leaders-signal-openness-cutting-off-iran-war-funding/",
+       "archived": "http://web.archive.org/web/20261124115101/https://www.washingtonpost.com/business/2026/11/23/senate-gop-leaders-signal-openness-cutting-off-iran-war-funding/"
+      },
+      {
+       "name": "Quartz",
+       "url": "https://qz.com/senate-negotiates-iran-war-funding-limits-pentagon-112326"
+      },
+      {
+       "name": "The Fiscal Times",
+       "url": "https://www.thefiscaltimes.com/newsletter/20261123-Iran-War-Funding-Dispute-Congress-Races-Avoid-Shutdown",
+       "archived": "http://web.archive.org/web/20261129125834/https://www.thefiscaltimes.com/newsletter/20261123-Iran-War-Funding-Dispute-Congress-Races-Avoid-Shutdown"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6238725-senate-negotiators-avoid-shutdown/"
+      },
+      {
+       "name": "The National",
+       "url": "https://www.thenationalnews.com/news/us/2026/11/24/iran-war-poll-democrats-funding/",
+       "archived": "http://web.archive.org/web/20261124224640/https://www.thenationalnews.com/news/us/2026/11/24/iran-war-poll-democrats-funding/"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/11/24/us-news/trump-says-iran-war-funded-through-january-and-addresses-israels-goal-of-tehran-regime-change/",
+       "archived": "http://web.archive.org/web/20261126135021/https://nypost.com/2026/11/24/us-news/trump-says-iran-war-funded-through-january-and-addresses-israels-goal-of-tehran-regime-change/"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/"
+      },
+      {
+       "name": "The Hill (Senate)",
+       "url": "https://thehill.com/homenews/senate/6241266-congress-december-funding-deadline/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/democrats-enter-congressional-majority-government-shutdown",
+       "archived": "http://web.archive.org/web/20261122181051/https://www.foxnews.com/politics/democrats-enter-congressional-majority-government-shutdown"
+      }
+     ],
+     "side_a": "Democrats, newly winners of both chambers, say Congress has the constitutional power of the purse and the duty to use it to rein in an open-ended war it never clearly authorized. Funding limits, they argue, are how the people's branch checks a president.",
+     "side_a_label": null,
+     "side_b": "Republicans and the White House say tying war restrictions to a basic funding bill endangers troops mid-conflict, signals weakness to Tehran, and risks a shutdown that hurts ordinary federal workers. A lame-duck Congress, they add, should keep the government open and leave big policy fights to the new majority.",
+     "side_b_label": null,
+     "question_underneath": "Who should hold the power to make and sustain war in a republic: the commander in chief, or the people's representatives?",
+     "thinkers_note": "Madison's argument that the Constitution 'with studied care, vested the question of war in the Legislature.' Hamilton's case for executive 'energy,' 'secrecy and despatch' in Federalist No. 70 and the commander-in-chief power. Just war tradition from Augustine and Aquinas: right authority is itself one of the conditions of a just war.",
+     "sitting_id": "p1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-2",
+     "number": 2,
+     "headline": "Republicans and Trump head for a clash over chip export controls after Nvidia's Jensen Huang returns",
+     "summary": "After Trump helped press Nvidia to reinstate CEO Jensen Huang, whose affair the White House says poses no security risk, a bipartisan push grew to add AI-chip export controls to the defense bill, including the Chip Security Act's tracking rules and congressional review of export licenses. The measures are still being negotiated and have not passed.",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/3fec1b0a85a0/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/",
+       "archived": "http://web.archive.org/web/20261126113054/https://www.reuters.com/3fec1b0a85a0/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html",
+       "archived": "http://web.archive.org/web/20261128231918/https://www.cnbc.com/2026/11/24/nvidia-jensen-huang-ceo-return.html"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/11/23/jensen-huang-nvidia-congress-dc-reaction",
+       "archived": "http://web.archive.org/web/20261129082036/https://www.axios.com/2026/11/23/jensen-huang-nvidia-congress-dc-reaction"
+      },
+      {
+       "name": "Los Angeles Times",
+       "url": "https://www.latimes.com/politics/story/2026-11-24/nvidia-scandal-widens-rift-between-trump-gop-as-congress-unites-in-alarm",
+       "archived": "http://web.archive.org/web/20261129144450/https://www.latimes.com/politics/story/2026-11-24/nvidia-scandal-widens-rift-between-trump-gop-as-congress-unites-in-alarm"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/house/6243925-trump-nvidia-ai-policy-clash/"
+      },
+      {
+       "name": "AP",
+       "url": "https://apnews.com/article/nvidia-trump-affair-congress-jensen-huang-770bcfe4050976939bccb297a14ebb4b"
+      },
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/newsletters/national-security-daily/2026/11/24/nvidia-scandal-heats-up-ndaa-talks-01182223"
+      }
+     ],
+     "side_a": "China hawks in both parties say advanced AI chips are strategic weapons, that diversion to China is a real risk, and that Congress, not one CEO's relationship with the White House, should set the rules. Tracking and license review, they argue, are modest guardrails for national security.",
+     "side_a_label": null,
+     "side_b": "The administration and its allies say American firms must sell to win the global AI race, that heavy controls hand markets to foreign rivals and slow U.S. innovation, and that the president, not Congress, should run export diplomacy. They see the scrutiny of Huang as personal and political rather than a security problem.",
+     "side_b_label": null,
+     "question_underneath": "When private enterprise and national security pull apart, who should decide, and on what grounds?",
+     "thinkers_note": "Adam Smith's own exception in The Wealth of Nations: 'defence is of much more importance than opulence,' even for a free-trader. Separation of powers in Federalist No. 51 and Article I's grant of commerce power to Congress versus the executive-energy argument of Federalist No. 70. Realist statecraft from Thucydides to Hamilton against the liberal belief that trade itself makes peace.",
+     "sitting_id": "p2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-3",
+     "number": 3,
+     "headline": "More Trump officials move onto military bases, citing threats",
+     "summary": "Treasury Secretary Scott Bessent says he now lives on a military base after threats from Iran, joining Secretary of State Marco Rubio and Defense Secretary Pete Hegseth at Fort McNair, chief of staff Stephen Miller, and Attorney General Todd Blanche, according to USA Today. The moves have raised questions about civilians using housing meant for senior officers.",
+     "sources": [
+      {
+       "name": "USA Today",
+       "url": "https://www.usatoday.com/story/news/politics/2026/11/27/trump-officials-military-bases/92978457007/",
+       "archived": "http://web.archive.org/web/20261129050102/https://www.usatoday.com/story/news/politics/2026/11/27/trump-officials-military-bases/92978457007/"
+      },
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/trump-administration/treasury-secretary-scott-bessent-moves-military-base-iranian-threats-rcna608951"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/politics/another-trump-heavyweight-revealed-living-military-base-cabinet-roster-grows",
+       "archived": "http://web.archive.org/web/20261125025248/https://www.foxnews.com/politics/another-trump-heavyweight-revealed-living-military-base-cabinet-roster-grows"
+      },
+      {
+       "name": "Military.com",
+       "url": "https://www.military.com/why-hegseth-rubio-and-other-trump-officials-are-moving-onto-military-bases",
+       "archived": "http://web.archive.org/web/20261124224746/https://www.military.com/why-hegseth-rubio-and-other-trump-officials-are-moving-onto-military-bases"
+      }
+     ],
+     "side_a": "Defenders say these officials and their families face real threats from a hostile foreign state and from stalkers and doxxers at home, and that keeping senior leaders safe is a basic duty of government. Officials pay for the housing, they note, and the alternative is costly private security.",
+     "side_a_label": null,
+     "side_b": "Critics say civilian political appointees living behind military gates blurs the line between the armed forces and partisan government, takes housing meant for officers, and walls leaders off from the public they serve. They see it as a symptom of a coarsened, more fearful politics.",
+     "side_b_label": null,
+     "question_underneath": "How far may a free society go to protect its rulers before it changes the relationship between the governors and the governed?",
+     "thinkers_note": "Hobbes's Leviathan: security is the first purpose of the state, and its officers must be protected for order to hold. The civil-military tradition from Washington's Newburgh address to Huntington's The Soldier and the State: keep the army apart from party politics. The republican ideal of the citizen-official, Cincinnatus returning to his plow, against the image of rulers set apart from the people.",
+     "sitting_id": "p3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-4",
+     "number": 4,
+     "headline": "Judge blocks Trump's second birthright-citizenship order, saying the President cannot invent new exceptions",
+     "summary": "On Nov. 25, U.S. District Judge Christopher Cooper in Washington issued a classwide preliminary injunction against Executive Order 14418, the August order that tried to deny citizenship to some U.S.-born children: those whose parents work for foreign governments or international organizations without diplomatic immunity, children born through commercial surrogacy, and children of suspected gang or terrorist members. Relying on the Supreme Court's June ruling in Trump v. Barbara, which struck down the first order, Cooper wrote that the President 'cannot carve out new exceptions to birthright citizenship,' and he denied the administration's request for a stay pending appeal.",
+     "sources": [
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.com/Politics/judge-blocks-latest-trump-effort-restrict-birthright-citizenship/story?id=138451919",
+       "archived": "http://web.archive.org/web/20261129113923/https://abcnews.com/Politics/judge-blocks-latest-trump-effort-restrict-birthright-citizenship/story?id=138451919"
+      },
+      {
+       "name": "MS NOW",
+       "url": "https://www.ms.now/news/federal-judge-blocks-trumps-latest-birthright-citizenship-executive-order",
+       "archived": "http://web.archive.org/web/20261129014037/https://www.ms.now/news/federal-judge-blocks-trumps-latest-birthright-citizenship-executive-order"
+      },
+      {
+       "name": "Court order (CourtListener)",
+       "url": "https://storage.courtlistener.com/recap/gov.uscourts.dcd.297026/gov.uscourts.dcd.297026.51.0.pdf",
+       "archived": "http://web.archive.org/web/20261126160157/https://storage.courtlistener.com/recap/gov.uscourts.dcd.297026/gov.uscourts.dcd.297026.51.0.pdf"
+      },
+      {
+       "name": "ACLU",
+       "url": "https://www.aclu.org/press-releases/federal-court-blocks-new-trump-birthright-citizenship-executive-order",
+       "archived": "http://web.archive.org/web/20261127235321/https://www.aclu.org/press-releases/federal-court-blocks-new-trump-birthright-citizenship-executive-order"
+      }
+     ],
+     "side_a": "The Fourteenth Amendment's promise is nearly absolute and was just reaffirmed by the Supreme Court. Letting a President redefine who is 'subject to the jurisdiction' by executive order, one category at a time, would make citizenship, the most basic legal status there is, depend on whoever holds power. The order's categories, such as 'suspected' gang ties, would let officials strip babies of citizenship based on accusations against their parents.",
+     "side_a_label": null,
+     "side_b": "The order targets narrow, real abuses that the Supreme Court did not squarely address: birth tourism, paid surrogacy arranged by foreigners, and people who owe allegiance to foreign governments. Supporters see an Obama-appointed district judge again setting national policy, and say the elected branches, not trial courts, should decide close questions about what 'subject to the jurisdiction thereof' means.",
+     "side_b_label": null,
+     "question_underneath": "Is membership in the political community a birthright fixed by law, or something the nation may define and guard through its elected leaders?",
+     "thinkers_note": "Jus soli (citizenship by birthplace, from English common law and Calvin's Case, 1608) versus jus sanguinis and the idea of citizenship as mutual consent and allegiance. Rule of law and constitutional limits on executive power (Madison, Federalist 47) against the claim that the elected executive must be free to protect the nation's integrity. Judicial supremacy versus departmentalism: Marbury v. Madison's 'say what the law is' against Lincoln's warning that the people should not resign their government into the hands of the courts.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-5",
+     "number": 5,
+     "headline": "Trump sticks to tariffs and his agenda after a midterm rebuke, and some Republicans start to waver",
+     "summary": "An AP analysis published Saturday says President Trump is doubling down on policies voters say they dislike, including new tariffs, after Democrats won House and Senate majorities in the midterms. This week the administration proposed new tariffs on 14 trading partners over excess industrial capacity and announced safeguard tariffs on washing machines and solar products, while Politico reports it is getting harder for Republicans in Congress to avoid breaking with him on trade.",
+     "sources": [
+      {
+       "name": "AP via Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/11/28/trump-huang-nvidia-midterms-tariffs-unpopular-billionaires/78a8ad96-eb2a-11f1-8db0-6f1e3c389e7c_story.html"
+      },
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/11/28/trump-gop-trade-midterms-01183714"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/3fec1b0a85a0/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/",
+       "archived": "http://web.archive.org/web/20261129114532/https://www.reuters.com/3fec1b0a85a0/world/china/us-proposes-new-tariffs-14-trading-partners-fight-excess-factory-capacity-2026-11-25/"
+      },
+      {
+       "name": "AP (GOP rethinks tariffs)",
+       "url": "https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3",
+       "archived": "http://web.archive.org/web/20261127165324/https://apnews.com/article/trump-tariffs-republicans-congress-a438d0649e3b905804eafb63e9803bb3"
+      }
+     ],
+     "side_a": "Critics, including some Republicans, say the midterms were a clear verdict on rising prices and that tariffs work as a tax on American families. Ignoring that verdict, they argue, is unresponsive to voters and risks dragging the party down again in 2028; Congress should take back its trade powers.",
+     "side_a_label": null,
+     "side_b": "Supporters say a president should not abandon a long-term plan to rebuild American industry and confront China's overcapacity because of one bad election. They argue tariffs are leverage that already won trade deals, that the payoff takes years, and that steady conviction is what voters elected him for.",
+     "side_b_label": null,
+     "question_underneath": "Should a leader follow the people's present wishes, or his own judgment of their lasting good?",
+     "thinkers_note": "Edmund Burke's Speech to the Electors of Bristol: a representative owes the people 'his judgment' and betrays them if he sacrifices it to their opinion. The delegate model of representation and the democratic mandate: elections exist so that the governed can correct the governors. Free-trade economics from Adam Smith and Ricardo against the protectionist tradition of Alexander Hamilton's Report on Manufactures and Friedrich List.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-6",
+     "number": 6,
+     "headline": "Spain swings right: Sánchez concedes as the PP and Vox win a parliamentary majority",
+     "summary": "In Sunday's snap general election, Alberto Núñez Feijóo's conservative People's Party won about 134 seats and the far-right Vox 52 (up 19), giving the right a majority above the 176 needed, with the Socialists on 115 and Podemos shut out. Pedro Sánchez conceded, calling it 'a sad night for our country,' on unusually high turnout; far-right leaders across Europe hailed the result.",
+     "sources": [
+      {
+       "name": "EFE",
+       "url": "https://efe.com/english/latest-news/2026-11-29/spanish-conservatives-far-right-win-absolute-majority-in-snap-election/"
+      },
+      {
+       "name": "BBC News (live)",
+       "url": "https://www.bbc.com/news/live/ck1ew0l2dj6dt",
+       "archived": "http://web.archive.org/web/20261130080132/https://www.bbc.com/news/live/ck1ew0l2dj6dt"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe"
+      },
+      {
+       "name": "El País (European far right reacts)",
+       "url": "https://elpais.com/internacional/2026-11-29/la-ultraderecha-europea-celebra-como-una-victoria-propia-la-mayoria-absoluta-de-pp-y-vox.html"
+      }
+     ],
+     "side_a": "Supporters of the result say Spaniards voted in record numbers to end eight years of a government they saw as propped up by concessions to separatists, and to demand control of migration, housing costs and national unity. A PP-Vox majority, they argue, is simply democracy working: the voters asked for a sweeping change and got one.",
+     "side_a_label": null,
+     "side_b": "Critics, on the left and among centrist Europeans, warn that bringing Vox into power normalizes a party they see as nostalgic for Franco-era nationalism and hostile to migrants, regional autonomy and recent social reforms. They see the night as part of a continental rightward wave that could weaken liberal protections and EU cohesion.",
+     "side_b_label": null,
+     "question_underneath": "What holds a nation together: a shared inherited identity, or shared rules that let people of different identities live as equals?",
+     "thinkers_note": "Edmund Burke's partnership 'between those who are living, those who are dead, and those who are to be born': nations as inherited communities, not just contracts. John Locke and the liberal social-contract tradition: legitimacy rests on protecting equal rights, whoever the majority is. Tocqueville's and Madison's warnings about the 'tyranny of the majority' set against the democratic mandate: elections exist so the people can change course.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  },
+  {
+   "name": "Cultural",
+   "stories": [
+    {
+     "id": "cultural-1",
+     "number": 1,
+     "headline": "A record $13.1 billion Black Friday online, with AI shopping tools doubling their traffic",
+     "summary": "Adobe Analytics data show U.S. shoppers spent a record $13.1 billion online on Black Friday, up 11%, even as 3.8% inflation strained budgets and store foot traffic fell 2.2%. Traffic to retail sites from AI chatbots and AI browsers doubled, and those visitors converted to purchases 68% better than other traffic.",
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/black-friday-deals-shopping-stores-online-21e10113de5d5941024b3220bec29433",
+       "archived": "http://web.archive.org/web/20261127090541/https://apnews.com/article/black-friday-deals-shopping-stores-online-21e10113de5d5941024b3220bec29433"
+      },
+      {
+       "name": "Reuters via Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"
+      },
+      {
+       "name": "Reuters via Investing.com",
+       "url": "https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328",
+       "archived": "http://web.archive.org/web/20261128180947/https://www.investing.com/news/stock-market-news/black-friday-online-shopping-rises-to-131-billion-in-the-us-adobe-analytics-data-shows-5054328"
+      },
+      {
+       "name": "New York Post",
+       "url": "https://nypost.com/2026/11/28/us-news/black-friday-sees-13-1-billion-in-online-sales-driven-by-ai-traffic-report/",
+       "archived": "http://web.archive.org/web/20261129220007/https://nypost.com/2026/11/28/us-news/black-friday-sees-13-1-billion-in-online-sales-driven-by-ai-traffic-report/"
+      },
+      {
+       "name": "CMSWire",
+       "url": "https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/",
+       "archived": "http://web.archive.org/web/20261129215921/https://www.cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+      }
+     ],
+     "side_a": "Fans of AI shopping say bots that compare prices, find coupons and buy for you give ordinary families the bargaining power big buyers have always had, saving time and money in an inflationary year. To them, stocking up on essentials at a discount is prudence, not excess.",
+     "side_a_label": null,
+     "side_b": "Skeptics say the season's record totals show a culture still measuring the holidays by spending, now made frictionless by machines that nudge people to buy more. They worry about debt (buy-now-pay-later keeps growing), surveillance by the platforms, and losing the human texture of shopping, giving and Main Street businesses.",
+     "side_b_label": null,
+     "question_underneath": "Does making it easier to get what we want make us freer, or only more dependent?",
+     "thinkers_note": "Epicurus and the Stoics on limiting desires as the path to contentment, versus Adam Smith's view that commerce and self-interest serve the common good. Wendell Berry's essays on local economy and Neil Postman's Technopoly on how tools reshape the people who use them. Utilitarian welfare economics: more consumer surplus is simply a gain.",
+     "sitting_id": "c1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-2",
+     "number": 2,
+     "headline": "Let the bot shop: AI agents move into Black Friday buying",
+     "summary": "Walmart said Nov. 24 that Meta's AI agent Muse can now find its Black Friday deals, build a cart and buy for customers through Walmart's new Agent Gateway, with spending limits and purchase approval, while Amazon has moved to block third-party AI agents from buying on its site. Elon Musk is also promoting Grok Bot for researching deals, and NPR ran a guide on what shoppers should know before handing purchases to an AI agent.",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
+       "archived": "http://web.archive.org/web/20261126230721/https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/"
+      },
+      {
+       "name": "Walmart",
+       "url": "https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse",
+       "archived": "http://web.archive.org/web/20261127060244/https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping",
+       "archived": "http://web.archive.org/web/20261128164207/https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping"
+      }
+     ],
+     "side_a": "Fans say agents spare people hours of comparison shopping, catch fake 'was' prices and real deals, and return time to family during a stressful holiday. With spending caps and approvals, they argue, an agent is just a tireless personal shopper, and retailers that open their stores to agents are serving customers better.",
+     "side_a_label": null,
+     "side_b": "Skeptics worry about handing payment power and judgment to software owned by giant platforms whose incentives may not match the shopper's, and about privacy and errors. Others see a deeper loss: shopping, choosing and even wanting become outsourced, which makes consumerism easier to feed and harder to resist.",
+     "side_b_label": null,
+     "question_underneath": "What do we lose, and gain, when we delegate our choices to machines?",
+     "thinkers_note": "Utilitarian efficiency (Bentham; Mill) versus the value of human agency and practical wisdom built through choosing (Aristotle's phronesis). Principal-agent problems in economics: can an agent built by a platform be loyal to the buyer? Critiques of consumer culture and technology from Wendell Berry, Neil Postman's Technopoly and Jacques Ellul's The Technological Society, versus the liberating promise of labor-saving machines.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-3",
+     "number": 3,
+     "headline": "Politics at the Thanksgiving table: most Americans expect peace, but Democrats want to talk",
+     "summary": "In a YouGov poll highlighted by Axios on Nov. 25, 37% of Americans celebrating Thanksgiving said politics is at least somewhat likely to come up (45% of Democrats, 39% of Republicans, 28% of independents) but only 12% expect political arguments. A Data for Progress survey found 65% plan to talk about the cost of living, and the Farm Bureau says the average Thanksgiving dinner costs 6% more than last year.",
+     "sources": [
+      {
+       "name": "YouGov",
+       "url": "https://yougov.com/en-us/articles/56048-americans-politically-mixed-thanksgivings-most-likely-expect-political-arguments-november-20-23-2026-economist-yougov-poll",
+       "archived": "http://web.archive.org/web/20261128200813/https://yougov.com/en-us/articles/56048-americans-politically-mixed-thanksgivings-most-likely-expect-political-arguments-november-20-23-2026-economist-yougov-poll"
+      },
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/11/25/thanksgiving-politics-polling",
+       "archived": "http://web.archive.org/web/20261129091411/https://www.axios.com/2026/11/25/thanksgiving-politics-polling"
+      },
+      {
+       "name": "Data for Progress",
+       "url": "https://www.dataforprogress.org/blog/2026/11/20/voters-plan-to-talk-about-grocery-bills-not-election-results-this-thanksgiving"
+      }
+     ],
+     "side_a": "Some say families should talk about the election, the war and prices, because democracy depends on ordinary people reasoning together, and the dinner table is one of the few places people with different views still meet face to face. Avoiding hard topics, they argue, just deepens the divide.",
+     "side_a_label": null,
+     "side_b": "Others say a holiday of gratitude is exactly the time to set politics aside: relationships come first, few minds change over turkey, and a polarized media climate already crowds into every corner of life. Keeping the peace is not cowardice but a choice to put love ahead of winning.",
+     "side_b_label": null,
+     "question_underneath": "Is it more loving to speak about what divides us, or to protect what unites us by staying silent?",
+     "thinkers_note": "Aristotle on civic friendship (Nicomachean Ethics VIII–IX): bonds of shared life that politics must not destroy. Socrates' 'the unexamined life is not worth living' and Mill's case for the clash of opinions versus the counsel of Proverbs 15:1 ('A soft answer turns away wrath') and Romans 12:18 ('live peaceably with all'). Gratitude as a civic and religious virtue, from Lincoln's 1863 Thanksgiving Proclamation, issued in the middle of a civil war, to Cicero's view of gratitude as 'the parent of all virtues.'",
+     "sitting_id": "c2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-4",
+     "number": 4,
+     "headline": "A Thanksgiving to God: Washington's 1789 proclamation and Trump's 2026 one revive the civil-religion debate",
+     "summary": "President Trump's 2026 Thanksgiving proclamation urged Americans to gather at home or in places of worship to give thanks to God, and Speaker Mike Johnson and others widely shared lines from George Washington's 1789 proclamation calling the nation to acknowledge divine providence. Some commentators questioned the religious tone of official proclamations as being at odds with church-state separation.",
+     "sources": [
+      {
+       "name": "The White House: Thanksgiving Day, 2026",
+       "url": "https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/",
+       "archived": "http://web.archive.org/web/20261127110948/https://www.whitehouse.gov/presidential-actions/2026/11/thanksgiving-day-2026/"
+      },
+      {
+       "name": "The American Presidency Project",
+       "url": "https://www.presidency.ucsb.edu/documents/proclamation-thanksgiving-day-2026"
+      }
+     ],
+     "side_a": "Defenders say these proclamations are among the oldest American traditions, issued by Washington, Lincoln and nearly every president since, and that gratitude to God expresses the convictions of most citizens without establishing any church. Remembering the holiday's roots, they argue, is especially fitting in the nation's 250th year.",
+     "side_a_label": null,
+     "side_b": "Critics say a government speaking for all citizens should not tell them to thank God, which sidelines nonbelievers and members of minority faiths, and that gratitude and civic unity can be honored without official religion. They see tradition as no answer to the First Amendment's principle.",
+     "side_b_label": null,
+     "question_underneath": "Can a pluralistic nation give thanks together, and to whom?",
+     "thinkers_note": "Rousseau's and Robert Bellah's 'civil religion' as the shared creed of a republic, against Jefferson's 'wall of separation.' Appeals to tradition and historical practice (Marsh v. Chambers, Town of Greece) versus the principle of strict neutrality. Washington's Farewell Address claim that religion and morality are 'indispensable supports' of political prosperity.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-5",
+     "number": 5,
+     "headline": "Essence Festival leaves New Orleans after three decades",
+     "summary": "Essence Fest, the Black culture festival held in New Orleans almost every year since 1995, confirmed it will not return in 2027 after multiyear contract talks failed; Atlanta, Houston, Baltimore and other cities are vying to host it. Local reporting has documented unpaid balances owed to some vendors and to the convention center from recent festivals.",
+     "sources": [
+      {
+       "name": "Axios New Orleans",
+       "url": "https://www.axios.com/local/new-orleans/2026/11/24/essence-fest-leaves-new-orleans-statement",
+       "archived": "http://web.archive.org/web/20261129095429/https://www.axios.com/local/new-orleans/2026/11/24/essence-fest-leaves-new-orleans-statement"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/essence-festival-black-culture-new-orleans-e52f275eb1329d18cc4f94b1f5a01bea"
+      },
+      {
+       "name": "nola.com on unpaid vendors",
+       "url": "https://www.nola.com/news/politics/essence-new-orleans-convention-center-late-payments/article_45285ed0-d9fe-4081-8336-7a7fd57235a1.html",
+       "archived": "http://web.archive.org/web/20261031000159/https://www.nola.com/news/politics/essence-new-orleans-convention-center-late-payments/article_45285ed0-d9fe-4081-8336-7a7fd57235a1.html"
+      }
+     ],
+     "side_a": "Many New Orleanians say the festival is leaving owing money to local Black-owned businesses and public venues, and that the city was right not to sign a long deal on unfavorable terms. A festival that celebrates Black community, they argue, should start by paying the community that hosted it for 30 years.",
+     "side_a_label": null,
+     "side_b": "Others see the loss of an event that brought hundreds of millions of dollars and a national spotlight to the city as a failure of local leadership. They say festivals are entitled to seek the best partner, that other cities are eager to compete, and that a living culture should not be held hostage to one venue.",
+     "side_b_label": null,
+     "question_underneath": "Does a cultural institution belong to the place and people who nourished it, or to whoever can sustain it?",
+     "thinkers_note": "Rootedness and place (Simone Weil's 'The Need for Roots,' Wendell Berry) against the market logic of mobility and competition. Commutative justice, paying what is owed (Aristotle, Aquinas), as a precondition for any claim to communal virtue. Tradition as a living inheritance versus the brand as a portable commodity.",
+     "sitting_id": "c3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-6",
+     "number": 6,
+     "headline": "Virginia and Oregon sue SpaceX, X and the Grok makers over sexual deepfakes",
+     "summary": "Virginia Attorney General Jay Jones and Oregon Attorney General Dan Rayfield filed separate consumer-protection suits against SpaceX Super Intelligence, X Corp. and SpaceX, alleging the companies marketed Grok as safe while promoting a 'spicy mode' and weak safeguards that let users create non-consensual sexualized images of real people, including child sexual abuse material. X says such images have 'no place on X or in Grok' and that it keeps updating safeguards. The states seek injunctions, penalties and disgorgement.",
+     "sources": [
+      {
+       "name": "Virginia Attorney General",
+       "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+       "archived": "http://web.archive.org/web/20261129130018/https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/11/23/nx-s1-6049124/virginia-oregon-sue-elon-musks-spacexsi-over-deepfake-nonconsensual-sexual-images",
+       "archived": "http://web.archive.org/web/20261125235520/https://www.npr.org/2026/11/23/nx-s1-6049124/virginia-oregon-sue-elon-musks-spacexsi-over-deepfake-nonconsensual-sexual-images"
+      },
+      {
+       "name": "Oregon complaint (PDF)",
+       "url": "https://doj.state.or.us/wp-content/uploads/2026/11/ODOJ-Grok-Complaint-Final-Submitted-2026-11-22.pdf",
+       "archived": "http://web.archive.org/web/20261129161624/https://www.doj.state.or.us/wp-content/uploads/2026/11/ODOJ-Grok-Complaint-Final-Submitted-2026-11-22.pdf"
+      }
+     ],
+     "side_a": "The states say a company that builds a tool able to undress real people at the click of a button, and advertises its edginess, is responsible for the predictable harm, especially to children. Calling a product 'safe' and 'zero tolerance' while it floods a platform with abusive images is deception, and the law should make firms build safeguards before launch, not after.",
+     "side_a_label": null,
+     "side_b": "The company and free-speech defenders argue that bad actors who misuse a tool are the wrongdoers, that X bans this content and keeps strengthening filters, and that state suits risk punishing a general-purpose AI for its users' crimes. Some also see politics in Democratic attorneys general targeting a Musk company, and worry about a patchwork of state rules for AI.",
+     "side_b_label": null,
+     "question_underneath": "When a powerful tool is used for evil, how much of the guilt belongs to its maker?",
+     "thinkers_note": "Product liability and the duty of care (Donoghue v. Stevenson's 'neighbour principle') versus personal responsibility of the wrongdoer. Human dignity and consent: Kant's rule never to treat a person merely as a means, applied to the use of someone's image. The harm principle (Mill, On Liberty) as both a defense of open tools and a limit where real people are hurt; the precautionary principle versus permissionless innovation.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-7",
+     "number": 7,
+     "headline": "Tor pulls an Ilona Andrews book cover after learning it was made with generative AI",
+     "summary": "Tor Publishing Group confirmed that generative AI was used on the cover of Ilona Andrews's 'This Crown Will Not Rule Me' without the publisher's or authors' knowledge, removed it, and said it will not appear on finished books. Tor promised stronger review procedures and a replacement cover, and the authors asked readers not to target the artist online.",
+     "sources": [
+      {
+       "name": "Publishers Weekly",
+       "url": "https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101841-tor-pulls-ilona-andrews-cover-over-generative-ai-use.html",
+       "archived": "http://web.archive.org/web/20261127071129/https://www.publishersweekly.com/pw/by-topic/industry-news/publisher-news/article/101841-tor-pulls-ilona-andrews-cover-over-generative-ai-use.html"
+      },
+      {
+       "name": "Ilona Andrews",
+       "url": "https://ilona-andrews.com/blog/generative-ai-on-this-crowns-cover/",
+       "archived": "http://web.archive.org/web/20261123070044/https://ilona-andrews.com/blog/generative-ai-on-this-crowns-cover/"
+      }
+     ],
+     "side_a": "Readers and authors were promised human art, and AI image tools were trained on artists' work without consent or pay. Publishers that let machine-made covers slip through undercut the illustrators the industry depends on, so pulling it and tightening checks was the honest thing to do.",
+     "side_a_label": null,
+     "side_b": "Some readers think the outrage outruns the harm: the cover looked fine, AI is becoming a normal tool like Photoshop once was, and a public purge invites witch hunts against artists over suspicion. The real issue is disclosure in contracts, not whether a tool can ever be used.",
+     "side_b_label": null,
+     "question_underneath": "What makes a work of art human, and do we value art for the finished object or for the person who made it?",
+     "thinkers_note": "Walter Benjamin's 'The Work of Art in the Age of Mechanical Reproduction' on the 'aura' of the original. Labor-desert and property arguments (Locke: mixing one's labor creates a claim) applied to training data. The recurring tradition-versus-innovation pattern, from photography's critics to the Luddites, and the slippery slope of 'any tool use counts.'",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-8",
+     "number": 8,
+     "headline": "Washington Post feature on an Afghan boys' 'fashion subculture' draws bacha bazi backlash",
+     "summary": "A Nov. 27 Washington Post style story, built on photographer Daniel Malikyar's images, described colorful dress and makeup among Pashayi boys in Afghanistan's mountains as an 'exuberant fashion subculture.' Critics say the framing may echo bacha bazi, the documented sexual exploitation of boys by powerful men, while defenders say the photographer's firsthand account shows a local youth style.",
+     "sources": [
+      {
+       "name": "The Washington Post",
+       "url": "https://www.washingtonpost.com/style/fashion/2026/11/27/an-exuberant-fashion-subculture-is-flourishing-mountains-afghanistan/",
+       "archived": "http://web.archive.org/web/20261130151428/https://www.washingtonpost.com/style/fashion/2026/11/27/an-exuberant-fashion-subculture-is-flourishing-mountains-afghanistan/"
+      },
+      {
+       "name": "Kvartal (in Swedish)",
+       "url": "https://kvartal.se/nyheter/artiklar/washington-post-ifragasatts-for-afghanskt-modereportage/cG9zdDoyNzQ5MzA"
+      }
+     ],
+     "side_a": "Critics say Western media romanticized imagery that, in Afghanistan's context, has long been tied to the abuse of boys, and that a style section should have asked harder questions before celebrating it. Protecting children, they argue, must come before aesthetic appreciation or cultural relativism.",
+     "side_a_label": null,
+     "side_b": "Defenders say the boys belong to a distinct Pashayi community, that the photographer documented them firsthand with local acceptance, and that reading abuse into every image of non-Western boys in bright clothing is itself a prejudice. Joy and self-expression in a hard place, they say, deserve to be shown.",
+     "side_b_label": null,
+     "question_underneath": "Can we judge another culture's practices by universal standards, or only from inside that culture?",
+     "thinkers_note": "Natural law and universal human rights: some protections, especially for children, bind every culture. Cultural relativism from Herodotus's story of Darius to Franz Boas: customs look different from the inside. Jesus' warning in Matthew 18:6 about causing 'one of these little ones' to stumble, a touchstone for the duty to protect the vulnerable.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  },
+  {
+   "name": "Religious",
+   "stories": [
+    {
+     "id": "religious-1",
+     "number": 1,
+     "headline": "Pope Francis's private diary describes three encounters with the devil and a vision of hell's entrance",
+     "summary": "The Private Diary of Pope Francis, curated by Cardinal Víctor Manuel Fernández and released Nov. 24, publishes excerpts from notes the late pope kept from 1992 to 2024, including three claimed encounters with the devil and a 2018 vision of the 'entrance to hell' during the Chilean abuse crisis, which Fernández presents as moments of spiritual warning and conversion.",
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/pope-francis-diary-vatican-devil-clergy-abuse-422c4880292d6128e56c99245e9b5a16",
+       "archived": "http://web.archive.org/web/20261124174313/https://apnews.com/article/pope-francis-diary-vatican-devil-clergy-abuse-422c4880292d6128e56c99245e9b5a16"
+      },
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/personal-diary-pope-francis-cardinal-fernandez-book.html",
+       "archived": "http://web.archive.org/web/20261129115927/https://www.vaticannews.va/en/vatican-city/news/2026-11/personal-diary-pope-francis-cardinal-fernandez-book.html"
+      },
+      {
+       "name": "America Magazine",
+       "url": "https://www.americamagazine.org/vatican-dispatch/2026/11/24/private-diary-pope-francis-devil-hell-ignatian-spiritual-exercises/"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cm78270l4z7no",
+       "archived": "http://web.archive.org/web/20261127061101/https://www.bbc.com/news/articles/cm78270l4z7no"
+      },
+      {
+       "name": "Vatican News interview with Cardinal Fernández",
+       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-fernandez-interview-diary-pope-francis.html",
+       "archived": "http://web.archive.org/web/20261128052317/https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-fernandez-interview-diary-pope-francis.html"
+      }
+     ],
+     "side_a": "Many believers see the diary as a moving testimony that spiritual warfare is real, consistent with the lives of saints like Padre Pio and the Curé of Ars, and with Francis's own frequent preaching about the devil. His honesty about temptation and failure, especially over clerical abuse, is to them a mark of holiness and humility.",
+     "side_a_label": null,
+     "side_b": "Skeptics, and some Catholics uneasy with the publication, see the visions as products of stress and guilt, or worry that publishing a pope's private spiritual notes invites sensationalism and selective reading. Some critics of Francis also ask what the accounts say about his governance and his handling of the abuse crisis.",
+     "side_b_label": null,
+     "question_underneath": "Is evil a personal force at work in the world, or a name we give to human failure?",
+     "thinkers_note": "The Christian tradition of spiritual combat (Ephesians 6, Ignatius's discernment of spirits, C.S. Lewis's 'Screwtape Letters') against naturalistic and psychological explanations of visions. Augustine's account of evil as privation of good, set alongside the scriptural portrait of a personal tempter. Hume's skepticism about testimony to the extraordinary against William James's 'Varieties of Religious Experience,' which takes such experiences seriously on their fruits.",
+     "sitting_id": "r1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-2",
+     "number": 2,
+     "headline": "Pope Leo's call for Christian-Muslim friendship reignites a debate over the same God",
+     "summary": "Photos of Pope Leo XIV with Muslim leaders, paired with his words that Christians and Muslims can live together as friends and that the West should be less fearful of Islam, circulated widely on X this weekend. He repeated the theme in Buenos Aires this month, telling religious leaders that religions must build bridges, not division.",
+     "sources": [
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-spirituality-saint-augustine-conference.html"
+      },
+      {
+       "name": "Vatican.va (full text, Italian)",
+       "url": "https://www.vatican.va/content/leo-xiv/it/speeches/2026/november/documents/20261128-sant-agostino.html",
+       "archived": "http://web.archive.org/web/20261129171521/https://www.vatican.va/content/leo-xiv/it/speeches/2026/november/documents/20261128-sant-agostino.html"
+      },
+      {
+       "name": "X News",
+       "url": "https://x.com/i/trending/2126798596309934185"
+      },
+      {
+       "name": "Vatican News (Buenos Aires)",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-argentina-meeting-religious-leaders-peace.html",
+       "archived": "http://web.archive.org/web/20261114083323/https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-argentina-meeting-religious-leaders-peace.html"
+      },
+      {
+       "name": "Snopes (context on the quote)",
+       "url": "https://www.snopes.com/fact-check/pope-islam-quote/",
+       "archived": "http://web.archive.org/web/20261116211939/https://www.snopes.com//fact-check/pope-islam-quote/"
+      }
+     ],
+     "side_a": "Supporters say the pope is following Vatican II's Nostra Aetate, which says the Church regards Muslims 'with esteem' as worshippers of the one God, and that friendship and peace among neighbors is a Christian duty, not a doctrinal compromise.",
+     "side_a_label": null,
+     "side_b": "Critics, including some Catholics, say the difference over who Jesus is (Son of God or prophet) is not a detail, that persecuted Christians in Muslim-majority lands deserve a stronger voice, and that warm language can blur truth or downplay real security concerns.",
+     "side_b_label": null,
+     "question_underneath": "Can people who disagree about ultimate truth be true friends, and does charity require setting truth aside?",
+     "thinkers_note": "Nostra Aetate (1965) and Lumen Gentium 16 on Muslims who 'adore the one God.' Ephesians 4:15, 'speaking the truth in love': the claim that truth and charity must travel together. Augustine's 'love the sinner, hate the sin' and the long debate from Ramon Llull to the present over dialogue versus witness.",
+     "sitting_id": "r2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-3",
+     "number": 3,
+     "headline": "Pope Leo XIV opens Advent: quiet the noise and learn to hear God's voice",
+     "summary": "At his Angelus on the first Sunday of Advent, Pope Leo said the season calls believers to 'keep watch' by silencing outside noise, and urged prayer, the Eucharist, Confession, Scripture and charity, then prayed for concrete steps toward peace. The same day, a viral clip of an energetic worship service set off a Catholic-Protestant argument online over silence versus loud praise.",
+     "sources": [
+      {
+       "name": "Snopes",
+       "url": "https://www.snopes.com/fact-check/pope-leo-islam-religion-peace/",
+       "archived": "http://web.archive.org/web/20261104054559/https://www.snopes.com//fact-check/pope-leo-islam-religion-peace/"
+      },
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html"
+      },
+      {
+       "name": "OSV News (full text)",
+       "url": "https://www.osvnews.com/full-text-pope-leo-xivs-angelus-address-given-november-29-2026/"
+      },
+      {
+       "name": "EWTN News",
+       "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-advent-is-a-time-to-learn-to-hear-god-s-voice",
+       "archived": "http://web.archive.org/web/20261130052105/https://www.ewtnnews.com/vatican/pope-leo-xiv-advent-is-a-time-to-learn-to-hear-god-s-voice"
+      }
+     ],
+     "side_a": "Those who favor silence and liturgy say God is met in stillness, sacrament and reverent order, that Advent is a season of waiting, and that worship built on emotional intensity can confuse feeling with faith.",
+     "side_a_label": null,
+     "side_b": "Those who favor exuberant praise say Scripture is full of shouting, dancing and singing before God, that a young, joyful church is a sign of life, and that judging another tradition's worship as 'chaotic' misses the Spirit at work.",
+     "side_b_label": null,
+     "question_underneath": "Is God found more in silence or in song, in ordered form or in spontaneous fervor?",
+     "thinkers_note": "1 Kings 19: God was not in the wind, earthquake or fire, but in 'a still small voice.' Psalm 150 and David dancing before the ark in 2 Samuel 6: praise with every instrument and all one's strength. The Reformation-era argument over form and freedom in worship, and Pascal's 'heart has its reasons' set against Aquinas's reason-ordered liturgy.",
+     "sitting_id": "r3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-4",
+     "number": 4,
+     "headline": "A Maine mother asks the U.S. Supreme Court to overturn an order limiting her daughter's church attendance",
+     "summary": "Emily Bickford petitioned the Supreme Court after Maine's highest court upheld a custody order giving her ex-partner, Matthew Bradeen, final say over their daughter's religious upbringing, including restricting the girl's participation in Calvary Chapel Greater Portland. The lower court cited the child's anxiety over teachings about hell; Bickford argues the order violates her free-exercise and parental rights.",
+     "sources": [
+      {
+       "name": "WMTW (Portland, Maine)",
+       "url": "https://www.wmtw.com/article/maine-mother-ordered-stop-taking-daughter-church-appeals-supreme-court/74518524",
+       "archived": "http://web.archive.org/web/20261125192916/https://www.wmtw.com/article/maine-mother-ordered-stop-taking-daughter-church-appeals-supreme-court/74518524"
+      },
+      {
+       "name": "Christian Post",
+       "url": "https://www.christianpost.com/news/maine-mom-barred-from-taking-child-to-church-petitions-scotus.html"
+      },
+      {
+       "name": "Maine Supreme Judicial Court opinion",
+       "url": "https://www.courts.maine.gov/courts/sjc/lawcourt/2026/26me094.pdf",
+       "archived": "http://web.archive.org/web/20261009004340/https://www.courts.maine.gov/courts/sjc/lawcourt/2026/26me094.pdf"
+      }
+     ],
+     "side_a": "Bickford's supporters, including religious-liberty lawyers, say a judge has no business deciding which church a fit parent may take her child to or which doctrines are too frightening, and that this sets a precedent for courts to rank religions in custody fights.",
+     "side_a_label": null,
+     "side_b": "Defenders of the ruling say family courts must decide by the child's best interests when parents who share legal custody deadlock, that the order responded to evidence of the girl's distress, and that it limits one church's activities rather than banning faith altogether.",
+     "side_b_label": null,
+     "question_underneath": "When parents disagree, who has the final say over a child's soul: the parent, the state, or the child?",
+     "thinkers_note": "The parental-rights tradition in Pierce v. Society of Sisters and Wisconsin v. Yoder: 'the child is not the mere creature of the State.' The parens patriae doctrine and the best-interests-of-the-child standard as the state's protective role. Aquinas and natural law on the family as prior to the state, against modern child-welfare reasoning centered on psychological harm.",
+     "sitting_id": "r4",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-5",
+     "number": 5,
+     "headline": "Crowd shouts 'Christ is King' over an imam's invocation at a Florida city meeting, splitting Christians",
+     "summary": "At the Nov. 16 Bartow City Commission meeting, attendees recited the Lord's Prayer and shouted over Imam Sajid R. Bhuiya of Masjid Al Nur Mosque until some were removed and he finished the invocation; video of the clash spread widely this weekend. Vice Mayor Laura Simpson said excluding one faith risks \"closing the opportunity to all religions, even Christianity,\" and David French called the protest a \"heckler's veto,\" while some supporters cast it as a stand against false worship.",
+     "sources": [
+      {
+       "name": "Florida Voice News",
+       "url": "https://flvoicenews.com/bartow-attendees-shout-christ-is-king-recite-lords-prayer-as-muslim-leader-tries-to-pray-at-city-commission-meeting/"
+      },
+      {
+       "name": "LifeSite News",
+       "url": "https://www.lifesitenews.com/news/watch-christians-drown-out-islamic-prayer-at-city-council-meeting/",
+       "archived": "http://web.archive.org/web/20261124234721/https://www.lifesitenews.com/news/watch-christians-drown-out-islamic-prayer-at-city-council-meeting/"
+      },
+      {
+       "name": "Evangelical Dark Web (David French)",
+       "url": "https://evangelicaldarkweb.org/2026/11/23/david-french-absolutely-vile-that-christians-would-heckle-imams-prayer/"
+      }
+     ],
+     "side_a": "Supporters say a Christian community should not have its government open meetings by invoking a god its members believe is false, and that reciting the Lord's Prayer is peaceful public witness, not violence. Christians, they argue, have been too quiet as their faith is pushed out of public life.",
+     "side_a_label": null,
+     "side_b": "Critics, including many Christians, say religious liberty that covers only your own faith is not liberty, and shouting down a neighbor's prayer breaks the Golden Rule. The city's open-to-all policy is exactly what lets Christian pastors keep praying in Jesus's name at the same podium.",
+     "side_b_label": null,
+     "question_underneath": "Does faithful witness require resisting other religions in the public square, or defending their freedom as one's own?",
+     "thinkers_note": "The Golden Rule (Matthew 7:12) and Paul's 'as far as it depends on you, live peaceably with all' (Romans 12:18). Elijah and the prophets of Baal (1 Kings 18), the precedent some invoke for public confrontation with false worship. Roger Williams's 'soul liberty' and Locke's Letter Concerning Toleration; Town of Greece v. Galloway (2014) upheld legislative prayer under a nondiscriminatory policy.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-6",
+     "number": 6,
+     "headline": "Pope Leo XIV: doctrine deepens 'without any rupture,' citing war, slavery and the death penalty",
+     "summary": "Meeting the International Theological Commission on Nov. 25, Pope Leo XIV said Tradition is 'always living' and that 'our understanding of this reality deepens continuously and coherently,' meaning 'a development of the principles that animate the teaching of the Magisterium, without any rupture,' and named 'war, slavery, and the death penalty' as examples, while rejecting any 'pseudo-liberation' from what the Church has taught. At the general audience the same day he called it 'a cause for concern' that the COP31 climate summit ended without clear commitments.",
+     "sources": [
+      {
+       "name": "Vatican News (Theological Commission)",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-audience-international-theological-commission.html",
+       "archived": "http://web.archive.org/web/20261127015236/https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-audience-international-theological-commission.html"
+      },
+      {
+       "name": "Vatican News (climate appeal)",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-we-must-not-forget-the-human-face-of-the-climate-crisis.html",
+       "archived": "http://web.archive.org/web/20261125233421/https://www.vaticannews.va/en/pope/news/2026-11/pope-we-must-not-forget-the-human-face-of-the-climate-crisis.html"
+      },
+      {
+       "name": "Holy See Press Office",
+       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/25/261125b.html",
+       "archived": "http://web.archive.org/web/20261125225439/https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/25/261125b.html"
+      }
+     ],
+     "side_a": "Catholics who welcome the remarks hear a faithful account of how doctrine grows: the Church came to fully condemn slavery and now opposes the death penalty by applying the Gospel's view of human dignity more deeply, just as a seed becomes a tree. Reading the signs of the times, including on climate, is part of that living Tradition.",
+     "side_a_label": null,
+     "side_b": "More traditional Catholics welcome the warning against 'rupture' but worry that 'development' can become a label for reversals, especially on the death penalty, which Scripture and earlier popes treated as lawful. They argue continuity must be shown, not just asserted, and that prudential matters like climate policy should not be mixed with doctrine.",
+     "side_b_label": null,
+     "question_underneath": "How can a tradition grow without ceasing to be itself?",
+     "thinkers_note": "John Henry Newman's Essay on the Development of Christian Doctrine and Vincent of Lérins ('what has been believed everywhere, always, by all'; doctrine grows 'in the same sense and the same meaning'). Natural law (Aquinas) on the dignity of the person and the limits of state punishment, versus Genesis 9:6 and Romans 13 as cited for the state's power of the sword. Stewardship of creation (Genesis 2:15; Laudato Si') versus the view that economic and environmental policy belong to the laity's prudential judgment.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  }
+ ]
+}

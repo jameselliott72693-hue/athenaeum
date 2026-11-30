@@ -6,7 +6,7 @@
     <atom:link href="https://jameselliott72693-hue.github.io/athenaeum/docket/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Audio editions of The Athenaeum. Each episode is one night's short sittings: the questions, and the chairs speaking from the record that was kept.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 04:21:12 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 16:48:13 GMT</lastBuildDate>
     <generator>scripts/build-podcast.js</generator>
     <itunes:author>The Athenaeum</itunes:author>
     <itunes:summary>Audio editions of The Athenaeum. Each episode is one night's short sittings.</itunes:summary>
@@ -22,6 +22,42 @@
       <link>https://jameselliott72693-hue.github.io/athenaeum/</link>
     </image>
     <podcast:guid>8d270523-e207-59da-a33b-d7bfccce0bfb</podcast:guid>
+    <item>
+      <title>Week of Nov 23 to Nov 29</title>
+      <link>https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-29</link>
+      <guid isPermaLink="true">https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-29</guid>
+      <pubDate>Mon, 30 Nov 2026 16:48:13 GMT</pubDate>
+      <description>&lt;p&gt;Week of Nov 23 to Nov 29&lt;/p&gt;&lt;p&gt;Drawn from the week's Discourse Reports, Monday Nov 23 to Sunday Nov 29, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.&lt;/p&gt;&lt;p&gt;Picked by prominence across the week and balance across sections: the Dec. 11 funding deadline and the fight over Iran war money, which ran on three nights; the record online Black Friday and the rise of AI shopping agents, which ran on three nights counting the related story; the late Pope Francis's private diary and its encounters with the devil, the week's lead religious story on two nights; and Sunday's lead religious story, Pope Leo's call for Christian-Muslim friendship.&lt;/p&gt;&lt;p&gt;Short edition:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;strong&gt;Congress returns facing a Dec. 11 shutdown deadline, with Iran war funding at the center&lt;/strong&gt;&lt;br/&gt;Who should hold the power to make and sustain war in a republic: the commander in chief, or the people's representatives?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;A record $13.1 billion Black Friday online, with AI shopping tools doubling their traffic&lt;/strong&gt;&lt;br/&gt;Does making it easier to get what we want make us freer, or only more dependent?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pope Francis's private diary describes three encounters with the devil and a vision of hell's entrance&lt;/strong&gt;&lt;br/&gt;Is evil a personal force at work in the world, or a name we give to human failure?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pope Leo's call for Christian-Muslim friendship reignites a debate over the same God&lt;/strong&gt;&lt;br/&gt;Can people who disagree about ultimate truth be true friends, and does charity require setting truth aside?&lt;/li&gt;&lt;/ol&gt;</description>
+      <itunes:title>Week of Nov 23 to Nov 29</itunes:title>
+      <itunes:summary>Week of Nov 23 to Nov 29
+Drawn from the week's Discourse Reports, Monday Nov 23 to Sunday Nov 29, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.
+Picked by prominence across the week and balance across sections: the Dec. 11 funding deadline and the fight over Iran war money, which ran on three nights; the record online Black Friday and the rise of AI shopping agents, which ran on three nights counting the related story; the late Pope Francis's private diary and its encounters with the devil, the week's lead religious story on two nights; and Sunday's lead religious story, Pope Leo's call for Christian-Muslim friendship.
+Short edition:
+
+1. Congress returns facing a Dec. 11 shutdown deadline, with Iran war funding at the center
+Who should hold the power to make and sustain war in a republic: the commander in chief, or the people's representatives?
+
+2. A record $13.1 billion Black Friday online, with AI shopping tools doubling their traffic
+Does making it easier to get what we want make us freer, or only more dependent?
+
+3. Pope Francis's private diary describes three encounters with the devil and a vision of hell's entrance
+Is evil a personal force at work in the world, or a name we give to human failure?
+
+4. Pope Leo's call for Christian-Muslim friendship reignites a debate over the same God
+Can people who disagree about ultimate truth be true friends, and does charity require setting truth aside?</itunes:summary>
+      <itunes:duration>00:23:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-11-29.mp3" length="10864940" type="audio/mpeg"/>
+      <podcast:chapters url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-11-29.chapters.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-29"/>
+        <psc:chapter start="00:00:37.310" title="1. Congress returns facing a Dec. 11 shutdown deadline, with Iran war funding at the center — Who should hold the power to make and sustain war in a republic: the commander in chief, or the people's representatives?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-29#sitting-p1"/>
+        <psc:chapter start="00:06:37.203" title="2. A record $13.1 billion Black Friday online, with AI shopping tools doubling their traffic — Does making it easier to get what we want make us freer, or only more dependent?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-29#sitting-c1"/>
+        <psc:chapter start="00:12:07.444" title="3. Pope Francis's private diary describes three encounters with the devil and a vision of hell's entrance — Is evil a personal force at work in the world, or a name we give to human failure?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-29#sitting-r1"/>
+        <psc:chapter start="00:17:45.650" title="4. Pope Leo's call for Christian-Muslim friendship reignites a debate over the same God — Can people who disagree about ultimate truth be true friends, and does charity require setting truth aside?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-29#sitting-r2"/>
+      </psc:chapters>
+    </item>
     <item>
       <title>Week of Nov 16 to Nov 22</title>
       <link>https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-11-22</link>
