@@ -598,11 +598,13 @@
       },
       {
        "name": "Vatican News",
-       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html"
+       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html",
+       "archived": "http://web.archive.org/web/20261130052008/https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html"
       },
       {
        "name": "OSV News (full text)",
-       "url": "https://www.osvnews.com/full-text-pope-leo-xivs-angelus-address-given-november-29-2026/"
+       "url": "https://www.osvnews.com/full-text-pope-leo-xivs-angelus-address-given-november-29-2026/",
+       "archived": "http://web.archive.org/web/20261130052009/https://www.osvnews.com/full-text-pope-leo-xivs-angelus-address-given-november-29-2026/"
       },
       {
        "name": "EWTN News",
@@ -632,7 +634,8 @@
       },
       {
        "name": "Christian Post",
-       "url": "https://www.christianpost.com/news/maine-mom-barred-from-taking-child-to-church-petitions-scotus.html"
+       "url": "https://www.christianpost.com/news/maine-mom-barred-from-taking-child-to-church-petitions-scotus.html",
+       "archived": "http://web.archive.org/web/20261129140356/https://www.christianpost.com/news/maine-mom-barred-from-taking-child-to-church-petitions-scotus.html"
       },
       {
        "name": "Maine Supreme Judicial Court opinion",
@@ -657,7 +660,8 @@
      "sources": [
       {
        "name": "Florida Voice News",
-       "url": "https://flvoicenews.com/bartow-attendees-shout-christ-is-king-recite-lords-prayer-as-muslim-leader-tries-to-pray-at-city-commission-meeting/"
+       "url": "https://flvoicenews.com/bartow-attendees-shout-christ-is-king-recite-lords-prayer-as-muslim-leader-tries-to-pray-at-city-commission-meeting/",
+       "archived": "http://web.archive.org/web/20261122114642/https://flvoicenews.com/bartow-attendees-shout-christ-is-king-recite-lords-prayer-as-muslim-leader-tries-to-pray-at-city-commission-meeting/"
       },
       {
        "name": "LifeSite News",
