@@ -65,6 +65,46 @@
    "id": "conscience",
    "label": "Conscience",
    "blurb": "The private refusal that will not sign what the room has agreed."
+  },
+  {
+   "id": "war-peace",
+   "label": "War and peace",
+   "blurb": "When force is just, who may order it, and what a lasting peace costs."
+  },
+  {
+   "id": "self-government",
+   "label": "Self-government",
+   "blurb": "Votes, rules, and offices: whether a people can govern itself and accept the count."
+  },
+  {
+   "id": "technology",
+   "label": "Technology and the human",
+   "blurb": "Machines, made minds, and what stays human as tools grow strong."
+  },
+  {
+   "id": "work-wealth",
+   "label": "Work and wealth",
+   "blurb": "Labor, money, and whether the economy serves the person or the person the economy."
+  },
+  {
+   "id": "family",
+   "label": "Family and the generations",
+   "blurb": "Parents, children, and what each generation owes the next."
+  },
+  {
+   "id": "memory",
+   "label": "Memory and history",
+   "blurb": "What a people remembers, whom it honors, and whether an old wrong expires."
+  },
+  {
+   "id": "faith-public",
+   "label": "Faith and public life",
+   "blurb": "Church and state, the believer as citizen, and religion in the common square."
+  },
+  {
+   "id": "art",
+   "label": "Art and its makers",
+   "blurb": "What art is for, who owns it, and whether a work can be parted from its maker."
   }
  ],
  "works": [
@@ -106,7 +146,8 @@
    "themes": [
     "justice",
     "power",
-    "duty"
+    "duty",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Paths_of_Glory"
   },
@@ -120,7 +161,8 @@
    "themes": [
     "justice",
     "conscience",
-    "power"
+    "power",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Judgment_at_Nuremberg"
   },
@@ -161,7 +203,8 @@
    "themes": [
     "mortality",
     "good-life",
-    "duty"
+    "duty",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Ikiru"
   },
@@ -175,7 +218,8 @@
    "themes": [
     "mortality",
     "duty",
-    "love"
+    "love",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Tokyo_Story"
   },
@@ -243,7 +287,8 @@
    "themes": [
     "faith-doubt",
     "conscience",
-    "power"
+    "power",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Passion_of_Joan_of_Arc"
   },
@@ -257,7 +302,8 @@
    "themes": [
     "dignity",
     "justice",
-    "mercy"
+    "mercy",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Bicycle_Thieves"
   },
@@ -270,7 +316,8 @@
    "why": "An occupying army and an underground both claim necessity. The film will not let order or rebellion leave the room looking clean.",
    "themes": [
     "freedom-order",
-    "power"
+    "power",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Battle_of_Algiers"
   },
@@ -284,7 +331,8 @@
    "themes": [
     "power",
     "conscience",
-    "duty"
+    "duty",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Mr._Smith_Goes_to_Washington"
   },
@@ -298,7 +346,8 @@
    "themes": [
     "conscience",
     "power",
-    "duty"
+    "duty",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/On_the_Waterfront"
   },
@@ -312,7 +361,8 @@
    "themes": [
     "dignity",
     "justice",
-    "exile"
+    "exile",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Grapes_of_Wrath_(film)"
   },
@@ -341,7 +391,8 @@
    "themes": [
     "good-life",
     "mercy",
-    "dignity"
+    "dignity",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life",
    "rating": "PG"
@@ -356,7 +407,8 @@
    "themes": [
     "power",
     "love",
-    "good-life"
+    "good-life",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Citizen_Kane",
    "rating": "PG"
@@ -371,7 +423,8 @@
    "themes": [
     "power",
     "duty",
-    "love"
+    "love",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Godfather",
    "rating": "R"
@@ -400,7 +453,8 @@
    "themes": [
     "mercy",
     "dignity",
-    "power"
+    "power",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Schindler%27s_List",
    "rating": "R"
@@ -430,7 +484,8 @@
    "themes": [
     "dignity",
     "justice",
-    "conscience"
+    "conscience",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Gandhi_(film)",
    "rating": "PG"
@@ -459,7 +514,8 @@
    "themes": [
     "justice",
     "dignity",
-    "duty"
+    "duty",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Selma_(film)",
    "rating": "PG-13"
@@ -474,7 +530,8 @@
    "themes": [
     "conscience",
     "duty",
-    "faith-doubt"
+    "faith-doubt",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_(1966_film)",
    "rating": "G"
@@ -519,7 +576,8 @@
    "themes": [
     "justice",
     "truth",
-    "duty"
+    "duty",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/A_Separation",
    "rating": "PG-13"
@@ -534,7 +592,8 @@
    "themes": [
     "dignity",
     "justice",
-    "power"
+    "power",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
    "rating": "R"
@@ -549,7 +608,8 @@
    "themes": [
     "mercy",
     "dignity",
-    "love"
+    "love",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Shoplifters"
   },
@@ -577,7 +637,8 @@
    "themes": [
     "mortality",
     "exile",
-    "love"
+    "love",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Grave_of_the_Fireflies",
    "rating": "Not rated"
@@ -592,7 +653,8 @@
    "themes": [
     "mortality",
     "love",
-    "exile"
+    "exile",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
    "rating": "PG"
@@ -621,7 +683,8 @@
    "themes": [
     "mercy",
     "faith-doubt",
-    "good-life"
+    "good-life",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Babette%27s_Feast",
    "rating": "G"
@@ -636,7 +699,8 @@
    "themes": [
     "faith-doubt",
     "mercy",
-    "duty"
+    "duty",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Silence_(2016_film)",
    "rating": "R"
@@ -651,7 +715,8 @@
    "themes": [
     "faith-doubt",
     "duty",
-    "mercy"
+    "mercy",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Of_Gods_and_Men_(film)",
    "rating": "PG-13"
@@ -666,7 +731,8 @@
    "themes": [
     "conscience",
     "faith-doubt",
-    "duty"
+    "duty",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/A_Hidden_Life_(2019_film)"
   },
@@ -679,7 +745,8 @@
    "why": "A pastor keeps a journal as his faith thins and the world's damage presses in. Conscience and despair share the same small church.",
    "themes": [
     "faith-doubt",
-    "conscience"
+    "conscience",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/First_Reformed",
    "rating": "R"
@@ -709,7 +776,8 @@
    "themes": [
     "exile",
     "dignity",
-    "mortality"
+    "mortality",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Pianist_(2002_film)",
    "rating": "R"
@@ -738,7 +806,8 @@
    "why": "A man returns to the town and the projectionist who raised him on movies. The film is a long look at exile, first love, and the home that does not stay as it was.",
    "themes": [
     "exile",
-    "love"
+    "love",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Cinema_Paradiso",
    "rating": "R"
@@ -768,7 +837,8 @@
    "themes": [
     "exile",
     "duty",
-    "love"
+    "love",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Best_Years_of_Our_Lives"
   },
@@ -795,7 +865,8 @@
    "themes": [
     "conscience",
     "power",
-    "dignity"
+    "dignity",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Zone_of_Interest_(film)",
    "rating": "PG-13"
@@ -810,7 +881,8 @@
    "themes": [
     "truth",
     "power",
-    "faith-doubt"
+    "faith-doubt",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Spotlight_(film)",
    "rating": "R"
@@ -824,7 +896,8 @@
    "why": "A newsroom discovers that anger is a product. The film asks what happens to truth when an audience is taught to want a performance of it.",
    "themes": [
     "truth",
-    "power"
+    "power",
+    "technology"
    ],
    "url": "https://en.wikipedia.org/wiki/Network_(1976_film)",
    "rating": "R"
@@ -839,7 +912,8 @@
    "themes": [
     "truth",
     "power",
-    "conscience"
+    "conscience",
+    "technology"
    ],
    "url": "https://en.wikipedia.org/wiki/Good_Night,_and_Good_Luck",
    "rating": "PG"
@@ -911,7 +985,8 @@
    "why": "A painter of icons travels through a violent century and falls silent. The film asks what art and faith owe a world that keeps burning its churches.",
    "themes": [
     "faith-doubt",
-    "duty"
+    "duty",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Andrei_Rublev_(film)"
   },
@@ -968,7 +1043,8 @@
    "themes": [
     "duty",
     "mortality",
-    "dignity"
+    "dignity",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Letters_from_Iwo_Jima",
    "rating": "R"
@@ -983,7 +1059,8 @@
    "themes": [
     "duty",
     "power",
-    "conscience"
+    "conscience",
+    "technology"
    ],
    "url": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
    "rating": "R"
@@ -1069,7 +1146,8 @@
    "themes": [
     "truth",
     "conscience",
-    "power"
+    "power",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Insider_(film)",
    "rating": "R"
@@ -1083,7 +1161,8 @@
    "why": "Two reporters follow small facts toward a presidency that would rather the facts stay scattered. The film treats truth as a craft under pressure.",
    "themes": [
     "truth",
-    "power"
+    "power",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/All_the_President%27s_Men_(film)",
    "rating": "PG"
@@ -1113,7 +1192,8 @@
    "themes": [
     "faith-doubt",
     "mercy",
-    "mortality"
+    "mortality",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Calvary_(2014_film)",
    "rating": "R"
@@ -1170,7 +1250,8 @@
    "themes": [
     "faith-doubt",
     "mercy",
-    "conscience"
+    "conscience",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Mission_(1986_film)",
    "rating": "PG"
@@ -1404,7 +1485,8 @@
    "themes": [
     "justice",
     "conscience",
-    "freedom-order"
+    "freedom-order",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Blowin%27_in_the_Wind"
   },
@@ -1417,7 +1499,8 @@
    "why": "A warning to senators, parents, and writers that an order is already shifting under them. It is a song about change, not a party platform.",
    "themes": [
     "freedom-order",
-    "duty"
+    "duty",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Times_They_Are_a-Changin%27_(song)"
   },
@@ -1431,7 +1514,8 @@
    "themes": [
     "power",
     "mortality",
-    "justice"
+    "justice",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Masters_of_War"
   },
@@ -1715,7 +1799,8 @@
    "themes": [
     "justice",
     "dignity",
-    "faith-doubt"
+    "faith-doubt",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Get_Up,_Stand_Up"
   },
@@ -1863,7 +1948,8 @@
    "themes": [
     "duty",
     "power",
-    "justice"
+    "justice",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Fortunate_Son"
   },
@@ -1877,7 +1963,8 @@
    "themes": [
     "justice",
     "power",
-    "mortality"
+    "mortality",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Ohio_(Crosby,_Stills,_Nash_%26_Young_song)"
   },
@@ -1891,7 +1978,8 @@
    "themes": [
     "mortality",
     "justice",
-    "dignity"
+    "dignity",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Abraham,_Martin_and_John"
   },
@@ -1931,7 +2019,8 @@
    "themes": [
     "mercy",
     "faith-doubt",
-    "conscience"
+    "conscience",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Amazing_Grace"
   },
@@ -1957,7 +2046,8 @@
    "why": "Cash, late in life, sings Trent Reznor's song as a reckoning with damage done and time left. Mortality and conscience are stripped of glamour.",
    "themes": [
     "mortality",
-    "conscience"
+    "conscience",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Hurt_(Nine_Inch_Nails_song)"
   },
@@ -1998,7 +2088,8 @@
    "themes": [
     "dignity",
     "exile",
-    "justice"
+    "justice",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/This_Land_Is_Your_Land"
   },
@@ -2012,7 +2103,8 @@
    "themes": [
     "dignity",
     "exile",
-    "justice"
+    "justice",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Deportee_(Plane_Wreck_at_Los_Gatos)"
   },
@@ -2026,7 +2118,8 @@
    "themes": [
     "dignity",
     "justice",
-    "duty"
+    "duty",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Pastures_of_Plenty"
   },
@@ -2040,7 +2133,8 @@
    "themes": [
     "justice",
     "dignity",
-    "exile"
+    "exile",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Ghost_of_Tom_Joad_(song)"
   },
@@ -2054,7 +2148,8 @@
    "themes": [
     "love",
     "duty",
-    "good-life"
+    "good-life",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/The_River_(Bruce_Springsteen_song)"
   },
@@ -2082,7 +2177,8 @@
    "themes": [
     "duty",
     "exile",
-    "power"
+    "power",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Born_in_the_U.S.A._(song)"
   },
@@ -2272,7 +2368,8 @@
    "themes": [
     "freedom-order",
     "justice",
-    "conscience"
+    "conscience",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Sunday_Bloody_Sunday"
   },
@@ -2485,7 +2582,8 @@
    "themes": [
     "faith-doubt",
     "exile",
-    "dignity"
+    "dignity",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Nkosi_Sikelel%27_iAfrika"
   },
@@ -2527,7 +2625,8 @@
    "themes": [
     "dignity",
     "power",
-    "truth"
+    "truth",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Working_Class_Hero"
   },
@@ -2594,7 +2693,8 @@
    "themes": [
     "dignity",
     "mortality",
-    "faith-doubt"
+    "faith-doubt",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Eleanor_Rigby"
   },
@@ -2620,7 +2720,8 @@
    "why": "A counting of places and people, and of one love that outranks the inventory. Memory, mortality, and attachment share three minutes.",
    "themes": [
     "love",
-    "mortality"
+    "mortality",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/In_My_Life"
   },
@@ -2684,7 +2785,8 @@
    "themes": [
     "truth",
     "love",
-    "good-life"
+    "good-life",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Both_Sides,_Now"
   },
@@ -2697,7 +2799,8 @@
    "why": "A life is a carousel that does not stop for the child who wants to catch the brass ring. Mortality and the good of the turning year are the same image.",
    "themes": [
     "mortality",
-    "good-life"
+    "good-life",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Circle_Game_(song)"
   },
@@ -2819,7 +2922,8 @@
    "themes": [
     "dignity",
     "faith-doubt",
-    "exile"
+    "exile",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Lift_Every_Voice_and_Sing"
   },
@@ -2997,7 +3101,8 @@
    "why": "A traveler reports the wreck of a king's boast in an empty desert. Power and the mortality of empires are the whole sonnet.",
    "themes": [
     "power",
-    "mortality"
+    "mortality",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Ozymandias"
   },
@@ -3010,7 +3115,8 @@
    "why": "A love poem spoken while the tide of faith goes out. Doubt is not mocked, and the beloved is asked to be true anyway.",
    "themes": [
     "faith-doubt",
-    "love"
+    "love",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Dover_Beach"
   },
@@ -3051,7 +3157,8 @@
    "themes": [
     "justice",
     "mercy",
-    "duty"
+    "duty",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Chimney_Sweeper"
   },
@@ -3105,7 +3212,8 @@
    "themes": [
     "faith-doubt",
     "duty",
-    "conscience"
+    "conscience",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Collar_(poem)"
   },
@@ -3196,7 +3304,8 @@
    "why": "Getting and spending have put the world out of tune, and the poet would rather be a pagan who could still feel the sea. The good life is set against a busy conscience.",
    "themes": [
     "good-life",
-    "conscience"
+    "conscience",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/The_World_Is_Too_Much_with_Us"
   },
@@ -3237,7 +3346,8 @@
    "themes": [
     "truth",
     "mortality",
-    "love"
+    "love",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Ode_on_a_Grecian_Urn"
   },
@@ -3291,7 +3401,8 @@
    "themes": [
     "duty",
     "power",
-    "mortality"
+    "mortality",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Charge_of_the_Light_Brigade"
   },
@@ -3434,7 +3545,8 @@
    "why": "A mother tells her son the staircase has been splinters and boards torn up, and that he is not to turn back. Duty and dignity are domestic advice.",
    "themes": [
     "duty",
-    "dignity"
+    "dignity",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Mother_to_Son"
   },
@@ -3448,7 +3560,8 @@
    "themes": [
     "power",
     "faith-doubt",
-    "freedom-order"
+    "freedom-order",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Second_Coming_(poem)"
   },
@@ -3475,7 +3588,8 @@
    "themes": [
     "duty",
     "mortality",
-    "freedom-order"
+    "freedom-order",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/An_Irish_Airman_Foresees_His_Death"
   },
@@ -3489,7 +3603,8 @@
    "themes": [
     "mortality",
     "good-life",
-    "faith-doubt"
+    "faith-doubt",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Sailing_to_Byzantium"
   },
@@ -3503,7 +3618,8 @@
    "themes": [
     "duty",
     "mortality",
-    "power"
+    "power",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Easter,_1916"
   },
@@ -3516,7 +3632,8 @@
    "why": "A father in a storm asks for his child courtesy, radical innocence, and a life not eaten by hatred. Love and the good life are prayed for against the wind.",
    "themes": [
     "love",
-    "good-life"
+    "good-life",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/A_Prayer_for_My_Daughter"
   },
@@ -3543,7 +3660,8 @@
    "themes": [
     "conscience",
     "mercy",
-    "mortality"
+    "mortality",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Man_He_Killed"
   },
@@ -3570,7 +3688,8 @@
    "themes": [
     "faith-doubt",
     "power",
-    "mortality"
+    "mortality",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Channel_Firing"
   },
@@ -3649,7 +3768,8 @@
    "themes": [
     "truth",
     "duty",
-    "mortality"
+    "mortality",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Dulce_et_Decorum_est"
   },
@@ -3663,7 +3783,8 @@
    "themes": [
     "mortality",
     "duty",
-    "faith-doubt"
+    "faith-doubt",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/Anthem_for_Doomed_Youth"
   },
@@ -3677,7 +3798,8 @@
    "themes": [
     "duty",
     "exile",
-    "mortality"
+    "mortality",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Soldier_(poem)"
   },
@@ -3691,7 +3813,8 @@
    "themes": [
     "duty",
     "good-life",
-    "conscience"
+    "conscience",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/If%E2%80%94"
   },
@@ -3705,7 +3828,8 @@
    "themes": [
     "power",
     "faith-doubt",
-    "mercy"
+    "mercy",
+    "faith-public"
    ],
    "url": "https://en.wikipedia.org/wiki/Recessional_(poem)"
   },
@@ -3731,7 +3855,8 @@
    "why": "The world is charged with grandeur and seared with trade, and the poem still trusts a freshness deep down. Faith answers an industrial weariness.",
    "themes": [
     "faith-doubt",
-    "good-life"
+    "good-life",
+    "technology"
    ],
    "url": "https://en.wikipedia.org/wiki/God%27s_Grandeur"
   },
@@ -3757,7 +3882,8 @@
    "themes": [
     "love",
     "mortality",
-    "mercy"
+    "mercy",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Remember_(Rossetti_poem)"
   },
@@ -3797,7 +3923,9 @@
    "why": "The shot heard round the world is remembered, and the poem asks the river and the bridge to keep the deed. Duty to the dead is a public memory.",
    "themes": [
     "duty",
-    "freedom-order"
+    "freedom-order",
+    "self-government",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Concord_Hymn"
   },
@@ -3837,7 +3965,8 @@
    "themes": [
     "faith-doubt",
     "power",
-    "mercy"
+    "mercy",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/I_Heard_the_Bells_on_Christmas_Day"
   },
@@ -3981,7 +4110,8 @@
    "why": "A jar placed on a hill makes the wilderness arrange itself around a human object. Order is shown as an imposition, not a discovery.",
    "themes": [
     "power",
-    "freedom-order"
+    "freedom-order",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Anecdote_of_the_Jar"
   },
@@ -4127,7 +4257,8 @@
    "why": "A child is green and golden and only later learns that time held him as he sang. Joy and mortality are the same memory.",
    "themes": [
     "mortality",
-    "good-life"
+    "good-life",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Fern_Hill"
   },
@@ -4140,7 +4271,8 @@
    "why": "The poet says he does not write for ambition or for the proud, but for the lovers whose arms protect the griefs of the ages. Duty is aimed at love.",
    "themes": [
     "duty",
-    "love"
+    "love",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/In_My_Craft_or_Sullen_Art"
   },
@@ -4178,7 +4310,8 @@
    "why": "A father gets up in the cold to warm a house, and no one thanks him, and the son understands too late. Love and duty are the blueblack cold.",
    "themes": [
     "duty",
-    "love"
+    "love",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Robert_Hayden"
   },
@@ -4205,7 +4338,8 @@
    "why": "Bruegel's fall of Icarus happens while a ship sails calmly on and a horse scratches itself. Conscience is the question of who looks up when someone is suffering.",
    "themes": [
     "conscience",
-    "mortality"
+    "mortality",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Mus%C3%A9e_des_Beaux_Arts_(poem)"
   },
@@ -4219,7 +4353,8 @@
    "themes": [
     "truth",
     "power",
-    "conscience"
+    "conscience",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/September_1,_1939"
   },
@@ -4232,7 +4367,8 @@
    "why": "Thetis looks for the scenes of order a shield ought to show and sees instead a modern blankness of executions and vacant lots. Power has changed the pictures of justice.",
    "themes": [
     "power",
-    "justice"
+    "justice",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Shield_of_Achilles"
   },
@@ -4364,7 +4500,8 @@
    "year": 1966,
    "why": "A son at a desk hears his father and grandfather digging, and decides his pen will be his spade. Duty to a family's work is inherited and changed.",
    "themes": [
-    "duty"
+    "duty",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Seamus_Heaney"
   },
@@ -4377,7 +4514,8 @@
    "why": "A boy comes home from school to the death of a younger brother, and the house is full of old men and whispers. Mortality arrives in a small room.",
    "themes": [
     "mortality",
-    "love"
+    "love",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Seamus_Heaney"
   },
@@ -4554,7 +4692,8 @@
    "themes": [
     "dignity",
     "love",
-    "duty"
+    "duty",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Philip_Levine_(poet)"
   },
@@ -4697,7 +4836,8 @@
    "themes": [
     "duty",
     "justice",
-    "mortality"
+    "mortality",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/For_the_Union_Dead"
   },
@@ -4710,7 +4850,8 @@
    "why": "A dream deferred is given a set of possible fates, from drying up to exploding. Justice is what happens to a hope a city will not honor.",
    "themes": [
     "dignity",
-    "justice"
+    "justice",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Harlem_(poem)"
   },
@@ -4724,7 +4865,8 @@
    "themes": [
     "justice",
     "dignity",
-    "exile"
+    "exile",
+    "self-government"
    ],
    "url": "https://en.wikipedia.org/wiki/Let_America_Be_America_Again"
   },
@@ -4764,7 +4906,8 @@
    "themes": [
     "mercy",
     "love",
-    "conscience"
+    "conscience",
+    "family"
    ],
    "url": "https://en.wikipedia.org/wiki/Gwendolyn_Brooks"
   },
@@ -4777,7 +4920,8 @@
    "why": "Dreams are asked how they expect to survive the smell of onion and the yesterday's garbage in a cramped flat. Dignity has to compete with the rent.",
    "themes": [
     "dignity",
-    "good-life"
+    "good-life",
+    "work-wealth"
    ],
    "url": "https://en.wikipedia.org/wiki/Gwendolyn_Brooks"
   },
@@ -4804,7 +4948,8 @@
    "why": "Six lines take a gunner from his mother's sleep to a hose that washes him out of the turret. Duty and mortality are brutally short.",
    "themes": [
     "mortality",
-    "duty"
+    "duty",
+    "war-peace"
    ],
    "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Ball_Turret_Gunner"
   },
@@ -4832,7 +4977,8 @@
    "themes": [
     "power",
     "mercy",
-    "dignity"
+    "dignity",
+    "memory"
    ],
    "url": "https://en.wikipedia.org/wiki/Requiem_(Anna_Akhmatova)"
   },
@@ -4873,7 +5019,8 @@
    "why": "A pleasure-dome is decreed in a place of sacred river and violent fountain, and the vision breaks. Power and imagination both fail to finish the palace.",
    "themes": [
     "power",
-    "faith-doubt"
+    "faith-doubt",
+    "art"
    ],
    "url": "https://en.wikipedia.org/wiki/Kubla_Khan"
   },
@@ -4916,6 +5063,2937 @@
     "faith-doubt"
    ],
    "url": "https://en.wikipedia.org/wiki/God%27s_Trombones"
+  },
+  {
+   "id": "film-all-quiet-on-the-western",
+   "type": "film",
+   "title": "All Quiet on the Western Front",
+   "creator": "Lewis Milestone",
+   "year": 1930,
+   "why": "Schoolboys cheered into the trenches learn what the speeches left out. The film asks what a nation owes the young it sends, and what they owe it back.",
+   "themes": [
+    "war-peace",
+    "mortality",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(1930_film)"
+  },
+  {
+   "id": "film-la-grande-illusion",
+   "type": "film",
+   "title": "La Grande Illusion",
+   "creator": "Jean Renoir",
+   "year": 1937,
+   "why": "Prisoners and captors across class and nation find they share more with each other than with the war. It asks whether borders or fellowship are the deeper fact.",
+   "themes": [
+    "war-peace",
+    "dignity",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/La_Grande_Illusion"
+  },
+  {
+   "id": "film-dr-strangelove",
+   "type": "film",
+   "title": "Dr. Strangelove",
+   "creator": "Stanley Kubrick",
+   "year": 1964,
+   "why": "A comedy about a doomsday machine nobody can stop. It asks who truly holds the power to make war once the system is built to act faster than judgment.",
+   "themes": [
+    "war-peace",
+    "power",
+    "technology"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Dr._Strangelove"
+  },
+  {
+   "id": "film-fail-safe",
+   "type": "film",
+   "title": "Fail Safe",
+   "creator": "Sidney Lumet",
+   "year": 1964,
+   "why": "A machine error sends bombers toward Moscow, and a president must decide what a terrible honesty requires. The same fear as Strangelove, played without a single joke.",
+   "themes": [
+    "war-peace",
+    "technology",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Fail_Safe_(1964_film)"
+  },
+  {
+   "id": "film-the-thin-red-line",
+   "type": "film",
+   "title": "The Thin Red Line",
+   "creator": "Terrence Malick",
+   "year": 1998,
+   "why": "Soldiers on Guadalcanal wonder aloud where the war in nature comes from. Battle becomes a question about whether there is a light the killing cannot reach.",
+   "themes": [
+    "war-peace",
+    "mortality",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Thin_Red_Line_(1998_film)"
+  },
+  {
+   "id": "film-come-and-see",
+   "type": "film",
+   "title": "Come and See",
+   "creator": "Elem Klimov",
+   "year": 1985,
+   "why": "A Belarusian boy walks into the occupation and out of his childhood. One of the hardest films about what war does to the people it passes through.",
+   "themes": [
+    "war-peace",
+    "dignity",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Come_and_See"
+  },
+  {
+   "id": "film-hotel-rwanda",
+   "type": "film",
+   "title": "Hotel Rwanda",
+   "creator": "Terry George",
+   "year": 2004,
+   "why": "A hotel manager uses every favor and bribe he has to shelter refugees while the world looks away. It asks what one person in a small office can still do.",
+   "themes": [
+    "war-peace",
+    "conscience",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Hotel_Rwanda"
+  },
+  {
+   "id": "film-hacksaw-ridge",
+   "type": "film",
+   "title": "Hacksaw Ridge",
+   "creator": "Mel Gibson",
+   "year": 2016,
+   "why": "A medic who will not carry a rifle goes to Okinawa anyway. The film weighs religious conviction, military duty, and courage that refuses to kill.",
+   "themes": [
+    "war-peace",
+    "conscience",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Hacksaw_Ridge"
+  },
+  {
+   "id": "film-saving-private-ryan",
+   "type": "film",
+   "title": "Saving Private Ryan",
+   "creator": "Steven Spielberg",
+   "year": 1998,
+   "why": "Eight men risk their lives to bring one soldier home. It asks whether a single life can be worth the cost, and what the saved one owes the dead.",
+   "themes": [
+    "war-peace",
+    "duty",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Saving_Private_Ryan"
+  },
+  {
+   "id": "film-thirteen-days",
+   "type": "film",
+   "title": "Thirteen Days",
+   "creator": "Roger Donaldson",
+   "year": 2000,
+   "why": "The Cuban Missile Crisis from inside the room, where advisers press for strikes and a president looks for a way out. It asks how a republic decides between force and restraint.",
+   "themes": [
+    "war-peace",
+    "power",
+    "self-government"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Thirteen_Days_(film)"
+  },
+  {
+   "id": "film-1917",
+   "type": "film",
+   "title": "1917",
+   "creator": "Sam Mendes",
+   "year": 2019,
+   "why": "Two soldiers cross no man's land to stop an attack that will walk into a trap. Duty is measured in hours and in what each step costs.",
+   "themes": [
+    "war-peace",
+    "duty",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/1917_(2019_film)"
+  },
+  {
+   "id": "film-joyeux-noel",
+   "type": "film",
+   "title": "Joyeux Noël",
+   "creator": "Christian Carion",
+   "year": 2005,
+   "why": "Based on the 1914 Christmas truce, when enemies sang and buried their dead together. It asks why the peace held only for a night, and who punished it.",
+   "themes": [
+    "war-peace",
+    "mercy",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Joyeux_Noël"
+  },
+  {
+   "id": "song-war-pigs",
+   "type": "song",
+   "title": "War Pigs",
+   "creator": "Black Sabbath",
+   "year": 1970,
+   "why": "A heavy-metal charge against the generals and politicians who start wars from a safe distance. It puts the question of who bears the cost of war into a single riff.",
+   "themes": [
+    "war-peace",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/War_Pigs"
+  },
+  {
+   "id": "song-where-have-all-the-flowers",
+   "type": "song",
+   "title": "Where Have All the Flowers Gone?",
+   "creator": "Pete Seeger",
+   "year": 1955,
+   "why": "A circular folk song that follows flowers to girls to soldiers to graves and back. It asks when the lesson will be learned.",
+   "themes": [
+    "war-peace",
+    "mortality",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Where_Have_All_the_Flowers_Gone%3F"
+  },
+  {
+   "id": "song-and-the-band-played-waltzing",
+   "type": "song",
+   "title": "And the Band Played Waltzing Matilda",
+   "creator": "Eric Bogle",
+   "year": 1971,
+   "why": "An old Australian veteran of Gallipoli watches the parade go by each year. A song about how memory honors war and how it can hide the cost.",
+   "themes": [
+    "war-peace",
+    "memory",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/And_the_Band_Played_Waltzing_Matilda"
+  },
+  {
+   "id": "song-zombie",
+   "type": "song",
+   "title": "Zombie",
+   "creator": "The Cranberries",
+   "year": 1994,
+   "why": "Written after an IRA bombing killed two children in Warrington. It asks how old quarrels keep claiming the young.",
+   "themes": [
+    "war-peace",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Zombie_(The_Cranberries_song)"
+  },
+  {
+   "id": "song-universal-soldier",
+   "type": "song",
+   "title": "Universal Soldier",
+   "creator": "Buffy Sainte-Marie",
+   "year": 1964,
+   "why": "A song that places responsibility for war on every person who agrees to fight it. It presses the question of individual conscience against orders.",
+   "themes": [
+    "war-peace",
+    "conscience",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Universal_Soldier_(song)"
+  },
+  {
+   "id": "song-brothers-in-arms",
+   "type": "song",
+   "title": "Brothers in Arms",
+   "creator": "Dire Straits",
+   "year": 1985,
+   "why": "A slow farewell between soldiers, written around the Falklands War. War seen as the bond it makes and the folly it is.",
+   "themes": [
+    "war-peace",
+    "mortality",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Brothers_in_Arms_(song)"
+  },
+  {
+   "id": "song-war-requiem",
+   "type": "song",
+   "title": "War Requiem",
+   "creator": "Benjamin Britten",
+   "year": 1962,
+   "why": "Choral music that sets the Latin Mass for the dead beside Wilfred Owen's poems. Written for the rebuilt Coventry Cathedral, it holds liturgy and protest in one work.",
+   "themes": [
+    "war-peace",
+    "mortality",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/War_Requiem"
+  },
+  {
+   "id": "song-have-you-forgotten",
+   "type": "song",
+   "title": "Have You Forgotten?",
+   "creator": "Darryl Worley",
+   "year": 2003,
+   "why": "A country song that answered doubts about the Iraq war by recalling September 11. It argues that memory of an attack makes a war a duty.",
+   "themes": [
+    "war-peace",
+    "memory",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Have_You_Forgotten%3F"
+  },
+  {
+   "id": "song-eve-of-destruction",
+   "type": "song",
+   "title": "Eve of Destruction",
+   "creator": "Barry McGuire",
+   "year": 1965,
+   "why": "A 1965 protest song listing the dangers of the nuclear age. It asks whether a world this armed can step back.",
+   "themes": [
+    "war-peace",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Eve_of_Destruction_(song)"
+  },
+  {
+   "id": "poem-in-flanders-fields",
+   "type": "poem",
+   "title": "In Flanders Fields",
+   "creator": "John McCrae",
+   "year": 1915,
+   "why": "Written by a Canadian doctor at the front, in the voice of the dead. They ask the living to carry on their cause, and the poem leaves open what that should mean.",
+   "themes": [
+    "war-peace",
+    "mortality",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/In_Flanders_Fields"
+  },
+  {
+   "id": "poem-for-the-fallen",
+   "type": "poem",
+   "title": "For the Fallen",
+   "creator": "Laurence Binyon",
+   "year": 1914,
+   "why": "Written in the first weeks of the Great War and still read at remembrance services. It asks how a nation should remember those who did not grow old.",
+   "themes": [
+    "war-peace",
+    "memory",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/For_the_Fallen"
+  },
+  {
+   "id": "poem-strange-meeting",
+   "type": "poem",
+   "title": "Strange Meeting",
+   "creator": "Wilfred Owen",
+   "year": 1919,
+   "why": "A soldier meets in hell the enemy he killed. A poem about what was lost in both men and what it would take to forgive.",
+   "themes": [
+    "war-peace",
+    "mercy",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Strange_Meeting_(poem)"
+  },
+  {
+   "id": "poem-facing-it",
+   "type": "poem",
+   "title": "Facing It",
+   "creator": "Yusef Komunyakaa",
+   "year": 1988,
+   "why": "A Vietnam veteran stands before the black granite memorial and sees his own face among the names. Remembrance as something that will not stay finished.",
+   "themes": [
+    "war-peace",
+    "memory",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Facing_It"
+  },
+  {
+   "id": "poem-base-details",
+   "type": "poem",
+   "title": "Base Details",
+   "creator": "Siegfried Sassoon",
+   "year": 1918,
+   "why": "A short, bitter poem about officers who send young men to die and grow fat behind the lines. It asks who should bear the cost of a war.",
+   "themes": [
+    "war-peace",
+    "power",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Base_Details"
+  },
+  {
+   "id": "poem-here-bullet",
+   "type": "poem",
+   "title": "Here, Bullet",
+   "creator": "Brian Turner",
+   "year": 2005,
+   "why": "Poems by an infantry sergeant written in Iraq. The title poem dares the bullet to finish what it started.",
+   "themes": [
+    "war-peace",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Brian_Turner_(American_poet)"
+  },
+  {
+   "id": "film-all-the-king-s-men",
+   "type": "film",
+   "title": "All the King's Men",
+   "creator": "Robert Rossen",
+   "year": 1949,
+   "why": "A populist rises on the people's grievances and keeps power by any means. It asks whether the ends of reform excuse a machine that corrupts the reformer.",
+   "themes": [
+    "self-government",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/All_the_King%27s_Men_(1949_film)"
+  },
+  {
+   "id": "film-the-candidate",
+   "type": "film",
+   "title": "The Candidate",
+   "creator": "Michael Ritchie",
+   "year": 1972,
+   "why": "A principled young lawyer runs for the Senate and is gradually managed into a product. The last line asks what he will do now that he has won.",
+   "themes": [
+    "self-government",
+    "truth",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Candidate_(1972_film)"
+  },
+  {
+   "id": "film-a-face-in-the-crowd",
+   "type": "film",
+   "title": "A Face in the Crowd",
+   "creator": "Elia Kazan",
+   "year": 1957,
+   "why": "A drifter becomes a television star and then a political kingmaker. It asks what happens when a crowd falls in love with a voice.",
+   "themes": [
+    "self-government",
+    "truth",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/A_Face_in_the_Crowd_(film)"
+  },
+  {
+   "id": "film-lincoln",
+   "type": "film",
+   "title": "Lincoln",
+   "creator": "Steven Spielberg",
+   "year": 2012,
+   "why": "The fight to pass the Thirteenth Amendment through a lame-duck House. Moral purpose and political bargaining in the same room, and the question of when a good end excuses the means.",
+   "themes": [
+    "self-government",
+    "conscience",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lincoln_(film)"
+  },
+  {
+   "id": "film-1776",
+   "type": "film",
+   "title": "1776",
+   "creator": "Peter H. Hunt",
+   "year": 1972,
+   "why": "A musical about the Continental Congress arguing its way to independence. It shows the compromises, including the one on slavery, that made a common vote possible.",
+   "themes": [
+    "self-government",
+    "freedom-order",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/1776_(film)"
+  },
+  {
+   "id": "film-the-best-man",
+   "type": "film",
+   "title": "The Best Man",
+   "creator": "Franklin J. Schaffner",
+   "year": 1964,
+   "why": "Two candidates at a convention, one decent and indecisive, one ruthless. It asks whether a good man should use his rival's secrets to win.",
+   "themes": [
+    "self-government",
+    "truth",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Best_Man_(1964_film)"
+  },
+  {
+   "id": "film-advise-consent",
+   "type": "film",
+   "title": "Advise & Consent",
+   "creator": "Otto Preminger",
+   "year": 1962,
+   "why": "A Senate confirmation fight over a nominee for Secretary of State. Blackmail, loyalty, and the rules of a deliberative body under pressure.",
+   "themes": [
+    "self-government",
+    "power",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Advise_%26_Consent"
+  },
+  {
+   "id": "film-young-mr-lincoln",
+   "type": "film",
+   "title": "Young Mr. Lincoln",
+   "creator": "John Ford",
+   "year": 1939,
+   "why": "A young lawyer stops a lynch mob and defends two brothers in court. It shows the rule of law beginning with one man's patience.",
+   "themes": [
+    "self-government",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Young_Mr._Lincoln"
+  },
+  {
+   "id": "film-recount",
+   "type": "film",
+   "title": "Recount",
+   "creator": "Jay Roach",
+   "year": 2008,
+   "why": "The thirty-six days of the 2000 Florida count, from both campaigns' war rooms. A story about who decides an election when the margin is smaller than the error.",
+   "themes": [
+    "self-government",
+    "justice",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Recount_(film)"
+  },
+  {
+   "id": "film-no",
+   "type": "film",
+   "title": "No",
+   "creator": "Pablo Larraín",
+   "year": 2012,
+   "why": "An advertising man runs the campaign against Pinochet in the 1988 Chilean referendum. It asks whether democracy can be sold like a soft drink, and whether that matters if it wins.",
+   "themes": [
+    "self-government",
+    "truth",
+    "freedom-order"
+   ],
+   "url": "https://en.wikipedia.org/wiki/No_(2012_film)"
+  },
+  {
+   "id": "film-the-death-of-stalin",
+   "type": "film",
+   "title": "The Death of Stalin",
+   "creator": "Armando Iannucci",
+   "year": 2017,
+   "why": "A black comedy about the scramble after the dictator dies. It shows what happens to truth and law where no one can be trusted to count.",
+   "themes": [
+    "power",
+    "self-government",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Death_of_Stalin"
+  },
+  {
+   "id": "song-won-t-get-fooled-again",
+   "type": "song",
+   "title": "Won't Get Fooled Again",
+   "creator": "The Who",
+   "year": 1971,
+   "why": "A rock anthem that ends with the new boss looking like the old one. It asks whether revolutions change anything but the faces.",
+   "themes": [
+    "self-government",
+    "power",
+    "freedom-order"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Won%27t_Get_Fooled_Again"
+  },
+  {
+   "id": "song-revolution-2",
+   "type": "song",
+   "title": "Revolution",
+   "creator": "The Beatles",
+   "year": 1968,
+   "why": "A 1968 song that wants the world changed and refuses to back destruction to do it. It asks what kind of change a free people can trust.",
+   "themes": [
+    "self-government",
+    "freedom-order",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Revolution_(Beatles_song)"
+  },
+  {
+   "id": "song-taxman",
+   "type": "song",
+   "title": "Taxman",
+   "creator": "The Beatles",
+   "year": 1966,
+   "why": "George Harrison's complaint about a 95 percent top rate. A sharp voice for the taxpayer's side in the question of what the state may take.",
+   "themes": [
+    "self-government",
+    "work-wealth",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Taxman"
+  },
+  {
+   "id": "song-the-room-where-it-happens",
+   "type": "song",
+   "title": "The Room Where It Happens",
+   "creator": "Lin-Manuel Miranda",
+   "year": 2015,
+   "why": "From Hamilton, about the dinner-table deal that placed the capital and settled the debt. It asks who gets to be in the room when a republic decides.",
+   "themes": [
+    "self-government",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Room_Where_It_Happens"
+  },
+  {
+   "id": "song-do-you-hear-the-people",
+   "type": "song",
+   "title": "Do You Hear the People Sing?",
+   "creator": "Claude-Michel Schönberg, Alain Boublil and Herbert Kretzmer",
+   "year": 1980,
+   "why": "The barricade anthem of Les Misérables, now sung at protests around the world. It asks what a people may do when it is not heard.",
+   "themes": [
+    "self-government",
+    "freedom-order",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Do_You_Hear_the_People_Sing%3F"
+  },
+  {
+   "id": "song-america-the-beautiful",
+   "type": "song",
+   "title": "America the Beautiful",
+   "creator": "Katharine Lee Bates and Samuel A. Ward",
+   "year": 1895,
+   "why": "A hymn to a country's landscape that also prays for its flaws to be mended. Love of home joined to a demand that it improve.",
+   "themes": [
+    "self-government",
+    "exile",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/America_the_Beautiful"
+  },
+  {
+   "id": "song-god-bless-the-u-s",
+   "type": "song",
+   "title": "God Bless the U.S.A.",
+   "creator": "Lee Greenwood",
+   "year": 1984,
+   "why": "A country song of gratitude for freedom and for those who died to keep it. It gives voice to a patriotism of thanks rather than critique.",
+   "themes": [
+    "self-government",
+    "memory",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/God_Bless_the_U.S.A."
+  },
+  {
+   "id": "poem-the-unknown-citizen",
+   "type": "poem",
+   "title": "The Unknown Citizen",
+   "creator": "W. H. Auden",
+   "year": 1939,
+   "why": "A state's report on a model citizen who did everything right by the statistics. It asks whether he was free or happy, and finds the question absurd to the bureau.",
+   "themes": [
+    "self-government",
+    "dignity",
+    "technology"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Unknown_Citizen"
+  },
+  {
+   "id": "poem-paul-revere-s-ride",
+   "type": "poem",
+   "title": "Paul Revere's Ride",
+   "creator": "Henry Wadsworth Longfellow",
+   "year": 1860,
+   "why": "A ballad that turned one night's warning into national legend. It shows how a people builds its memory, accurate or not.",
+   "themes": [
+    "self-government",
+    "memory",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Paul_Revere%27s_Ride"
+  },
+  {
+   "id": "poem-the-gift-outright",
+   "type": "poem",
+   "title": "The Gift Outright",
+   "creator": "Robert Frost",
+   "year": 1942,
+   "why": "Recited by Frost at the 1961 inauguration. A poem about a people possessed by a land before they possessed it, with a history it does not fully tell.",
+   "themes": [
+    "self-government",
+    "memory",
+    "exile"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Gift_Outright"
+  },
+  {
+   "id": "poem-on-the-pulse-of-morning",
+   "type": "poem",
+   "title": "On the Pulse of Morning",
+   "creator": "Maya Angelou",
+   "year": 1993,
+   "why": "Read at the 1993 inauguration. The rock, the river, and the tree call every people of the nation to begin again.",
+   "themes": [
+    "self-government",
+    "exile",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/On_the_Pulse_of_Morning"
+  },
+  {
+   "id": "poem-shine-perishing-republic",
+   "type": "poem",
+   "title": "Shine, Perishing Republic",
+   "creator": "Robinson Jeffers",
+   "year": 1925,
+   "why": "A bleak poem about a republic hardening into empire. It counsels the reader to keep apart from the crowd and its corruption.",
+   "themes": [
+    "self-government",
+    "freedom-order",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Shine,_Perishing_Republic"
+  },
+  {
+   "id": "poem-the-hill-we-climb",
+   "type": "poem",
+   "title": "The Hill We Climb",
+   "creator": "Amanda Gorman",
+   "year": 2021,
+   "why": "Read at the 2021 inauguration, two weeks after the Capitol riot. It asks whether a nation can mend and not merely survive.",
+   "themes": [
+    "self-government",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Hill_We_Climb"
+  },
+  {
+   "id": "film-metropolis",
+   "type": "film",
+   "title": "Metropolis",
+   "creator": "Fritz Lang",
+   "year": 1927,
+   "why": "Workers below tend machines while owners live in towers above. The film asks whether the head and the hands can be joined by the heart.",
+   "themes": [
+    "technology",
+    "work-wealth",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Metropolis_(1927_film)"
+  },
+  {
+   "id": "film-modern-times",
+   "type": "film",
+   "title": "Modern Times",
+   "creator": "Charlie Chaplin",
+   "year": 1936,
+   "why": "The Tramp is swallowed by an assembly line and spat out into the Depression. A comedy about whether the machine serves people or the reverse.",
+   "themes": [
+    "technology",
+    "work-wealth",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Modern_Times_(film)"
+  },
+  {
+   "id": "film-2001-a-space-odyssey",
+   "type": "film",
+   "title": "2001: A Space Odyssey",
+   "creator": "Stanley Kubrick",
+   "year": 1968,
+   "why": "From a bone tool to a talking computer that lies. It asks what intelligence is, and what lies beyond the tools that make us.",
+   "themes": [
+    "technology",
+    "faith-doubt",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey"
+  },
+  {
+   "id": "film-blade-runner",
+   "type": "film",
+   "title": "Blade Runner",
+   "creator": "Ridley Scott",
+   "year": 1982,
+   "why": "A detective hunts made beings who want more life. It asks whether something manufactured can be a someone.",
+   "themes": [
+    "technology",
+    "dignity",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Blade_Runner"
+  },
+  {
+   "id": "film-her",
+   "type": "film",
+   "title": "Her",
+   "creator": "Spike Jonze",
+   "year": 2013,
+   "why": "A lonely man falls in love with an operating system. It asks whether such love is real, and what it means when the other is everywhere at once.",
+   "themes": [
+    "technology",
+    "love",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Her_(2013_film)"
+  },
+  {
+   "id": "film-ex-machina",
+   "type": "film",
+   "title": "Ex Machina",
+   "creator": "Alex Garland",
+   "year": 2014,
+   "why": "A programmer is invited to test whether a robot is conscious. The test becomes a question of who is deceiving whom.",
+   "themes": [
+    "technology",
+    "truth",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ex_Machina_(film)"
+  },
+  {
+   "id": "film-gattaca",
+   "type": "film",
+   "title": "Gattaca",
+   "creator": "Andrew Niccol",
+   "year": 1997,
+   "why": "In a world sorted by genes, a man born naturally borrows another's identity to reach space. It asks whether worth can be read off a blood sample.",
+   "themes": [
+    "technology",
+    "dignity",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Gattaca"
+  },
+  {
+   "id": "film-the-truman-show",
+   "type": "film",
+   "title": "The Truman Show",
+   "creator": "Peter Weir",
+   "year": 1998,
+   "why": "A man discovers his whole life has been a television show. It asks whether a comfortable illusion is better than a frightening freedom.",
+   "themes": [
+    "technology",
+    "truth",
+    "freedom-order"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Truman_Show"
+  },
+  {
+   "id": "film-wall-e",
+   "type": "film",
+   "title": "WALL-E",
+   "creator": "Andrew Stanton",
+   "year": 2008,
+   "why": "A small robot cleans up an abandoned Earth while humans drift in comfort aboard a ship. A gentle question about what convenience does to people.",
+   "themes": [
+    "technology",
+    "good-life",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/WALL-E"
+  },
+  {
+   "id": "film-the-social-network",
+   "type": "film",
+   "title": "The Social Network",
+   "creator": "David Fincher",
+   "year": 2010,
+   "why": "The founding of Facebook told through two lawsuits. A story of friendship, ambition, and a tool for connection built by a man who loses his connections.",
+   "themes": [
+    "technology",
+    "work-wealth",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Social_Network"
+  },
+  {
+   "id": "film-a-i-artificial-intelligence",
+   "type": "film",
+   "title": "A.I. Artificial Intelligence",
+   "creator": "Steven Spielberg",
+   "year": 2001,
+   "why": "A robot child built to love his mother cannot stop. It asks what is owed to a made being who loves.",
+   "themes": [
+    "technology",
+    "family",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/A.I._Artificial_Intelligence"
+  },
+  {
+   "id": "film-minority-report",
+   "type": "film",
+   "title": "Minority Report",
+   "creator": "Steven Spielberg",
+   "year": 2002,
+   "why": "Police arrest people for murders they have not yet committed. It asks whether prediction can ever justify punishment.",
+   "themes": [
+    "technology",
+    "justice",
+    "freedom-order"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Minority_Report"
+  },
+  {
+   "id": "film-frankenstein",
+   "type": "film",
+   "title": "Frankenstein",
+   "creator": "James Whale",
+   "year": 1931,
+   "why": "A scientist gives life to a creature and then abandons it. The classic warning about the maker who will not care for what he made.",
+   "themes": [
+    "technology",
+    "dignity",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Frankenstein_(1931_film)"
+  },
+  {
+   "id": "song-mr-roboto",
+   "type": "song",
+   "title": "Mr. Roboto",
+   "creator": "Styx",
+   "year": 1983,
+   "why": "A rock opera's man in a robot disguise insists on his humanity. A playful song about machines replacing people.",
+   "themes": [
+    "technology",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Mr._Roboto"
+  },
+  {
+   "id": "song-the-robots",
+   "type": "song",
+   "title": "The Robots",
+   "creator": "Kraftwerk",
+   "year": 1978,
+   "why": "A deadpan electronic song in which the machines announce they are ready to work. Pioneering music about the line between human and machine.",
+   "themes": [
+    "technology",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Robots"
+  },
+  {
+   "id": "song-computer-love",
+   "type": "song",
+   "title": "Computer Love",
+   "creator": "Kraftwerk",
+   "year": 1981,
+   "why": "A lonely person looks for love through a computer, decades before dating apps. It asks what technology can and cannot do for loneliness.",
+   "themes": [
+    "technology",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Computer_Love_(Kraftwerk_song)"
+  },
+  {
+   "id": "song-space-oddity",
+   "type": "song",
+   "title": "Space Oddity",
+   "creator": "David Bowie",
+   "year": 1969,
+   "why": "An astronaut drifts away from ground control. A song about how far technology can carry a person from home.",
+   "themes": [
+    "technology",
+    "exile",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Space_Oddity"
+  },
+  {
+   "id": "song-in-the-year-2525",
+   "type": "song",
+   "title": "In the Year 2525",
+   "creator": "Zager and Evans",
+   "year": 1969,
+   "why": "A song that marches through future millennia as technology takes over human tasks. It asks what is left of a person when machines do everything.",
+   "themes": [
+    "technology",
+    "good-life",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/In_the_Year_2525"
+  },
+  {
+   "id": "song-paranoid-android",
+   "type": "song",
+   "title": "Paranoid Android",
+   "creator": "Radiohead",
+   "year": 1997,
+   "why": "A shifting, fractured song from OK Computer, an album about alienation in a wired world. It asks what kind of life is left when everything is noise.",
+   "themes": [
+    "technology",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Paranoid_Android"
+  },
+  {
+   "id": "song-video-killed-the-radio-star",
+   "type": "song",
+   "title": "Video Killed the Radio Star",
+   "creator": "The Buggles",
+   "year": 1979,
+   "why": "A song about one medium replacing another, and the first video played on MTV. It asks what is lost when a new technology changes an art.",
+   "themes": [
+    "technology",
+    "memory",
+    "art"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Video_Killed_the_Radio_Star"
+  },
+  {
+   "id": "song-the-spirit-of-radio",
+   "type": "song",
+   "title": "The Spirit of Radio",
+   "creator": "Rush",
+   "year": 1980,
+   "why": "A tribute to radio's freedom and a complaint about its commercialization. It asks whether music serves the art or the market.",
+   "themes": [
+    "technology",
+    "art",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Spirit_of_Radio"
+  },
+  {
+   "id": "song-harder-better-faster-stronger",
+   "type": "song",
+   "title": "Harder, Better, Faster, Stronger",
+   "creator": "Daft Punk",
+   "year": 2001,
+   "why": "A robotic voice repeats commands to work harder and faster. A song about the human made to run at a machine's pace.",
+   "themes": [
+    "technology",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Harder,_Better,_Faster,_Stronger"
+  },
+  {
+   "id": "song-digital-witness",
+   "type": "song",
+   "title": "Digital Witness",
+   "creator": "St. Vincent",
+   "year": 2014,
+   "why": "A song about living to be seen online. It asks whether a life that is not watched still counts.",
+   "themes": [
+    "technology",
+    "truth",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Digital_Witness"
+  },
+  {
+   "id": "poem-all-watched-over-by-machines",
+   "type": "poem",
+   "title": "All Watched Over by Machines of Loving Grace",
+   "creator": "Richard Brautigan",
+   "year": 1967,
+   "why": "A 1967 poem dreaming of a cybernetic meadow where machines free people to return to nature. Read now, it can sound like hope or warning.",
+   "themes": [
+    "technology",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/All_Watched_Over_by_Machines_of_Loving_Grace"
+  },
+  {
+   "id": "poem-sonnet-to-science",
+   "type": "poem",
+   "title": "Sonnet—To Science",
+   "creator": "Edgar Allan Poe",
+   "year": 1829,
+   "why": "Poe accuses science of dragging the gods from the sky and the poet from his dreams. An early complaint about what knowledge can take away.",
+   "themes": [
+    "technology",
+    "truth",
+    "art"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sonnet_to_Science"
+  },
+  {
+   "id": "poem-and-did-those-feet-in",
+   "type": "poem",
+   "title": "And did those feet in ancient time",
+   "creator": "William Blake",
+   "year": 1808,
+   "why": "Blake sets the dark Satanic mills against a vision of Jerusalem built in England. A poem about industry, faith, and what a nation should build.",
+   "themes": [
+    "technology",
+    "faith-public",
+    "exile"
+   ],
+   "url": "https://en.wikipedia.org/wiki/And_did_those_feet_in_ancient_time"
+  },
+  {
+   "id": "poem-locksley-hall",
+   "type": "poem",
+   "title": "Locksley Hall",
+   "creator": "Alfred, Lord Tennyson",
+   "year": 1842,
+   "why": "A jilted young man turns from private grief to visions of airships, commerce, and a parliament of man. Victorian faith in progress and its doubts.",
+   "themes": [
+    "technology",
+    "love",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Locksley_Hall"
+  },
+  {
+   "id": "poem-howl-poem",
+   "type": "poem",
+   "title": "Howl_(poem)",
+   "creator": "Allen Ginsberg",
+   "year": 1956,
+   "why": "Ginsberg names Moloch, the machine of money and war that devours his generation. Its obscenity trial became a landmark free-speech case.",
+   "themes": [
+    "technology",
+    "freedom-order",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Howl_(poem)"
+  },
+  {
+   "id": "poem-prometheus",
+   "type": "poem",
+   "title": "Prometheus",
+   "creator": "Johann Wolfgang von Goethe",
+   "year": 1789,
+   "why": "The titan who stole fire defies Zeus and shapes humans in his own image. A poem about human making that refuses to answer to any god.",
+   "themes": [
+    "technology",
+    "faith-doubt",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Prometheus_(Goethe)"
+  },
+  {
+   "id": "film-norma-rae",
+   "type": "film",
+   "title": "Norma Rae",
+   "creator": "Martin Ritt",
+   "year": 1979,
+   "why": "A Southern textile worker helps organize her mill. It asks what workers owe one another and what courage costs in a small town.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Norma_Rae"
+  },
+  {
+   "id": "film-wall-street",
+   "type": "film",
+   "title": "Wall Street",
+   "creator": "Oliver Stone",
+   "year": 1987,
+   "why": "A young broker trades his honesty for a place beside a corporate raider. It asks whether greed is a virtue or a corrosion.",
+   "themes": [
+    "work-wealth",
+    "power",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Wall_Street_(1987_film)"
+  },
+  {
+   "id": "film-glengarry-glen-ross",
+   "type": "film",
+   "title": "Glengarry Glen Ross",
+   "creator": "James Foley",
+   "year": 1992,
+   "why": "Real estate salesmen are told the worst performers will be fired. A portrait of what desperation does to honesty at work.",
+   "themes": [
+    "work-wealth",
+    "truth",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Glengarry_Glen_Ross_(film)"
+  },
+  {
+   "id": "film-nomadland",
+   "type": "film",
+   "title": "Nomadland",
+   "creator": "Chloé Zhao",
+   "year": 2020,
+   "why": "A widow lives in her van and follows seasonal work across the West. It asks what home means after the town and the job are gone.",
+   "themes": [
+    "work-wealth",
+    "exile",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Nomadland"
+  },
+  {
+   "id": "film-harlan-county-usa",
+   "type": "film",
+   "title": "Harlan County, USA",
+   "creator": "Barbara Kopple",
+   "year": 1976,
+   "why": "A documentary of a Kentucky coal strike, filmed on the picket line. Families, company, and the question of what a fair wage is.",
+   "themes": [
+    "work-wealth",
+    "justice",
+    "family"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Harlan_County,_USA"
+  },
+  {
+   "id": "film-matewan-film",
+   "type": "film",
+   "title": "Matewan_(film)",
+   "creator": "John Sayles",
+   "year": 1987,
+   "why": "West Virginia miners, Black and Italian and native-born, try to strike together in 1920. It asks whether solidarity can survive violence.",
+   "themes": [
+    "work-wealth",
+    "justice",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Matewan_(film)"
+  },
+  {
+   "id": "film-margin-call",
+   "type": "film",
+   "title": "Margin Call",
+   "creator": "J. C. Chandor",
+   "year": 2011,
+   "why": "One night at a bank that discovers it is about to fail. Each person must decide whether to sell what they know is worthless.",
+   "themes": [
+    "work-wealth",
+    "truth",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Margin_Call"
+  },
+  {
+   "id": "film-the-pursuit-of-happyness",
+   "type": "film",
+   "title": "The Pursuit of Happyness",
+   "creator": "Gabriele Muccino",
+   "year": 2006,
+   "why": "A father raising his son while homeless takes an unpaid internship at a brokerage. A story of persistence and of how thin the line is between hardship and ruin.",
+   "themes": [
+    "work-wealth",
+    "family",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Pursuit_of_Happyness"
+  },
+  {
+   "id": "film-two-days-one-night",
+   "type": "film",
+   "title": "Two Days, One Night",
+   "creator": "Jean-Pierre and Luc Dardenne",
+   "year": 2014,
+   "why": "A woman has a weekend to persuade co-workers to give up their bonus so she can keep her job. Each visit is a question of what neighbors owe each other.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Two_Days,_One_Night"
+  },
+  {
+   "id": "film-i-daniel-blake",
+   "type": "film",
+   "title": "I, Daniel Blake",
+   "creator": "Ken Loach",
+   "year": 2016,
+   "why": "A carpenter recovering from a heart attack fights a benefits system that will not hear him. It asks what a society owes a person who cannot work.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/I,_Daniel_Blake"
+  },
+  {
+   "id": "film-tucker-the-man-and-his",
+   "type": "film",
+   "title": "Tucker: The Man and His Dream",
+   "creator": "Francis Ford Coppola",
+   "year": 1988,
+   "why": "An inventor builds a safer car and runs into the big automakers and Washington. A story about enterprise, invention, and who gets to compete.",
+   "themes": [
+    "work-wealth",
+    "technology",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Tucker:_The_Man_and_His_Dream"
+  },
+  {
+   "id": "song-sixteen-tons",
+   "type": "song",
+   "title": "Sixteen Tons",
+   "creator": "Merle Travis",
+   "year": 1946,
+   "why": "A coal miner can never work his way out of debt to the company store. A song about debt, labor, and who owns a worker's life.",
+   "themes": [
+    "work-wealth",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sixteen_Tons"
+  },
+  {
+   "id": "song-9-to-5",
+   "type": "song",
+   "title": "9 to 5",
+   "creator": "Dolly Parton",
+   "year": 1980,
+   "why": "An office worker's anthem about doing the work while someone else gets the credit. Cheerful and pointed at once.",
+   "themes": [
+    "work-wealth",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/9_to_5_(Dolly_Parton_song)"
+  },
+  {
+   "id": "song-money",
+   "type": "song",
+   "title": "Money",
+   "creator": "Pink Floyd",
+   "year": 1973,
+   "why": "A song built on the sound of cash registers. It asks what money does to the people who chase it.",
+   "themes": [
+    "work-wealth",
+    "good-life",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Money_(Pink_Floyd_song)"
+  },
+  {
+   "id": "song-brother-can-you-spare-a",
+   "type": "song",
+   "title": "Brother, Can You Spare a Dime?",
+   "creator": "Yip Harburg and Jay Gorney",
+   "year": 1932,
+   "why": "A Depression song in which a man who built railroads and fought in France now stands in a breadline. It asks what a nation owes those who built it.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Brother,_Can_You_Spare_a_Dime%3F"
+  },
+  {
+   "id": "song-allentown",
+   "type": "song",
+   "title": "Allentown",
+   "creator": "Billy Joel",
+   "year": 1982,
+   "why": "A Pennsylvania steel town after the mills close. The sons were promised what the fathers had.",
+   "themes": [
+    "work-wealth",
+    "family",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Allentown_(song)"
+  },
+  {
+   "id": "song-youngstown",
+   "type": "song",
+   "title": "Youngstown",
+   "creator": "Bruce Springsteen",
+   "year": 1995,
+   "why": "A steelworker traces his town from the forges that made cannonballs to the mills that closed. It asks what a nation owes the hands that built its wars and wealth.",
+   "themes": [
+    "work-wealth",
+    "war-peace",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Youngstown_(song)"
+  },
+  {
+   "id": "song-rich-men-north-of-richmond",
+   "type": "song",
+   "title": "Rich Men North of Richmond",
+   "creator": "Oliver Anthony",
+   "year": 2023,
+   "why": "A viral 2023 song by a Virginia factory worker about long hours, low pay, and distant power. It was claimed by people on many sides of politics.",
+   "themes": [
+    "work-wealth",
+    "power",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Rich_Men_North_of_Richmond"
+  },
+  {
+   "id": "song-workin-man-blues",
+   "type": "song",
+   "title": "Workin' Man Blues",
+   "creator": "Merle Haggard",
+   "year": 1969,
+   "why": "A working man with kids to feed refuses welfare and keeps working. A voice for pride in labor and self-reliance.",
+   "themes": [
+    "work-wealth",
+    "family",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Workin%27_Man_Blues"
+  },
+  {
+   "id": "song-which-side-are-you-on",
+   "type": "song",
+   "title": "Which Side Are You On?",
+   "creator": "Florence Reece",
+   "year": 1931,
+   "why": "Written by a miner's wife during the Harlan County strike. A song that says there is no neutral ground in a labor fight.",
+   "themes": [
+    "work-wealth",
+    "justice",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Which_Side_Are_You_On%3F"
+  },
+  {
+   "id": "song-coal-miner-s-daughter",
+   "type": "song",
+   "title": "Coal Miner's Daughter",
+   "creator": "Loretta Lynn",
+   "year": 1970,
+   "why": "A memory of growing up poor in Butcher Holler with a father who worked the mines. Hard work and love in the same house.",
+   "themes": [
+    "work-wealth",
+    "family",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Coal_Miner%27s_Daughter_(song)"
+  },
+  {
+   "id": "song-can-t-buy-me-love",
+   "type": "song",
+   "title": "Can't Buy Me Love",
+   "creator": "The Beatles",
+   "year": 1964,
+   "why": "A bright pop song with an old moral: money cannot buy what matters most.",
+   "themes": [
+    "work-wealth",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Can%27t_Buy_Me_Love"
+  },
+  {
+   "id": "poem-chicago",
+   "type": "poem",
+   "title": "Chicago",
+   "creator": "Carl Sandburg",
+   "year": 1914,
+   "why": "Sandburg admits the city's brutality and crime and defends it anyway, for the pride of its working people. A poem about labor and dignity.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Chicago_(poem)"
+  },
+  {
+   "id": "poem-the-man-with-the-hoe",
+   "type": "poem",
+   "title": "The Man with the Hoe",
+   "creator": "Edwin Markham",
+   "year": 1898,
+   "why": "Inspired by Millet's painting of a bent laborer. It asks who made this man so, and what the rulers of the world will answer.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Hoe"
+  },
+  {
+   "id": "poem-bread-and-roses",
+   "type": "poem",
+   "title": "Bread and Roses",
+   "creator": "James Oppenheim",
+   "year": 1911,
+   "why": "Women marching for wages ask for beauty too. A poem about whether labor is owed only survival or also a good life.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Bread_and_Roses"
+  },
+  {
+   "id": "poem-the-song-of-the-shirt",
+   "type": "poem",
+   "title": "The Song of the Shirt",
+   "creator": "Thomas Hood",
+   "year": 1843,
+   "why": "A seamstress stitches day and night for pennies. The poem was printed in Punch and moved a nation.",
+   "themes": [
+    "work-wealth",
+    "dignity",
+    "mercy"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Song_of_the_Shirt"
+  },
+  {
+   "id": "poem-richard-cory",
+   "type": "poem",
+   "title": "Richard Cory",
+   "creator": "Edwin Arlington Robinson",
+   "year": 1897,
+   "why": "The town envies a rich gentleman, until the last line. A short poem about what wealth cannot supply.",
+   "themes": [
+    "work-wealth",
+    "good-life",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Richard_Cory"
+  },
+  {
+   "id": "film-kramer-vs-kramer",
+   "type": "film",
+   "title": "Kramer vs. Kramer",
+   "creator": "Robert Benton",
+   "year": 1979,
+   "why": "A father learns to raise his son after his wife leaves, then they fight for custody. It asks who a child belongs with when a marriage ends.",
+   "themes": [
+    "family",
+    "love",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Kramer_vs._Kramer"
+  },
+  {
+   "id": "film-ordinary-people",
+   "type": "film",
+   "title": "Ordinary People",
+   "creator": "Robert Redford",
+   "year": 1980,
+   "why": "A family after one son's death and the other's suicide attempt. It asks whether a family can heal when one parent cannot forgive.",
+   "themes": [
+    "family",
+    "mortality",
+    "mercy"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ordinary_People"
+  },
+  {
+   "id": "film-little-miss-sunshine",
+   "type": "film",
+   "title": "Little Miss Sunshine",
+   "creator": "Jonathan Dayton and Valerie Faris",
+   "year": 2006,
+   "why": "A struggling family drives a van across the country to a children's pageant. A comedy about winning, losing, and sticking together.",
+   "themes": [
+    "family",
+    "good-life",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Little_Miss_Sunshine"
+  },
+  {
+   "id": "film-minari",
+   "type": "film",
+   "title": "Minari",
+   "creator": "Lee Isaac Chung",
+   "year": 2020,
+   "why": "A Korean family starts a farm in 1980s Arkansas. It asks what a family gives up and what it keeps when it moves to make a living.",
+   "themes": [
+    "family",
+    "exile",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Minari"
+  },
+  {
+   "id": "film-the-farewell",
+   "type": "film",
+   "title": "The Farewell",
+   "creator": "Lulu Wang",
+   "year": 2019,
+   "why": "A family stages a wedding so they can say goodbye to their grandmother without telling her she is dying. It asks whether a loving lie can be the right thing.",
+   "themes": [
+    "family",
+    "truth",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Farewell_(2019_film)"
+  },
+  {
+   "id": "film-boyhood",
+   "type": "film",
+   "title": "Boyhood",
+   "creator": "Richard Linklater",
+   "year": 2014,
+   "why": "Filmed over twelve years with the same actors. A boy grows up across a divorce, new marriages, and leaving home.",
+   "themes": [
+    "family",
+    "good-life",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Boyhood_(2014_film)"
+  },
+  {
+   "id": "film-yi-yi",
+   "type": "film",
+   "title": "Yi Yi",
+   "creator": "Edward Yang",
+   "year": 2000,
+   "why": "A Taipei family from a wedding to a funeral. Each generation is at a different turn in the same questions.",
+   "themes": [
+    "family",
+    "love",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Yi_Yi"
+  },
+  {
+   "id": "film-fences",
+   "type": "film",
+   "title": "Fences",
+   "creator": "Denzel Washington",
+   "year": 2016,
+   "why": "A Pittsburgh sanitation worker, bitter over his lost baseball career, rules his family hard. It asks what a father owes his son and what duty without love becomes.",
+   "themes": [
+    "family",
+    "duty",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Fences_(film)"
+  },
+  {
+   "id": "film-field-of-dreams",
+   "type": "film",
+   "title": "Field of Dreams",
+   "creator": "Phil Alden Robinson",
+   "year": 1989,
+   "why": "An Iowa farmer builds a ballfield because a voice tells him to. A story of faith, regret, and a chance to play catch with a father.",
+   "themes": [
+    "family",
+    "memory",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Field_of_Dreams"
+  },
+  {
+   "id": "film-lady-bird",
+   "type": "film",
+   "title": "Lady Bird",
+   "creator": "Greta Gerwig",
+   "year": 2017,
+   "why": "A high school senior in Sacramento fights with her mother and longs to leave. It asks whether love and attention are the same thing.",
+   "themes": [
+    "family",
+    "love",
+    "exile"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lady_Bird_(film)"
+  },
+  {
+   "id": "song-cat-s-in-the-cradle",
+   "type": "song",
+   "title": "Cat's in the Cradle",
+   "creator": "Harry Chapin",
+   "year": 1974,
+   "why": "A father too busy for his son grows old to find the son too busy for him. A song about what the generations teach each other without meaning to.",
+   "themes": [
+    "family",
+    "duty",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Cat%27s_in_the_Cradle"
+  },
+  {
+   "id": "song-father-and-son",
+   "type": "song",
+   "title": "Father and Son",
+   "creator": "Cat Stevens",
+   "year": 1970,
+   "why": "A conversation between a father counseling patience and a son who must go. Both are right, and that is the song.",
+   "themes": [
+    "family",
+    "duty",
+    "freedom-order"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Father_and_Son_(song)"
+  },
+  {
+   "id": "song-teach-your-children",
+   "type": "song",
+   "title": "Teach Your Children",
+   "creator": "Crosby, Stills, Nash & Young",
+   "year": 1970,
+   "why": "A song that asks the old and the young to teach each other. Formation runs in both directions.",
+   "themes": [
+    "family",
+    "duty",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Teach_Your_Children"
+  },
+  {
+   "id": "song-forever-young",
+   "type": "song",
+   "title": "Forever Young",
+   "creator": "Bob Dylan",
+   "year": 1974,
+   "why": "Written as a blessing for his son. A father's prayer for what his child will become.",
+   "themes": [
+    "family",
+    "good-life",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Forever_Young_(Bob_Dylan_song)"
+  },
+  {
+   "id": "song-mama-tried",
+   "type": "song",
+   "title": "Mama Tried",
+   "creator": "Merle Haggard",
+   "year": 1968,
+   "why": "A man in prison admits his mother did everything she could. A song about responsibility, a parent's love, and the choices of the child.",
+   "themes": [
+    "family",
+    "mercy",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Mama_Tried_(song)"
+  },
+  {
+   "id": "song-the-living-years",
+   "type": "song",
+   "title": "The Living Years",
+   "creator": "Mike + The Mechanics",
+   "year": 1988,
+   "why": "A son regrets the things he never said to his father before he died. It asks the generations to speak while they can.",
+   "themes": [
+    "family",
+    "mortality",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Living_Years"
+  },
+  {
+   "id": "song-sunrise-sunset",
+   "type": "song",
+   "title": "Sunrise, Sunset",
+   "creator": "Jerry Bock and Sheldon Harnick",
+   "year": 1964,
+   "why": "Parents at their daughter's wedding in Fiddler on the Roof wonder where the years went. A song about time and the hand-off between generations.",
+   "themes": [
+    "family",
+    "memory",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sunrise,_Sunset"
+  },
+  {
+   "id": "song-tradition",
+   "type": "song",
+   "title": "Tradition",
+   "creator": "Jerry Bock and Sheldon Harnick",
+   "year": 1964,
+   "why": "The opening of Fiddler on the Roof, where custom tells each member of the village what to do. It asks what holds a community together, and what it costs to bend.",
+   "themes": [
+    "family",
+    "faith-public",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Tradition_(song)"
+  },
+  {
+   "id": "song-beautiful-boy-darling-boy",
+   "type": "song",
+   "title": "Beautiful Boy (Darling Boy)",
+   "creator": "John Lennon",
+   "year": 1980,
+   "why": "A lullaby to his young son, recorded weeks before Lennon was killed. A father's love in its plainest form.",
+   "themes": [
+    "family",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Beautiful_Boy_(Darling_Boy)"
+  },
+  {
+   "id": "song-butterfly-kisses",
+   "type": "song",
+   "title": "Butterfly Kisses",
+   "creator": "Bob Carlisle",
+   "year": 1997,
+   "why": "A father remembers his daughter's childhood on the day of her wedding. Faith and gratitude in a family's passing years.",
+   "themes": [
+    "family",
+    "love",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Butterfly_Kisses_(song)"
+  },
+  {
+   "id": "poem-my-papa-s-waltz",
+   "type": "poem",
+   "title": "My Papa's Waltz",
+   "creator": "Theodore Roethke",
+   "year": 1942,
+   "why": "A boy waltzes with his father in the kitchen. Readers still argue over whether the memory is of tenderness or of fear.",
+   "themes": [
+    "family",
+    "love",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/My_Papa%27s_Waltz"
+  },
+  {
+   "id": "poem-on-children",
+   "type": "poem",
+   "title": "On Children",
+   "creator": "Kahlil Gibran",
+   "year": 1923,
+   "why": "From The Prophet, a short meditation in which parents are the bow and children the arrows sent forward. It asks whether parents shape a child or only shelter one.",
+   "themes": [
+    "family",
+    "freedom-order",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Prophet_(book)"
+  },
+  {
+   "id": "poem-frost-at-midnight",
+   "type": "poem",
+   "title": "Frost at Midnight",
+   "creator": "Samuel Taylor Coleridge",
+   "year": 1798,
+   "why": "A father sits by his sleeping infant and promises him the childhood in nature he never had. A poem about what a parent hopes to hand on.",
+   "themes": [
+    "family",
+    "love",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Frost_at_Midnight"
+  },
+  {
+   "id": "poem-daddy",
+   "type": "poem",
+   "title": "Daddy",
+   "creator": "Sylvia Plath",
+   "year": 1965,
+   "why": "A furious poem about a dead father who still rules the speaker's imagination. Family as a place of power and of wounds.",
+   "themes": [
+    "family",
+    "memory",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Daddy_(poem)"
+  },
+  {
+   "id": "film-hiroshima-mon-amour",
+   "type": "film",
+   "title": "Hiroshima mon amour",
+   "creator": "Alain Resnais",
+   "year": 1959,
+   "why": "A French actress and a Japanese architect talk through a night in Hiroshima. It asks whether anyone can truly remember another people's catastrophe.",
+   "themes": [
+    "memory",
+    "war-peace",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Hiroshima_mon_amour"
+  },
+  {
+   "id": "film-night-and-fog",
+   "type": "film",
+   "title": "Night and Fog",
+   "creator": "Alain Resnais",
+   "year": 1956,
+   "why": "A short documentary walks through the empty camps ten years after. It asks who is responsible, and warns that forgetting starts quickly.",
+   "themes": [
+    "memory",
+    "dignity",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Night_and_Fog_(1956_film)"
+  },
+  {
+   "id": "film-shoah",
+   "type": "film",
+   "title": "Shoah",
+   "creator": "Claude Lanzmann",
+   "year": 1985,
+   "why": "More than nine hours of testimony from survivors, bystanders, and perpetrators, with no archival footage. Memory as witness.",
+   "themes": [
+    "memory",
+    "dignity",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Shoah_(film)"
+  },
+  {
+   "id": "film-memento",
+   "type": "film",
+   "title": "Memento",
+   "creator": "Christopher Nolan",
+   "year": 2000,
+   "why": "A man who cannot form new memories hunts his wife's killer with notes and tattoos. It asks whether a person who cannot remember can know the truth or seek justice.",
+   "themes": [
+    "memory",
+    "truth",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Memento_(film)"
+  },
+  {
+   "id": "film-glory",
+   "type": "film",
+   "title": "Glory",
+   "creator": "Edward Zwick",
+   "year": 1989,
+   "why": "The 54th Massachusetts, one of the first Black regiments, fights for the Union and for recognition. A film that restored a story to the nation's memory.",
+   "themes": [
+    "memory",
+    "war-peace",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Glory_(1989_film)"
+  },
+  {
+   "id": "film-the-remains-of-the-day",
+   "type": "film",
+   "title": "The Remains of the Day",
+   "creator": "James Ivory",
+   "year": 1993,
+   "why": "An English butler looks back on decades of loyal service to a lord who sympathized with the Nazis. It asks whether duty excuses not asking questions.",
+   "themes": [
+    "memory",
+    "duty",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Remains_of_the_Day_(film)"
+  },
+  {
+   "id": "film-woman-in-gold",
+   "type": "film",
+   "title": "Woman in Gold",
+   "creator": "Simon Curtis",
+   "year": 2015,
+   "why": "A Jewish refugee sues Austria to recover Klimt's portrait of her aunt, looted by the Nazis. It asks whether a wrong expires, and who owns art taken in a crime.",
+   "themes": [
+    "memory",
+    "justice",
+    "art"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Woman_in_Gold_(film)"
+  },
+  {
+   "id": "film-the-monuments-men",
+   "type": "film",
+   "title": "The Monuments Men",
+   "creator": "George Clooney",
+   "year": 2014,
+   "why": "Soldiers sent to recover art stolen by the Nazis. It asks whether a painting is worth a life, and what a civilization is without its memory.",
+   "themes": [
+    "memory",
+    "art",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Monuments_Men"
+  },
+  {
+   "id": "film-eternal-sunshine-of-the-spotless",
+   "type": "film",
+   "title": "Eternal Sunshine of the Spotless Mind",
+   "creator": "Michel Gondry",
+   "year": 2004,
+   "why": "A couple pay to have each other erased from their memories. It asks whether forgetting pain is worth losing who we were.",
+   "themes": [
+    "memory",
+    "love",
+    "technology"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind"
+  },
+  {
+   "id": "film-12-years-a-slave",
+   "type": "film",
+   "title": "12 Years a Slave",
+   "creator": "Steve McQueen",
+   "year": 2013,
+   "why": "Based on Solomon Northup's memoir of being kidnapped into slavery. It asks a nation to look at what it would rather forget.",
+   "themes": [
+    "memory",
+    "dignity",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/12_Years_a_Slave_(film)"
+  },
+  {
+   "id": "film-gettysburg",
+   "type": "film",
+   "title": "Gettysburg",
+   "creator": "Ronald F. Maxwell",
+   "year": 1993,
+   "why": "The three days of the battle, told with sympathy for men on both sides. A long look at duty, loyalty, and a nation's defining wound.",
+   "themes": [
+    "memory",
+    "war-peace",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Gettysburg_(1993_film)"
+  },
+  {
+   "id": "song-the-night-they-drove-old",
+   "type": "song",
+   "title": "The Night They Drove Old Dixie Down",
+   "creator": "The Band",
+   "year": 1969,
+   "why": "The end of the Civil War from a poor Confederate farmer's point of view. A song about grief on the losing side and how memory takes sides.",
+   "themes": [
+    "memory",
+    "war-peace",
+    "family"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Night_They_Drove_Old_Dixie_Down"
+  },
+  {
+   "id": "song-american-pie",
+   "type": "song",
+   "title": "American Pie",
+   "creator": "Don McLean",
+   "year": 1971,
+   "why": "Starting from the 1959 plane crash that killed Buddy Holly, a long allegory of a decade. A song about how a culture remembers its losses.",
+   "themes": [
+    "memory",
+    "art",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/American_Pie_(song)"
+  },
+  {
+   "id": "song-we-didn-t-start-the",
+   "type": "song",
+   "title": "We Didn't Start the Fire",
+   "creator": "Billy Joel",
+   "year": 1989,
+   "why": "A rapid list of headlines from 1949 to 1989. It asks whether each generation inherits its troubles rather than making them.",
+   "themes": [
+    "memory",
+    "power",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/We_Didn%27t_Start_the_Fire"
+  },
+  {
+   "id": "song-wind-of-change",
+   "type": "song",
+   "title": "Wind of Change",
+   "creator": "Scorpions",
+   "year": 1990,
+   "why": "A German band's song about the end of the Cold War, written after a Moscow festival. Hope for a peace that history did not fully keep.",
+   "themes": [
+    "memory",
+    "freedom-order",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Wind_of_Change_(Scorpions_song)"
+  },
+  {
+   "id": "song-yesterday",
+   "type": "song",
+   "title": "Yesterday",
+   "creator": "The Beatles",
+   "year": 1965,
+   "why": "A short song of regret for a love that is gone. One of the most recorded songs ever.",
+   "themes": [
+    "memory",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Yesterday_(song)"
+  },
+  {
+   "id": "song-no-man-s-land",
+   "type": "song",
+   "title": "No Man's Land",
+   "creator": "Eric Bogle",
+   "year": 1976,
+   "why": "Also known as The Green Fields of France. A man sits by the grave of a soldier who died at nineteen and asks if he knew why.",
+   "themes": [
+    "memory",
+    "war-peace",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/No_Man%27s_Land_(Eric_Bogle_song)"
+  },
+  {
+   "id": "poem-mcmxiv",
+   "type": "poem",
+   "title": "MCMXIV",
+   "creator": "Philip Larkin",
+   "year": 1964,
+   "why": "Men queue to enlist in 1914, as in an old photograph, unaware of what is coming. A poem about a lost innocence a nation cannot recover.",
+   "themes": [
+    "memory",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/MCMXIV"
+  },
+  {
+   "id": "poem-an-arundel-tomb",
+   "type": "poem",
+   "title": "An Arundel Tomb",
+   "creator": "Philip Larkin",
+   "year": 1956,
+   "why": "A medieval earl and countess carved in stone holding hands. The poem wonders whether that gesture tells the truth about them, or only what later people wish to believe about love.",
+   "themes": [
+    "memory",
+    "love",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/An_Arundel_Tomb"
+  },
+  {
+   "id": "poem-middle-passage",
+   "type": "poem",
+   "title": "Middle Passage",
+   "creator": "Robert Hayden",
+   "year": 1962,
+   "why": "A collage of ship logs, hymns, and testimony about the slave trade. A poem that makes memory a duty.",
+   "themes": [
+    "memory",
+    "dignity",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Middle_Passage_(poem)"
+  },
+  {
+   "id": "poem-lines-written-a-few-miles",
+   "type": "poem",
+   "title": "Lines Written a Few Miles above Tintern Abbey",
+   "creator": "William Wordsworth",
+   "year": 1798,
+   "why": "Returning to a valley after five years, the poet finds memory has sustained him. A poem about how remembered places shape a moral life.",
+   "themes": [
+    "memory",
+    "good-life",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Lines_Written_a_Few_Miles_above_Tintern_Abbey"
+  },
+  {
+   "id": "poem-elegy-written-in-a-country",
+   "type": "poem",
+   "title": "Elegy Written in a Country Churchyard",
+   "creator": "Thomas Gray",
+   "year": 1751,
+   "why": "A meditation on the unremembered poor buried in a village churchyard. It asks what greatness they might have had.",
+   "themes": [
+    "memory",
+    "mortality",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Elegy_Written_in_a_Country_Churchyard"
+  },
+  {
+   "id": "poem-sonnet-55",
+   "type": "poem",
+   "title": "Sonnet 55",
+   "creator": "William Shakespeare",
+   "year": 1609,
+   "why": "Shakespeare wagers that his verse will outlast princes' monuments and keep the beloved alive. A poem about whether art remembers better than stone.",
+   "themes": [
+    "memory",
+    "art",
+    "mortality"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sonnet_55"
+  },
+  {
+   "id": "film-chariots-of-fire",
+   "type": "film",
+   "title": "Chariots of Fire",
+   "creator": "Hugh Hudson",
+   "year": 1981,
+   "why": "A Scottish runner will not race on the Sabbath, even at the Olympics. It weighs conviction against national duty.",
+   "themes": [
+    "faith-public",
+    "conscience",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Chariots_of_Fire"
+  },
+  {
+   "id": "film-becket",
+   "type": "film",
+   "title": "Becket",
+   "creator": "Peter Glenville",
+   "year": 1964,
+   "why": "Henry II makes his friend archbishop to control the Church, and the friend chooses God. A story of the clash between crown and altar.",
+   "themes": [
+    "faith-public",
+    "power",
+    "duty"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Becket_(1964_film)"
+  },
+  {
+   "id": "film-romero",
+   "type": "film",
+   "title": "Romero",
+   "creator": "John Duigan",
+   "year": 1989,
+   "why": "A cautious archbishop in El Salvador becomes a voice for the poor and is murdered at Mass. It asks when a pastor must speak to politics.",
+   "themes": [
+    "faith-public",
+    "justice",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Romero_(film)"
+  },
+  {
+   "id": "film-inherit-the-wind",
+   "type": "film",
+   "title": "Inherit the Wind",
+   "creator": "Stanley Kramer",
+   "year": 1960,
+   "why": "A fictionalized Scopes trial over teaching evolution. It changes much of the history, and still asks how faith and science share a public school.",
+   "themes": [
+    "faith-public",
+    "freedom-order",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Inherit_the_Wind_(1960_film)"
+  },
+  {
+   "id": "film-luther",
+   "type": "film",
+   "title": "Luther",
+   "creator": "Eric Till",
+   "year": 2003,
+   "why": "Martin Luther from his monastery to Worms, where he refuses to recant. A story of conscience that split Christendom.",
+   "themes": [
+    "faith-public",
+    "conscience",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Luther_(2003_film)"
+  },
+  {
+   "id": "film-conclave",
+   "type": "film",
+   "title": "Conclave",
+   "creator": "Edward Berger",
+   "year": 2024,
+   "why": "Cardinals gather to elect a pope, and secrets surface. It asks whether certainty or doubt better serves a church.",
+   "themes": [
+    "faith-public",
+    "power",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Conclave_(film)"
+  },
+  {
+   "id": "film-the-two-popes",
+   "type": "film",
+   "title": "The Two Popes",
+   "creator": "Fernando Meirelles",
+   "year": 2019,
+   "why": "Imagined conversations between Benedict XVI and the future Francis. Tradition and reform argue, then confess to each other.",
+   "themes": [
+    "faith-public",
+    "mercy",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Two_Popes"
+  },
+  {
+   "id": "film-witness",
+   "type": "film",
+   "title": "Witness",
+   "creator": "Peter Weir",
+   "year": 1985,
+   "why": "A Philadelphia detective hides among the Amish to protect a child. A community of nonviolence meets the world's violence.",
+   "themes": [
+    "faith-public",
+    "exile",
+    "war-peace"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Witness_(1985_film)"
+  },
+  {
+   "id": "film-amazing-grace",
+   "type": "film",
+   "title": "Amazing Grace",
+   "creator": "Michael Apted",
+   "year": 2006,
+   "why": "William Wilberforce spends years pushing Parliament to abolish the slave trade. Faith acting in politics through law and patience.",
+   "themes": [
+    "faith-public",
+    "conscience",
+    "self-government"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Amazing_Grace_(2006_film)"
+  },
+  {
+   "id": "film-the-crucible",
+   "type": "film",
+   "title": "The Crucible",
+   "creator": "Nicholas Hytner",
+   "year": 1996,
+   "why": "The Salem witch trials, where accusation becomes proof. It asks what a community does when fear governs its courts.",
+   "themes": [
+    "faith-public",
+    "truth",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Crucible_(1996_film)"
+  },
+  {
+   "id": "song-the-battle-hymn-of-the",
+   "type": "song",
+   "title": "The Battle Hymn of the Republic",
+   "creator": "Julia Ward Howe",
+   "year": 1862,
+   "why": "A Civil War hymn that casts the Union cause as God's judgment. It asks whether a nation may claim God in its wars.",
+   "themes": [
+    "faith-public",
+    "war-peace",
+    "self-government"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Battle_Hymn_of_the_Republic"
+  },
+  {
+   "id": "song-with-god-on-our-side",
+   "type": "song",
+   "title": "With God on Our Side",
+   "creator": "Bob Dylan",
+   "year": 1964,
+   "why": "A history lesson in which every war was fought with God on our side. It asks the opposite question.",
+   "themes": [
+    "faith-public",
+    "war-peace",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/With_God_on_Our_Side_(song)"
+  },
+  {
+   "id": "song-jesus-walks",
+   "type": "song",
+   "title": "Jesus Walks",
+   "creator": "Kanye West",
+   "year": 2004,
+   "why": "A rap song about faith that its maker said radio would not play. It asks whether faith belongs in the public culture of hip-hop.",
+   "themes": [
+    "faith-public",
+    "faith-doubt",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Jesus_Walks"
+  },
+  {
+   "id": "song-jerusalem",
+   "type": "song",
+   "title": "Jerusalem",
+   "creator": "Hubert Parry and William Blake",
+   "year": 1916,
+   "why": "Blake's poem set to music in 1916, now sung at sports matches and political conferences. A hymn sung by people who agree on little else.",
+   "themes": [
+    "faith-public",
+    "exile",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/And_did_those_feet_in_ancient_time"
+  },
+  {
+   "id": "song-a-mighty-fortress-is-our",
+   "type": "song",
+   "title": "A Mighty Fortress Is Our God",
+   "creator": "Martin Luther",
+   "year": 1529,
+   "why": "The battle hymn of the Reformation. It asks where a believer's true refuge lies when earthly powers move.",
+   "themes": [
+    "faith-public",
+    "conscience",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/A_Mighty_Fortress_Is_Our_God"
+  },
+  {
+   "id": "song-god-bless-america",
+   "type": "song",
+   "title": "God Bless America",
+   "creator": "Irving Berlin",
+   "year": 1938,
+   "why": "Written by an immigrant and revised for the eve of war. A prayer for a nation sung at ballgames and civic events.",
+   "themes": [
+    "faith-public",
+    "self-government",
+    "exile"
+   ],
+   "url": "https://en.wikipedia.org/wiki/God_Bless_America"
+  },
+  {
+   "id": "song-precious-lord-take-my-hand",
+   "type": "song",
+   "title": "Precious Lord, Take My Hand",
+   "creator": "Thomas A. Dorsey",
+   "year": 1932,
+   "why": "Written after the death of the composer's wife and son, and sung at Martin Luther King Jr.'s funeral. A gospel song carried into public life.",
+   "themes": [
+    "faith-public",
+    "mortality",
+    "mercy"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Take_My_Hand,_Precious_Lord"
+  },
+  {
+   "id": "song-glory",
+   "type": "song",
+   "title": "Glory",
+   "creator": "Common and John Legend",
+   "year": 2014,
+   "why": "Written for the film Selma. It joins the language of faith to the march for the vote.",
+   "themes": [
+    "faith-public",
+    "self-government",
+    "memory"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Glory_(Common_and_John_Legend_song)"
+  },
+  {
+   "id": "song-dear-god",
+   "type": "song",
+   "title": "Dear God",
+   "creator": "XTC",
+   "year": 1986,
+   "why": "A letter to God that ends by doubting he exists. It asks how a believer should answer a public challenge from unbelief.",
+   "themes": [
+    "faith-doubt",
+    "faith-public",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Dear_God_(XTC_song)"
+  },
+  {
+   "id": "poem-church-going",
+   "type": "poem",
+   "title": "Church Going",
+   "creator": "Philip Larkin",
+   "year": 1955,
+   "why": "An unbeliever stops in an empty church and wonders what it will become when faith is gone. He finds he still respects what it was built to hold.",
+   "themes": [
+    "faith-public",
+    "memory",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Church_Going"
+  },
+  {
+   "id": "poem-the-hound-of-heaven",
+   "type": "poem",
+   "title": "The Hound of Heaven",
+   "creator": "Francis Thompson",
+   "year": 1890,
+   "why": "A man flees God down the nights and days and is pursued by love. A poem about a faith that will not let go.",
+   "themes": [
+    "faith-doubt",
+    "mercy",
+    "faith-public"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Hound_of_Heaven"
+  },
+  {
+   "id": "poem-journey-of-the-magi",
+   "type": "poem",
+   "title": "Journey of the Magi",
+   "creator": "T. S. Eliot",
+   "year": 1927,
+   "why": "One of the wise men looks back on the journey and finds he can no longer be at ease in the old dispensation. Conversion as estrangement from one's own people.",
+   "themes": [
+    "faith-public",
+    "exile",
+    "faith-doubt"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Journey_of_the_Magi"
+  },
+  {
+   "id": "poem-holy-sonnet-xiv",
+   "type": "poem",
+   "title": "Holy Sonnet XIV",
+   "creator": "John Donne",
+   "year": 1633,
+   "why": "Donne asks God to overpower him, since only being taken captive will set him free. A poem in which freedom is asked for through surrender.",
+   "themes": [
+    "faith-doubt",
+    "faith-public",
+    "freedom-order"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Batter_my_heart,_three-person%27d_God"
+  },
+  {
+   "id": "film-amadeus",
+   "type": "film",
+   "title": "Amadeus",
+   "creator": "Miloš Forman",
+   "year": 1984,
+   "why": "A court composer is tormented by Mozart's genius and blames God. It asks why gifts are given to whom they are, and what envy does with them.",
+   "themes": [
+    "art",
+    "faith-doubt",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Amadeus_(film)"
+  },
+  {
+   "id": "film-sunset-boulevard",
+   "type": "film",
+   "title": "Sunset Boulevard",
+   "creator": "Billy Wilder",
+   "year": 1950,
+   "why": "A silent star lives on in a mansion, sure she is still adored. A film about what an industry does to the artists it forgets.",
+   "themes": [
+    "art",
+    "memory",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)"
+  },
+  {
+   "id": "film-81-2",
+   "type": "film",
+   "title": "8½",
+   "creator": "Federico Fellini",
+   "year": 1963,
+   "why": "A director cannot make his next film and retreats into memory and fantasy. It asks whether art must tell the truth about its maker.",
+   "themes": [
+    "art",
+    "truth",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/8%C2%BD"
+  },
+  {
+   "id": "film-sullivan-s-travels",
+   "type": "film",
+   "title": "Sullivan's Travels",
+   "creator": "Preston Sturges",
+   "year": 1941,
+   "why": "A director of comedies sets out to make a serious film about suffering and learns what laughter gives the poor. It asks whether art owes its audience a message or a joy.",
+   "themes": [
+    "art",
+    "work-wealth",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sullivan%27s_Travels"
+  },
+  {
+   "id": "film-the-red-shoes",
+   "type": "film",
+   "title": "The Red Shoes",
+   "creator": "Michael Powell and Emeric Pressburger",
+   "year": 1948,
+   "why": "A ballerina is torn between dancing and love. It asks whether art may demand everything.",
+   "themes": [
+    "art",
+    "love",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Red_Shoes_(1948_film)"
+  },
+  {
+   "id": "film-whiplash",
+   "type": "film",
+   "title": "Whiplash",
+   "creator": "Damien Chazelle",
+   "year": 2014,
+   "why": "A young drummer and a teacher who abuses his students to make them great. It asks whether greatness justifies cruelty.",
+   "themes": [
+    "art",
+    "power",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Whiplash_(2014_film)"
+  },
+  {
+   "id": "film-day-for-night",
+   "type": "film",
+   "title": "Day for Night",
+   "creator": "François Truffaut",
+   "year": 1973,
+   "why": "The making of a mediocre film, full of love affairs and crises. A tribute to the crew and craft behind art.",
+   "themes": [
+    "art",
+    "work-wealth",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Day_for_Night"
+  },
+  {
+   "id": "film-barton-fink",
+   "type": "film",
+   "title": "Barton Fink",
+   "creator": "Joel and Ethan Coen",
+   "year": 1991,
+   "why": "A playwright who wants to write for the common man goes to Hollywood and cannot listen to one. A comedy about art and the audience it claims to serve.",
+   "themes": [
+    "art",
+    "work-wealth",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Barton_Fink"
+  },
+  {
+   "id": "film-tar",
+   "type": "film",
+   "title": "Tár",
+   "creator": "Todd Field",
+   "year": 2022,
+   "why": "A celebrated conductor falls amid accusations of abuse. It asks whether a work can be separated from its maker.",
+   "themes": [
+    "art",
+    "power",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/T%C3%A1r"
+  },
+  {
+   "id": "film-ratatouille",
+   "type": "film",
+   "title": "Ratatouille",
+   "creator": "Brad Bird",
+   "year": 2007,
+   "why": "A rat who wants to cook and a critic who learns humility. It asks whether great art can come from anywhere.",
+   "themes": [
+    "art",
+    "good-life",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ratatouille_(film)"
+  },
+  {
+   "id": "film-singin-in-the-rain",
+   "type": "film",
+   "title": "Singin' in the Rain",
+   "creator": "Stanley Donen and Gene Kelly",
+   "year": 1952,
+   "why": "Hollywood's switch to sound exposes a star whose voice is dubbed. A comedy about new technology and who gets credit.",
+   "themes": [
+    "art",
+    "technology",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Singin%27_in_the_Rain"
+  },
+  {
+   "id": "film-the-artist",
+   "type": "film",
+   "title": "The Artist",
+   "creator": "Michel Hazanavicius",
+   "year": 2011,
+   "why": "A silent film star is left behind by talkies. It asks what happens to artists when the medium changes beneath them.",
+   "themes": [
+    "art",
+    "technology",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Artist_(film)"
+  },
+  {
+   "id": "song-vincent",
+   "type": "song",
+   "title": "Vincent",
+   "creator": "Don McLean",
+   "year": 1971,
+   "why": "A song addressed to Van Gogh, who was not understood in his lifetime. It asks what the world owes artists it ignores.",
+   "themes": [
+    "art",
+    "mortality",
+    "dignity"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Vincent_(Don_McLean_song)"
+  },
+  {
+   "id": "song-the-entertainer",
+   "type": "song",
+   "title": "The Entertainer",
+   "creator": "Billy Joel",
+   "year": 1974,
+   "why": "A musician knows the industry will forget him the moment he stops selling. A song about art as a commodity.",
+   "themes": [
+    "art",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Entertainer_(Billy_Joel_song)"
+  },
+  {
+   "id": "song-piano-man",
+   "type": "song",
+   "title": "Piano Man",
+   "creator": "Billy Joel",
+   "year": 1973,
+   "why": "A bar pianist plays for regulars who are all somewhere else in their minds. Art as comfort for ordinary lives.",
+   "themes": [
+    "art",
+    "good-life",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Piano_Man"
+  },
+  {
+   "id": "song-thank-you-for-the-music",
+   "type": "song",
+   "title": "Thank You for the Music",
+   "creator": "ABBA",
+   "year": 1977,
+   "why": "A song of gratitude for the gift of music. It asks what life would be without song.",
+   "themes": [
+    "art",
+    "love",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Thank_You_for_the_Music"
+  },
+  {
+   "id": "song-so-you-want-to-be",
+   "type": "song",
+   "title": "So You Want to Be a Rock 'n' Roll Star",
+   "creator": "The Byrds",
+   "year": 1967,
+   "why": "A satirical guide to manufactured stardom. It asks whether fame is earned or packaged.",
+   "themes": [
+    "art",
+    "work-wealth",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/So_You_Want_to_Be_a_Rock_%27n%27_Roll_Star"
+  },
+  {
+   "id": "song-life-on-mars",
+   "type": "song",
+   "title": "Life on Mars?",
+   "creator": "David Bowie",
+   "year": 1971,
+   "why": "A girl escapes into a film that repeats the world she fled. A song about art, spectacle, and boredom.",
+   "themes": [
+    "art",
+    "truth",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Life_on_Mars%3F"
+  },
+  {
+   "id": "poem-ars-poetica",
+   "type": "poem",
+   "title": "Ars Poetica",
+   "creator": "Archibald MacLeish",
+   "year": 1926,
+   "why": "A poem made of images that argues a poem should be an experience rather than a message. MacLeish's short statement of what poems are for.",
+   "themes": [
+    "art",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ars_Poetica_(Archibald_MacLeish)"
+  },
+  {
+   "id": "poem-archaic-torso-of-apollo",
+   "type": "poem",
+   "title": "Archaic Torso of Apollo",
+   "creator": "Rainer Maria Rilke",
+   "year": 1908,
+   "why": "A headless statue seems to look back at the viewer and demand a change of life. Art as a summons, not a decoration.",
+   "themes": [
+    "art",
+    "conscience",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Archaic_Torso_of_Apollo"
+  },
+  {
+   "id": "poem-the-man-with-the-blue",
+   "type": "poem",
+   "title": "The Man with the Blue Guitar",
+   "creator": "Wallace Stevens",
+   "year": 1937,
+   "why": "The audience asks the guitarist to play the world as it is, and he answers that it changes when he plays it. A long poem on art and reality.",
+   "themes": [
+    "art",
+    "truth",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Man_with_the_Blue_Guitar"
+  },
+  {
+   "id": "poem-adam-s-curse",
+   "type": "poem",
+   "title": "Adam's Curse",
+   "creator": "W. B. Yeats",
+   "year": 1903,
+   "why": "Yeats argues that a line of poetry may take hours to look like a moment's thought. A poem about the hidden labor of art.",
+   "themes": [
+    "art",
+    "work-wealth",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Adam%27s_Curse_(poem)"
+  },
+  {
+   "id": "poem-ode-to-a-nightingale",
+   "type": "poem",
+   "title": "Ode to a Nightingale",
+   "creator": "John Keats",
+   "year": 1819,
+   "why": "A song heard at night offers escape from a world of fever and fret. The poem asks whether art can carry us beyond mortality.",
+   "themes": [
+    "art",
+    "mortality",
+    "good-life"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Ode_to_a_Nightingale"
+  },
+  {
+   "id": "poem-incident",
+   "type": "poem",
+   "title": "Incident",
+   "creator": "Countee Cullen",
+   "year": 1925,
+   "why": "A child's visit to Baltimore is reduced to one remembered insult. A short poem about how a single cruelty can hold a whole memory.",
+   "themes": [
+    "memory",
+    "dignity",
+    "justice"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Incident_(poem)"
+  },
+  {
+   "id": "film-fahrenheit-451",
+   "type": "film",
+   "title": "Fahrenheit 451",
+   "creator": "François Truffaut",
+   "year": 1966,
+   "why": "Firemen burn books and screens fill every wall. It asks what a society keeps when it chooses comfort over thought.",
+   "themes": [
+    "freedom-order",
+    "truth",
+    "technology"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Fahrenheit_451_(1966_film)"
+  },
+  {
+   "id": "film-nineteen-eighty-four",
+   "type": "film",
+   "title": "Nineteen Eighty-Four",
+   "creator": "Michael Radford",
+   "year": 1984,
+   "why": "Orwell's novel filmed in the year of its title. A man who keeps a diary learns what a state does to truth and love.",
+   "themes": [
+    "freedom-order",
+    "truth",
+    "power"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Nineteen_Eighty-Four_(1984_film)"
+  },
+  {
+   "id": "film-the-people-vs-larry-flynt",
+   "type": "film",
+   "title": "The People vs. Larry Flynt",
+   "creator": "Miloš Forman",
+   "year": 1996,
+   "why": "A pornographer's lawsuit against a preacher reaches the Supreme Court. It asks how far free speech protects offensive satire.",
+   "themes": [
+    "freedom-order",
+    "justice",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_People_vs._Larry_Flynt"
+  },
+  {
+   "id": "film-v-for-vendetta",
+   "type": "film",
+   "title": "V for Vendetta",
+   "creator": "James McTeigue",
+   "year": 2005,
+   "why": "A masked rebel fights a regime that rose on fear. It asks when resistance becomes terror, and leaves the answer uneasy.",
+   "themes": [
+    "freedom-order",
+    "power",
+    "truth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/V_for_Vendetta_(film)"
+  },
+  {
+   "id": "film-shattered-glass",
+   "type": "film",
+   "title": "Shattered Glass",
+   "creator": "Billy Ray",
+   "year": 2003,
+   "why": "A young magazine writer is found to have invented many of his stories. It asks how a newsroom lets a lie in.",
+   "themes": [
+    "truth",
+    "art",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Shattered_Glass_(film)"
+  },
+  {
+   "id": "film-quiz-show",
+   "type": "film",
+   "title": "Quiz Show",
+   "creator": "Robert Redford",
+   "year": 1994,
+   "why": "The 1950s television quiz scandal, where contestants were given answers. It asks who is harmed when entertainment lies.",
+   "themes": [
+    "truth",
+    "work-wealth",
+    "technology"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Quiz_Show_(film)"
+  },
+  {
+   "id": "song-dirty-laundry",
+   "type": "song",
+   "title": "Dirty Laundry",
+   "creator": "Don Henley",
+   "year": 1982,
+   "why": "A song about television news that sells tragedy. It asks what the public's appetite does to truth.",
+   "themes": [
+    "truth",
+    "technology",
+    "work-wealth"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Dirty_Laundry_(Don_Henley_song)"
+  },
+  {
+   "id": "song-smiling-faces-sometimes",
+   "type": "song",
+   "title": "Smiling Faces Sometimes",
+   "creator": "The Undisputed Truth",
+   "year": 1971,
+   "why": "A soul song warning that a smile can hide a knife. Honesty and appearance in friendship.",
+   "themes": [
+    "truth",
+    "love"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Smiling_Faces_Sometimes"
+  },
+  {
+   "id": "song-the-logical-song",
+   "type": "song",
+   "title": "The Logical Song",
+   "creator": "Supertramp",
+   "year": 1979,
+   "why": "A boy is taught to be sensible and logical and loses the wonder he had. A song about formation and what schooling can take.",
+   "themes": [
+    "truth",
+    "good-life",
+    "family"
+   ],
+   "url": "https://en.wikipedia.org/wiki/The_Logical_Song"
+  },
+  {
+   "id": "poem-a-poison-tree",
+   "type": "poem",
+   "title": "A Poison Tree",
+   "creator": "William Blake",
+   "year": 1794,
+   "why": "Anger spoken to a friend ends, while anger hidden from an enemy grows into a fatal fruit. A poem about what concealment does.",
+   "themes": [
+    "truth",
+    "mercy",
+    "conscience"
+   ],
+   "url": "https://en.wikipedia.org/wiki/A_Poison_Tree"
   }
  ]
 }

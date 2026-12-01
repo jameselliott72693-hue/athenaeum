@@ -619,9 +619,9 @@
    ],
    "in_short_edition": true,
    "themes": [
+    "war-peace",
     "power",
-    "duty",
-    "justice"
+    "self-government"
    ],
    "pages": {
     "full": 4,
@@ -1007,8 +1007,9 @@
    ],
    "in_short_edition": false,
    "themes": [
-    "power",
-    "justice"
+    "work-wealth",
+    "technology",
+    "power"
    ],
    "pages": {
     "full": 10,
@@ -1396,7 +1397,7 @@
    "themes": [
     "power",
     "freedom-order",
-    "duty"
+    "self-government"
    ],
    "pages": {
     "full": 15,
@@ -1815,8 +1816,9 @@
    ],
    "in_short_edition": true,
    "themes": [
-    "good-life",
-    "freedom-order"
+    "technology",
+    "work-wealth",
+    "good-life"
    ],
    "pages": {
     "full": 20,
@@ -2267,7 +2269,8 @@
    "in_short_edition": false,
    "themes": [
     "love",
-    "truth"
+    "truth",
+    "family"
    ],
    "pages": {
     "full": 25,
@@ -2733,9 +2736,9 @@
    ],
    "in_short_edition": false,
    "themes": [
-    "justice",
+    "art",
     "exile",
-    "duty"
+    "memory"
    ],
    "pages": {
     "full": 30,
@@ -4573,8 +4576,8 @@
    ],
    "in_short_edition": false,
    "themes": [
-    "freedom-order",
-    "duty",
+    "family",
+    "faith-public",
     "conscience"
    ],
    "pages": {

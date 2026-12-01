@@ -19,7 +19,15 @@
     { id: "good-life", label: "The good life", blurb: "What a life is for, beyond winning or being safe." },
     { id: "dignity", label: "Human dignity", blurb: "The worth of a person that no office and no market invented." },
     { id: "exile", label: "Exile and home", blurb: "Leaving, belonging, and the place a person is trying to reach." },
-    { id: "conscience", label: "Conscience", blurb: "The private refusal that will not sign what the room has agreed." }
+    { id: "conscience", label: "Conscience", blurb: "The private refusal that will not sign what the room has agreed." },
+    { id: "war-peace", label: "War and peace", blurb: "When force is just, who may order it, and what a lasting peace costs." },
+    { id: "self-government", label: "Self-government", blurb: "Votes, rules, and offices: whether a people can govern itself and accept the count." },
+    { id: "technology", label: "Technology and the human", blurb: "Machines, made minds, and what stays human as tools grow strong." },
+    { id: "work-wealth", label: "Work and wealth", blurb: "Labor, money, and whether the economy serves the person or the person the economy." },
+    { id: "family", label: "Family and the generations", blurb: "Parents, children, and what each generation owes the next." },
+    { id: "memory", label: "Memory and history", blurb: "What a people remembers, whom it honors, and whether an old wrong expires." },
+    { id: "faith-public", label: "Faith and public life", blurb: "Church and state, the believer as citizen, and religion in the common square." },
+    { id: "art", label: "Art and its makers", blurb: "What art is for, who owns it, and whether a work can be parted from its maker." }
   ];
   const THEME_IDS = THEMES.map((theme) => theme.id);
   const RULES = [
@@ -35,7 +43,15 @@
     { id: "conscience", re: /\b(conscience|integrity|whistle)\b/gi },
     { id: "duty", re: /\b(duty|duties|\bowe[sd]?\b|obligation|responsib\w*|\boffice\b|command|servant|shepherd|parents|parental|formation)\b/gi },
     { id: "love", re: /\b(love|marriage|beloved|spouse|family|families)\b/gi },
-    { id: "good-life", re: /\b(good life|flourishing|virtue|good man|adulthood|happiness|stewardship|what is art|education)\b/gi }
+    { id: "good-life", re: /\b(good life|flourishing|virtue|good man|adulthood|happiness|stewardship|what is art|education)\b/gi },
+    { id: "war-peace", re: /\b(war|wars|peace|ceasefire|military|soldiers?|strikes? on|deterrence|hostages?|armistice)\b/gi },
+    { id: "self-government", re: /\b(election\w*|ballots?|voters?|voting|legitima\w*|mandate|impeach\w*|self-government|democra\w*|republic|certif\w*|concede\w*)\b/gi },
+    { id: "technology", re: /\b(technolog\w*|artificial intelligence|\bai\b|algorithm\w*|machines?|robots?|deepfake\w*|digital|online|transhuman\w*)\b/gi },
+    { id: "work-wealth", re: /\b(economy|economic|wages?|labou?r|workers?|jobs?|poverty|the poor|wealth|money|markets?|tariffs?|commerce|socialism|taxes)\b/gi },
+    { id: "family", re: /\b(parents?|parental|famil(?:y|ies)|generations?|mothers?|fathers?|grandparents?|children)\b/gi },
+    { id: "memory", re: /\b(memory|memorial|monuments?|remembrance|remember\w*|forget\w*|history|heritage|looted|museum|the past)\b/gi },
+    { id: "faith-public", re: /\b(church and state|established church|secular state|religious liberty|public faith|faith in public life|city of god|christian nationalis\w*|pulpit)\b/gi },
+    { id: "art", re: /\b(art|artists?|artistic|novel\w*|films?|music|songs?|comed\w*|jokes?|satire|musical|painting|authored|creators?)\b/gi }
   ];
 
   function hiddenWord() {
