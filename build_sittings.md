@@ -33,8 +33,27 @@ Use one, two, or three ids. The ids are only these:
 | `dignity` | Human dignity |
 | `exile` | Exile and home |
 | `conscience` | Conscience |
+| `war-peace` | War and peace |
+| `self-government` | Self-government |
+| `technology` | Technology and the human |
+| `work-wealth` | Work and wealth |
+| `family` | Family and the generations |
+| `memory` | Memory and history |
+| `faith-public` | Faith and public life |
+| `art` | Art and its makers |
 
-Choose the eternal question under the story, not the news topic. A sitting about a trial may be `justice` and `mercy`. A sitting about a church and the state may be `faith-doubt` and `freedom-order`. Leave every other field as it was, including quotations.
+Choose the eternal question under the story, not the news topic. A sitting about a trial may be `justice` and `mercy`. A sitting about a church and the state may be `faith-public` and `freedom-order`; keep `faith-doubt` for belief itself, prayer, or doctrine. Use the later eight where the story's recurring question is one of theirs:
+
+- `war-peace` for when force is just, who may order it, war powers, deterrence, and the price of a peace.
+- `self-government` for elections, counts and certification, legitimacy, mandates, impeachment, and the rules of a legislature.
+- `technology` for AI, machines, platforms, and what stays human beside them.
+- `work-wealth` for the economy, labor, poverty, markets, tariffs, and money in politics.
+- `family` for parents and children, who forms a child, and what the generations owe each other.
+- `memory` for monuments, remembrance, looted or contested heritage, and what a nation owes its past.
+- `faith-public` for church and state, the believer as voter or officeholder, and religion in shared spaces.
+- `art` for what art is for, its makers and audiences, comedy's limits, and separating a work from its maker.
+
+Pick the one to three that the question is most about, the strongest first. Leave every other field as it was, including quotations.
 
 If `themes` is absent, the page looks in `data/encounter-map.json` under `date/sitting_id`. That file is the backfill for nights published before the field existed. New editions should put `themes` on the sitting and do not need a map entry.
 

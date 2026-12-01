@@ -55,11 +55,12 @@
  },
  "sittings": {
   "2026-10-22/p1": [
+   "war-peace",
    "justice",
    "power"
   ],
   "2026-10-22/p2": [
-   "freedom-order",
+   "self-government",
    "duty",
    "power"
   ],
@@ -71,209 +72,265 @@
    "conscience"
   ],
   "2026-10-22/c1": [
-   "justice"
+   "justice",
+   "technology"
   ],
   "2026-10-22/c2": [
+   "art",
    "truth",
    "good-life"
   ],
   "2026-10-22/c3": [
+   "family",
    "love"
   ],
   "2026-10-22/c4": [
    "faith-doubt",
-   "truth"
+   "truth",
+   "memory"
   ],
   "2026-10-22/r1": [
-   "faith-doubt"
+   "faith-public",
+   "faith-doubt",
+   "self-government"
   ],
   "2026-10-22/r2": [
    "justice",
    "mercy"
   ],
   "2026-10-22/r3": [
-   "exile"
+   "exile",
+   "faith-public"
   ],
   "2026-10-22/r4": [
    "faith-doubt",
-   "truth"
+   "truth",
+   "family"
   ],
   "2026-10-23/p1": [
+   "self-government",
    "justice",
    "truth"
   ],
   "2026-10-23/p2": [
-   "justice"
+   "justice",
+   "power",
+   "self-government"
   ],
   "2026-10-23/p3": [
+   "self-government",
    "justice"
   ],
   "2026-10-23/p4": [
+   "war-peace",
    "justice",
    "power"
   ],
   "2026-10-23/c1": [
+   "art",
+   "technology",
    "duty"
   ],
   "2026-10-23/c2": [
-   "truth",
+   "art",
+   "work-wealth",
    "good-life"
   ],
   "2026-10-23/c3": [
    "freedom-order"
   ],
   "2026-10-23/c4": [
-   "truth"
+   "truth",
+   "freedom-order",
+   "technology"
   ],
   "2026-10-23/r1": [
-   "faith-doubt"
+   "faith-public",
+   "faith-doubt",
+   "exile"
   ],
   "2026-10-23/r2": [
    "faith-doubt",
    "truth"
   ],
   "2026-10-23/r3": [
-   "faith-doubt"
+   "faith-public",
+   "freedom-order",
+   "memory"
   ],
   "2026-10-23/r4": [
-   "exile"
+   "exile",
+   "faith-public",
+   "memory"
   ],
   "2026-10-24/p1": [
+   "self-government",
    "justice"
   ],
   "2026-10-24/p2": [
-   "duty"
+   "duty",
+   "self-government",
+   "family"
   ],
   "2026-10-24/p3": [
+   "self-government",
    "justice",
    "freedom-order"
   ],
   "2026-10-24/c1": [
-   "mortality",
+   "art",
    "freedom-order",
-   "dignity"
+   "mortality"
   ],
   "2026-10-24/c2": [
+   "family",
    "duty",
-   "dignity",
-   "faith-doubt"
+   "faith-public"
   ],
   "2026-10-24/c3": [
-   "justice"
+   "justice",
+   "dignity"
   ],
   "2026-10-24/c4": [
    "freedom-order",
-   "power"
+   "power",
+   "technology"
   ],
   "2026-10-24/r1": [
-   "faith-doubt"
+   "faith-doubt",
+   "war-peace",
+   "mercy"
   ],
   "2026-10-24/r2": [
    "justice",
-   "mercy"
+   "mercy",
+   "faith-public"
   ],
   "2026-10-24/r3": [
-   "faith-doubt",
-   "power"
+   "faith-public",
+   "power",
+   "faith-doubt"
   ],
   "2026-10-24/r4": [
+   "faith-public",
    "justice",
-   "faith-doubt",
    "exile"
   ],
   "2026-10-25/p1": [
+   "self-government",
    "justice",
    "power"
   ],
   "2026-10-25/p2": [
+   "self-government",
    "justice"
   ],
   "2026-10-25/p3": [
+   "self-government",
    "justice",
    "freedom-order"
   ],
   "2026-10-25/p4": [
    "justice",
-   "freedom-order"
+   "freedom-order",
+   "self-government"
   ],
   "2026-10-25/c1": [
    "dignity"
   ],
   "2026-10-25/c2": [
-   "good-life"
+   "good-life",
+   "truth",
+   "family"
   ],
   "2026-10-25/c3": [
-   "freedom-order"
+   "freedom-order",
+   "technology"
   ],
   "2026-10-25/c4": [
-   "justice"
+   "art",
+   "justice",
+   "memory"
   ],
   "2026-10-25/r1": [
-   "faith-doubt",
-   "power"
+   "faith-public",
+   "power",
+   "faith-doubt"
   ],
   "2026-10-25/r2": [
-   "justice",
-   "faith-doubt",
+   "faith-public",
+   "self-government",
    "duty"
   ],
   "2026-10-25/r3": [
-   "faith-doubt"
+   "faith-doubt",
+   "memory",
+   "freedom-order"
   ],
   "2026-10-26/p1": [
+   "self-government",
    "justice"
   ],
   "2026-10-26/p2": [
    "freedom-order",
-   "faith-doubt"
+   "faith-public",
+   "self-government"
   ],
   "2026-10-26/p3": [
+   "war-peace",
    "justice",
    "power"
   ],
   "2026-10-26/c1": [
-   "faith-doubt",
-   "good-life"
+   "art",
+   "technology",
+   "faith-doubt"
   ],
   "2026-10-26/c2": [
-   "justice",
-   "dignity"
+   "art",
+   "technology",
+   "justice"
   ],
   "2026-10-26/c3": [
-   "good-life"
+   "good-life",
+   "technology"
   ],
   "2026-10-26/r1": [
-   "faith-doubt",
+   "faith-public",
    "power"
   ],
   "2026-10-26/r2": [
    "faith-doubt",
-   "duty",
-   "dignity"
+   "war-peace",
+   "mercy"
   ],
   "2026-10-26/r3": [
    "dignity"
   ],
   "2026-10-26/r4": [
-   "duty",
-   "faith-doubt",
-   "dignity"
+   "family",
+   "faith-public",
+   "work-wealth"
   ],
   "2026-10-29/p1": [
+   "self-government",
    "truth",
    "power"
   ],
   "2026-10-29/p2": [
+   "self-government",
    "freedom-order",
    "duty"
   ],
   "2026-10-29/p3": [
    "justice",
+   "work-wealth",
    "duty"
   ],
   "2026-10-29/c1": [
-   "freedom-order",
-   "truth"
+   "technology",
+   "truth",
+   "freedom-order"
   ],
   "2026-10-29/c2": [
    "dignity",
@@ -281,16 +338,22 @@
   ],
   "2026-10-29/c3": [
    "freedom-order",
-   "conscience"
+   "conscience",
+   "work-wealth"
   ],
   "2026-10-29/c4": [
    "duty",
-   "conscience"
+   "conscience",
+   "self-government"
   ],
   "2026-10-29/r1": [
+   "faith-public",
+   "art",
    "faith-doubt"
   ],
   "2026-10-29/r2": [
+   "faith-public",
+   "memory",
    "faith-doubt"
   ],
   "2026-10-29/r3": [
@@ -299,39 +362,53 @@
   ],
   "2026-10-29/r4": [
    "faith-doubt",
-   "exile"
+   "exile",
+   "love"
   ],
   "2026-10-29/r5": [
    "faith-doubt"
   ],
   "2026-10-30/p1": [
-   "justice"
+   "justice",
+   "self-government",
+   "power"
   ],
   "2026-10-30/p2": [
-   "justice"
+   "self-government",
+   "justice",
+   "truth"
   ],
   "2026-10-30/p3": [
+   "self-government",
+   "work-wealth",
    "freedom-order"
   ],
   "2026-10-30/p4": [
-   "power"
+   "war-peace",
+   "power",
+   "mercy"
   ],
   "2026-10-30/c1": [
-   "love",
-   "good-life"
+   "good-life",
+   "family",
+   "technology"
   ],
   "2026-10-30/c2": [
    "freedom-order"
   ],
   "2026-10-30/c3": [
-   "duty"
+   "family",
+   "duty",
+   "good-life"
   ],
   "2026-10-30/r1": [
+   "faith-public",
    "faith-doubt",
    "duty"
   ],
   "2026-10-30/r2": [
-   "dignity"
+   "dignity",
+   "technology"
   ],
   "2026-10-30/r3": [
    "truth",
@@ -339,19 +416,21 @@
    "conscience"
   ],
   "2026-10-30/r4": [
+   "faith-public",
    "justice",
-   "freedom-order",
-   "faith-doubt"
+   "freedom-order"
   ],
   "2026-10-31/p1": [
+   "self-government",
    "justice",
-   "freedom-order",
-   "conscience"
+   "freedom-order"
   ],
   "2026-10-31/p2": [
+   "self-government",
    "justice"
   ],
   "2026-10-31/p3": [
+   "war-peace",
    "justice",
    "power"
   ],
@@ -359,16 +438,21 @@
    "justice"
   ],
   "2026-10-31/c1": [
-   "truth"
+   "truth",
+   "self-government"
   ],
   "2026-10-31/c2": [
    "exile"
   ],
   "2026-10-31/c3": [
-   "duty"
+   "duty",
+   "war-peace",
+   "family"
   ],
   "2026-10-31/r1": [
-   "duty"
+   "duty",
+   "self-government",
+   "faith-public"
   ],
   "2026-10-31/r2": [
    "truth",
@@ -381,64 +465,83 @@
    "exile"
   ],
   "2026-11-01/p1": [
-   "justice",
-   "faith-doubt",
-   "conscience"
+   "conscience",
+   "self-government",
+   "justice"
   ],
   "2026-11-01/p2": [
+   "self-government",
    "justice",
    "power"
   ],
   "2026-11-01/p3": [
+   "self-government",
    "freedom-order"
   ],
   "2026-11-01/c1": [
+   "family",
    "justice",
-   "freedom-order",
-   "duty"
+   "freedom-order"
   ],
-  "2026-11-01/c3": ["freedom-order", "good-life", "duty"],
+  "2026-11-01/c3": [
+   "self-government",
+   "freedom-order",
+   "good-life"
+  ],
   "2026-11-01/c2": [
-   "dignity"
+   "dignity",
+   "work-wealth",
+   "art"
   ],
   "2026-11-01/r1": [
-   "faith-doubt",
-   "love"
+   "faith-public",
+   "family",
+   "freedom-order"
   ],
   "2026-11-01/r2": [
-   "faith-doubt",
-   "power"
+   "faith-public",
+   "power",
+   "self-government"
   ],
   "2026-11-01/r3": [
    "faith-doubt"
   ],
   "2026-11-01/r4": [
-   "justice"
+   "war-peace",
+   "justice",
+   "mercy"
   ],
   "2026-11-02/p1": [
+   "self-government",
    "freedom-order"
   ],
   "2026-11-02/p2": [
-   "duty"
+   "duty",
+   "self-government"
   ],
   "2026-11-02/p3": [
-   "duty",
-   "dignity"
+   "work-wealth",
+   "dignity",
+   "duty"
   ],
   "2026-11-02/c1": [
+   "work-wealth",
    "justice",
    "freedom-order"
   ],
   "2026-11-02/c2": [
-   "freedom-order",
-   "power"
+   "self-government",
+   "work-wealth",
+   "freedom-order"
   ],
   "2026-11-02/c3": [
-   "truth"
-  ],
-  "2026-11-02/c4": [
    "truth",
    "good-life"
+  ],
+  "2026-11-02/c4": [
+   "technology",
+   "good-life",
+   "art"
   ],
   "2026-11-02/r1": [
    "mortality",
@@ -446,241 +549,319 @@
    "mercy"
   ],
   "2026-11-02/r2": [
-   "faith-doubt",
-   "justice"
+   "faith-public",
+   "justice",
+   "truth"
   ],
   "2026-11-02/r3": [
-   "faith-doubt",
+   "faith-public",
    "duty",
-   "love"
+   "self-government"
   ],
   "2026-11-02/r4": [
+   "faith-public",
    "faith-doubt",
-   "good-life"
+   "exile"
   ],
   "2026-11-03/p1": [
+   "self-government",
    "justice"
   ],
   "2026-11-03/p2": [
-   "power"
-  ],
-  "2026-11-03/p3": [
+   "war-peace",
+   "power",
    "justice"
   ],
+  "2026-11-03/p3": [
+   "self-government",
+   "justice",
+   "truth"
+  ],
   "2026-11-03/c1": [
-   "love"
+   "self-government",
+   "love",
+   "family"
   ],
   "2026-11-03/c2": [
+   "memory",
    "duty",
-   "justice",
-   "mortality"
+   "justice"
   ],
   "2026-11-03/c3": [
+   "technology",
    "good-life",
-   "dignity"
+   "family"
   ],
   "2026-11-03/r1": [
-   "faith-doubt"
+   "faith-public",
+   "faith-doubt",
+   "self-government"
   ],
   "2026-11-03/r2": [
-   "duty"
-  ],
-  "2026-11-03/r3": [
+   "duty",
+   "war-peace",
    "faith-doubt"
   ],
+  "2026-11-03/r3": [
+   "faith-public",
+   "mercy",
+   "self-government"
+  ],
   "2026-11-04/p1": [
-   "power"
+   "self-government",
+   "power",
+   "duty"
   ],
   "2026-11-04/p2": [
-   "justice",
-   "power"
+   "war-peace",
+   "conscience",
+   "self-government"
   ],
   "2026-11-04/p3": [
+   "self-government",
    "power"
   ],
   "2026-11-04/c1": [
+   "self-government",
    "justice",
-   "freedom-order",
    "dignity"
   ],
   "2026-11-04/c2": [
    "justice",
-   "duty",
-   "dignity"
+   "dignity",
+   "self-government"
   ],
   "2026-11-04/c3": [
+   "self-government",
+   "work-wealth",
    "freedom-order"
   ],
   "2026-11-04/r1": [
-   "faith-doubt"
+   "faith-public",
+   "self-government"
   ],
   "2026-11-04/r2": [
-   "faith-doubt",
-   "freedom-order"
+   "faith-public",
+   "freedom-order",
+   "self-government"
   ],
   "2026-11-04/r3": [
+   "faith-public",
+   "self-government",
    "faith-doubt"
   ],
   "2026-11-04/r4": [
-   "faith-doubt"
+   "faith-public",
+   "power",
+   "mercy"
   ],
   "2026-11-05/p1": [
-   "justice",
-   "duty"
+   "duty",
+   "self-government",
+   "justice"
   ],
   "2026-11-05/p2": [
-   "power"
+   "war-peace",
+   "power",
+   "self-government"
   ],
   "2026-11-05/p3": [
+   "self-government",
+   "work-wealth",
    "duty"
   ],
   "2026-11-05/p4": [
-   "freedom-order"
+   "freedom-order",
+   "self-government",
+   "truth"
   ],
   "2026-11-05/c1": [
+   "art",
    "truth",
-   "mercy",
-   "good-life"
+   "mercy"
   ],
   "2026-11-05/c2": [
+   "art",
+   "technology",
    "truth"
   ],
   "2026-11-05/c3": [
+   "art",
    "faith-doubt"
   ],
   "2026-11-05/r1": [
-   "faith-doubt",
-   "love"
-  ],
-  "2026-11-05/r2": [
-   "faith-doubt",
-   "freedom-order"
-  ],
-  "2026-11-05/r3": [
+   "faith-public",
+   "self-government",
    "faith-doubt"
   ],
+  "2026-11-05/r2": [
+   "faith-public",
+   "freedom-order",
+   "self-government"
+  ],
+  "2026-11-05/r3": [
+   "faith-doubt",
+   "technology"
+  ],
   "2026-11-06/p1": [
-   "duty"
+   "duty",
+   "self-government"
   ],
   "2026-11-06/p2": [
+   "self-government",
    "justice",
-   "power"
+   "war-peace"
   ],
   "2026-11-06/p3": [
-   "duty"
+   "duty",
+   "family",
+   "self-government"
   ],
   "2026-11-06/c1": [
-   "faith-doubt",
+   "memory",
+   "faith-public",
    "power"
   ],
   "2026-11-06/c2": [
+   "memory",
+   "art",
    "duty"
   ],
   "2026-11-06/c3": [
    "justice",
-   "duty"
+   "memory",
+   "art"
   ],
   "2026-11-06/r1": [
    "justice",
-   "faith-doubt",
-   "mercy"
+   "mercy",
+   "faith-public"
   ],
   "2026-11-06/r2": [
-   "faith-doubt",
+   "faith-public",
    "duty",
    "justice"
   ],
   "2026-11-06/r3": [
    "justice",
-   "faith-doubt"
+   "faith-doubt",
+   "exile"
   ],
   "2026-11-07/p1": [
-   "justice",
-   "dignity"
-  ],
-  "2026-11-07/p2": [
+   "self-government",
    "justice",
    "power"
   ],
+  "2026-11-07/p2": [
+   "war-peace",
+   "justice",
+   "freedom-order"
+  ],
   "2026-11-07/p3": [
+   "self-government",
+   "war-peace",
    "power"
   ],
   "2026-11-07/p4": [
-   "mortality",
+   "war-peace",
    "duty",
-   "power"
+   "mortality"
   ],
   "2026-11-07/c1": [
-   "freedom-order"
+   "freedom-order",
+   "art"
   ],
   "2026-11-07/c2": [
+   "memory",
    "mortality",
-   "duty"
+   "art"
   ],
   "2026-11-07/c3": [
-   "love"
+   "family",
+   "love",
+   "war-peace"
   ],
   "2026-11-07/r1": [
+   "faith-public",
    "duty",
-   "faith-doubt"
+   "work-wealth"
   ],
   "2026-11-07/r2": [
    "exile",
    "duty"
   ],
   "2026-11-07/r3": [
-   "faith-doubt"
+   "faith-public",
+   "self-government",
+   "conscience"
   ],
   "2026-11-08/p1": [
-   "justice",
-   "power"
+   "war-peace",
+   "self-government",
+   "justice"
   ],
   "2026-11-08/p2": [
+   "self-government",
    "justice"
   ],
   "2026-11-08/p3": [
-   "duty"
+   "duty",
+   "war-peace",
+   "justice"
   ],
   "2026-11-08/c1": [
-   "freedom-order"
+   "freedom-order",
+   "art"
   ],
   "2026-11-08/c2": [
    "freedom-order"
   ],
   "2026-11-08/c3": [
-   "mortality"
+   "memory",
+   "mortality",
+   "war-peace"
   ],
   "2026-11-08/r1": [
-   "faith-doubt"
+   "work-wealth",
+   "faith-public",
+   "dignity"
   ],
   "2026-11-08/r2": [
    "faith-doubt",
    "power"
   ],
   "2026-11-08/r3": [
-   "faith-doubt",
-   "dignity"
+   "faith-public",
+   "dignity",
+   "memory"
   ],
   "2026-11-09/p1": [
+   "war-peace",
    "power",
-   "justice"
+   "self-government"
   ],
   "2026-11-09/p2": [
    "duty",
+   "self-government",
    "good-life"
   ],
   "2026-11-09/p3": [
+   "self-government",
    "justice",
    "power"
   ],
   "2026-11-09/c1": [
-   "justice",
-   "freedom-order"
+   "art",
+   "freedom-order",
+   "justice"
   ],
   "2026-11-09/c2": [
-   "conscience"
+   "conscience",
+   "art",
+   "freedom-order"
   ],
   "2026-11-09/c3": [
+   "art",
    "duty",
    "love"
   ],
@@ -692,12 +873,17 @@
    "duty"
   ],
   "2026-11-09/r3": [
-   "justice"
+   "justice",
+   "freedom-order",
+   "faith-public"
   ],
   "2026-11-10/p1": [
-   "power"
+   "self-government",
+   "power",
+   "war-peace"
   ],
   "2026-11-10/p2": [
+   "self-government",
    "duty"
   ],
   "2026-11-10/p3": [
@@ -706,73 +892,89 @@
    "power"
   ],
   "2026-11-10/p4": [
+   "self-government",
    "freedom-order",
-   "justice",
-   "duty"
+   "justice"
   ],
   "2026-11-10/c1": [
-   "duty",
+   "art",
+   "memory",
    "truth"
   ],
   "2026-11-10/c2": [
    "justice",
-   "freedom-order"
+   "freedom-order",
+   "technology"
   ],
   "2026-11-10/c3": [
-   "duty",
-   "dignity"
+   "memory",
+   "dignity",
+   "duty"
   ],
   "2026-11-10/r1": [
-   "faith-doubt"
+   "faith-doubt",
+   "work-wealth",
+   "good-life"
   ],
   "2026-11-10/r2": [
    "love",
-   "faith-doubt",
+   "faith-public",
    "conscience"
   ],
   "2026-11-10/r3": [
-   "faith-doubt",
+   "faith-public",
    "duty"
   ],
   "2026-11-10/r4": [
-   "faith-doubt",
-   "duty"
+   "faith-public",
+   "duty",
+   "self-government"
   ],
   "2026-11-11/p1": [
+   "self-government",
    "justice"
   ],
   "2026-11-11/p2": [
-   "duty",
-   "power"
+   "work-wealth",
+   "power",
+   "technology"
   ],
   "2026-11-11/p3": [
-   "duty"
+   "duty",
+   "self-government"
   ],
   "2026-11-11/p4": [
+   "war-peace",
    "power"
   ],
   "2026-11-11/c1": [
-   "freedom-order"
+   "art",
+   "freedom-order",
+   "justice"
   ],
   "2026-11-11/c2": [
    "justice",
-   "duty",
-   "dignity"
+   "dignity",
+   "art"
   ],
   "2026-11-11/c3": [
+   "memory",
    "mortality",
    "duty"
   ],
   "2026-11-11/c4": [
+   "art",
    "faith-doubt",
-   "duty",
    "dignity"
   ],
   "2026-11-11/r1": [
+   "technology",
+   "war-peace",
    "duty"
   ],
   "2026-11-11/r2": [
-   "faith-doubt"
+   "faith-public",
+   "freedom-order"
   ],
   "2026-11-11/r3": [
    "mortality",
@@ -780,28 +982,36 @@
    "conscience"
   ],
   "2026-11-11/r4": [
-   "faith-doubt",
-   "duty"
+   "faith-public",
+   "duty",
+   "power"
   ],
   "2026-11-12/p1": [
+   "war-peace",
    "power"
   ],
   "2026-11-12/p2": [
-   "exile"
+   "duty",
+   "work-wealth",
+   "truth"
   ],
   "2026-11-12/p3": [
-   "duty"
+   "duty",
+   "self-government"
   ],
   "2026-11-12/c1": [
+   "art",
    "justice",
    "dignity"
   ],
   "2026-11-12/c2": [
    "freedom-order",
-   "dignity"
+   "dignity",
+   "art"
   ],
   "2026-11-12/c3": [
-   "mortality"
+   "mortality",
+   "memory"
   ],
   "2026-11-12/r1": [
    "faith-doubt",
@@ -814,169 +1024,216 @@
   ],
   "2026-11-12/r3": [
    "freedom-order",
-   "faith-doubt",
+   "faith-public",
    "duty"
   ],
   "2026-11-13/p1": [
+   "exile",
    "justice",
-   "duty",
    "power"
   ],
   "2026-11-13/p2": [
-   "justice"
+   "justice",
+   "self-government",
+   "power"
   ],
   "2026-11-13/p3": [
-   "duty"
+   "duty",
+   "self-government"
   ],
   "2026-11-13/c1": [
    "dignity"
   ],
   "2026-11-13/c2": [
-   "justice",
-   "truth"
+   "truth",
+   "memory",
+   "justice"
   ],
   "2026-11-13/c3": [
    "dignity",
-   "justice"
+   "justice",
+   "work-wealth"
   ],
   "2026-11-13/r1": [
-   "duty"
+   "faith-public",
+   "duty",
+   "exile"
   ],
   "2026-11-13/r2": [
    "truth"
   ],
   "2026-11-13/r3": [
-   "faith-doubt"
+   "faith-public",
+   "freedom-order"
   ],
   "2026-11-14/p1": [
    "duty",
-   "power"
+   "power",
+   "self-government"
   ],
   "2026-11-14/p2": [
    "duty",
-   "power"
+   "power",
+   "technology"
   ],
   "2026-11-14/p3": [
+   "war-peace",
+   "self-government",
    "power"
   ],
   "2026-11-14/p4": [
+   "self-government",
    "freedom-order"
   ],
   "2026-11-14/c1": [
+   "art",
    "truth",
    "dignity"
   ],
   "2026-11-14/c2": [
-   "freedom-order"
+   "freedom-order",
+   "memory",
+   "self-government"
   ],
   "2026-11-14/c3": [
-   "duty"
+   "art",
+   "duty",
+   "work-wealth"
   ],
   "2026-11-14/c4": [
+   "art",
    "truth"
   ],
   "2026-11-14/r1": [
    "duty",
-   "conscience"
+   "conscience",
+   "faith-public"
   ],
   "2026-11-14/r2": [
-   "faith-doubt",
-   "truth"
+   "faith-public",
+   "truth",
+   "self-government"
   ],
   "2026-11-14/r3": [
-   "faith-doubt",
-   "power"
+   "faith-public",
+   "power",
+   "faith-doubt"
   ],
   "2026-11-15/p1": [
-   "power"
+   "power",
+   "self-government",
+   "duty"
   ],
   "2026-11-15/p2": [
+   "war-peace",
    "power",
    "justice"
   ],
   "2026-11-15/p3": [
+   "self-government",
    "power"
   ],
   "2026-11-15/p4": [
+   "war-peace",
    "mercy",
    "dignity"
   ],
   "2026-11-15/c1": [
+   "art",
    "freedom-order",
-   "faith-doubt",
-   "duty"
+   "faith-doubt"
   ],
   "2026-11-15/c2": [
-   "truth",
-   "power",
-   "good-life"
+   "art",
+   "memory",
+   "truth"
   ],
   "2026-11-15/c3": [
+   "family",
    "dignity",
-   "love"
+   "freedom-order"
   ],
   "2026-11-15/r1": [
-   "mortality"
+   "mortality",
+   "technology",
+   "dignity"
   ],
   "2026-11-15/r2": [
    "freedom-order",
-   "faith-doubt",
+   "faith-public",
    "truth"
   ],
   "2026-11-15/r3": [
    "mortality",
    "justice",
-   "duty"
+   "faith-public"
   ],
   "2026-11-16/p1": [
+   "self-government",
    "justice",
    "power"
   ],
   "2026-11-16/p2": [
+   "war-peace",
    "justice",
    "conscience"
   ],
   "2026-11-16/p3": [
-   "power"
+   "work-wealth",
+   "power",
+   "self-government"
   ],
   "2026-11-16/p4": [
-   "duty"
+   "duty",
+   "power"
   ],
   "2026-11-16/c1": [
-   "justice"
+   "art",
+   "justice",
+   "family"
   ],
   "2026-11-16/c2": [
    "exile",
-   "faith-doubt"
+   "faith-public",
+   "memory"
   ],
   "2026-11-16/c3": [
-   "freedom-order",
+   "art",
+   "memory",
    "duty"
   ],
   "2026-11-16/r1": [
-   "faith-doubt",
-   "duty"
+   "faith-public",
+   "duty",
+   "work-wealth"
   ],
   "2026-11-16/r2": [
-   "faith-doubt",
+   "faith-public",
    "duty",
    "dignity"
   ],
   "2026-11-16/r3": [
-   "faith-doubt",
-   "freedom-order"
+   "art",
+   "freedom-order",
+   "faith-doubt"
   ],
   "2026-11-17/p1": [
    "freedom-order"
   ],
   "2026-11-17/p2": [
-   "power"
+   "power",
+   "self-government",
+   "freedom-order"
   ],
   "2026-11-17/p3": [
-   "good-life"
+   "good-life",
+   "work-wealth",
+   "memory"
   ],
   "2026-11-17/p4": [
-   "good-life"
+   "work-wealth",
+   "technology",
+   "power"
   ],
   "2026-11-17/c1": [
    "truth",
@@ -984,31 +1241,35 @@
   ],
   "2026-11-17/c2": [
    "freedom-order",
-   "dignity"
+   "dignity",
+   "memory"
   ],
   "2026-11-17/c3": [
    "justice",
-   "freedom-order"
+   "art",
+   "conscience"
   ],
   "2026-11-17/c4": [
    "dignity"
   ],
   "2026-11-17/r1": [
-   "justice",
-   "faith-doubt"
-  ],
-  "2026-11-17/r2": [
    "faith-doubt",
+   "memory",
    "freedom-order"
   ],
-  "2026-11-17/r3": [
+  "2026-11-17/r2": [
+   "faith-public",
    "freedom-order",
-   "faith-doubt",
-   "duty"
+   "self-government"
+  ],
+  "2026-11-17/r3": [
+   "faith-public",
+   "freedom-order",
+   "exile"
   ],
   "2026-11-17/r4": [
    "freedom-order",
-   "faith-doubt"
+   "faith-public"
   ]
  }
 }

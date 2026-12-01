@@ -56,6 +56,31 @@ enc.THEME_IDS.forEach((id) => {
   });
 });
 
+assert.strictEqual(enc.THEME_IDS.length, 21);
+assert.deepStrictEqual(raw.themes.map((theme) => theme.id), enc.THEME_IDS, "data themes match encounters.js");
+["war-peace", "self-government", "technology", "work-wealth", "family", "memory", "faith-public", "art"].forEach((id) => {
+  assert.ok(enc.themeById(id), id);
+});
+enc.THEME_IDS.forEach((id) => {
+  enc.TYPES.forEach((type) => {
+    const count = catalog.works.filter((work) => work.type === type && work.themes.indexOf(id) >= 0).length;
+    assert.ok(count >= 8, id + " needs 8 " + type + " works, has " + count);
+  });
+});
+const ids = new Set();
+catalog.works.forEach((work) => {
+  assert.ok(!ids.has(work.id), "duplicate id " + work.id);
+  ids.add(work.id);
+});
+const titled = new Set();
+catalog.works.forEach((work) => {
+  const key = work.type + "|" + work.title.toLowerCase();
+  assert.ok(!titled.has(key), "duplicate work " + key);
+  titled.add(key);
+});
+const guideText = fs.readFileSync(path.join(root, "build_sittings.md"), "utf8");
+enc.THEME_IDS.forEach((id) => assert.ok(guideText.indexOf("`" + id + "`") >= 0, "build_sittings.md lists " + id));
+
 const files = fs.readdirSync(path.join(root, "docket")).filter((name) => /^\d{4}-\d{2}-\d{2}\.json$/.test(name));
 let sittings = 0;
 files.forEach((name) => {
