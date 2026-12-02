@@ -1,7 +1,8 @@
 (function () {
   const D = window.AthenaeumDocket;
+  let ratingsCtl = null;
   const $ = (id) => document.getElementById(id);
-  const state = { nights: [], openable: [], archiveNights: [], night: null, report: null, entry: null, timers: {}, read: {}, unknown: "", fileNote: "", spaceTurn: false, agreements: {}, agreementRows: [], catalog: null, chair: "", encounters: null };
+  const state = { nights: [], openable: [], archiveNights: [], night: null, report: null, entry: null, timers: {}, read: {}, ratings: { version: 1, ratings: {} }, unknown: "", fileNote: "", spaceTurn: false, agreements: {}, agreementRows: [], catalog: null, chair: "", encounters: null };
   let searchTimer = 0;
   let requestSeq = 0;
   let encountersPromise = null;
@@ -9,6 +10,42 @@
 
   function esc(text) {
     return D.escapeText(text);
+  }
+
+  function ratingsApi() {
+    return window.AthenaeumRatings || null;
+  }
+
+  function thinkerTallyPhrase(name) {
+    const R = ratingsApi();
+    if (!R || !name) return "";
+    return R.tallyPhrase(R.thinkerTally(state.ratings, name));
+  }
+
+  function thinkerTallySpan(name) {
+    const R = ratingsApi();
+    if (!R) return "";
+    return R.tallySpan(name, thinkerTallyPhrase(name));
+  }
+
+  function paintTallies() {
+    const R = ratingsApi();
+    if (!R) return;
+    document.querySelectorAll("[data-thinker-tally]").forEach((node) => {
+      const phrase = R.tallyPhrase(R.thinkerTally(state.ratings, node.getAttribute("data-thinker-tally")));
+      node.textContent = phrase;
+      if (phrase) node.removeAttribute("hidden");
+      else node.setAttribute("hidden", "");
+    });
+  }
+
+  function paintRatingControls() {
+    const R = ratingsApi();
+    if (!R) return;
+    document.querySelectorAll(".response-rating[data-response-id]").forEach((box) => {
+      R.paintControls(box, R.getRating(state.ratings, box.getAttribute("data-response-id")));
+    });
+    paintTallies();
   }
 
   function safeUrl(url) {
@@ -45,7 +82,7 @@
       ? `<a class="shelf-link tap-target" href="index.html#thinker=${esc(chair.roster_id)}">On the shelf</a>`
       : "";
     const meta = [chair.tradition, chair.years].filter(Boolean).join(" · ");
-    return `<div class="remark-head">${mark}<div><p class="kicker">${esc(meta)}</p><h3>${name}</h3>${shelf}</div></div>`;
+    return `<div class="remark-head">${mark}<div><p class="kicker">${esc(meta)}</p><h3>${name}</h3>${thinkerTallySpan(chair.name)}${shelf}</div></div>`;
   }
 
   function quoteList(quotes) {
@@ -60,15 +97,20 @@
     return `<div class="modern-read"><p><span class="note-flag">Paraphrase, not a quotation.</span> ${esc(text)}</p></div>`;
   }
 
-  function turnHtml(step) {
+  function turnHtml(step, sitting) {
     if (step.kind === "chair") {
       const chair = step.chair;
       const quotes = chair.paraphrase_only ? [] : (chair.quotes || []);
+      const R = ratingsApi();
+      const date = shownDate();
+      const responseId = R ? R.responseId(date, sitting && sitting.id, chair.name) : "";
+      const ratingBox = R && responseId ? R.controlsHtml(responseId, chair.name, R.getRating(state.ratings, responseId)) : "";
       return `<article class="remark docket-turn" data-speaker="${esc(chair.name)}">
         ${chairHead(chair)}
         ${paragraphs(chair.turn, quotes)}
         ${modernBlock(chair)}
         ${quoteList(quotes)}
+        ${ratingBox}
       </article>`;
     }
     const label = step.kind === "closing" ? "Closing" : "Moderator";
@@ -90,7 +132,7 @@
     return (night.briefing || []).map((item) => `<article class="briefing-card">
       <p class="kicker">${esc(item.section)} · ${esc(item.number)}</p>
       <h3><a href="#sitting-${esc(item.sitting_id)}">${esc(item.question)}</a></h3>
-      <p class="meta">${(item.chairs || []).map(esc).join(", ")}</p>
+      <p class="meta">${(item.chairs || []).map((name) => `<span class="briefing-chair">${esc(name)}${thinkerTallySpan(name)}</span>`).join(", ")}</p>
       <p><strong>Agreed.</strong> ${esc(item.agreed)}</p>
       ${agreementHtml(item.sitting_id)}
       <p><strong>Split.</strong> ${esc(item.split)}</p>
@@ -126,7 +168,7 @@
       </div>
       <p class="hint docket-status" role="status">The moderator has opened. The chairs speak one at a time.</p>
       <div class="docket-turns">${steps.map((step, index) => {
-        const html = turnHtml(step);
+        const html = turnHtml(step, sitting);
         return index === 0 ? html : html.replace("<article ", "<article hidden ");
       }).join("")}</div>
       ${encounterBlock(sitting)}
@@ -157,7 +199,7 @@
   function tallyHtml(night) {
     const tonight = night.tally && night.tally.tonight;
     if (!tonight) return "";
-    const thinkers = (tonight.top_thinkers || []).map((row) => `<li>${esc(row.name)} <span class="meta">${esc(row.sittings)} sitting${row.sittings === 1 ? "" : "s"}, ${esc(row.verified_quotes)} verified quote${row.verified_quotes === 1 ? "" : "s"}</span></li>`).join("");
+    const thinkers = (tonight.top_thinkers || []).map((row) => `<li>${esc(row.name)} <span class="meta">${esc(row.sittings)} sitting${row.sittings === 1 ? "" : "s"}, ${esc(row.verified_quotes)} verified quote${row.verified_quotes === 1 ? "" : "s"}</span> ${thinkerTallySpan(row.name)}</li>`).join("");
     const works = (tonight.top_works || []).map((row) => `<li>${esc(row.title)}${row.author ? ` <span class="meta">${esc(row.author)}</span>` : ""} <span class="meta">${esc(row.times_quoted)}</span></li>`).join("");
     return `<section class="docket-tally">
       <p class="kicker">Cited tonight</p>
@@ -251,6 +293,7 @@
       <select id="docket-night" aria-describedby="docket-unread">${placeholder}${nightOptions(selected || "")}</select>
       <p id="docket-unread" class="hint">${esc(D.unreadHint(state.nights, state.read))}</p>
       <p class="hint"><a class="tap-target" href="archive.html">Older nights</a></p>
+      ${ratingsApi() ? ratingsApi().hintHtml() : ""}
     </div>`;
   }
 
@@ -402,6 +445,7 @@
         <select id="docket-night" aria-describedby="docket-unread">${nightOptions(date)}</select>
         <p id="docket-unread" class="hint">${esc(D.unreadHint(state.nights, state.read))}</p>
         <p class="hint"><a class="tap-target" href="archive.html">Older nights</a></p>
+        ${ratingsApi() ? ratingsApi().hintHtml() : ""}
         <div class="row-btns">
           <button type="button" id="docket-share">Share this night</button>
           <button type="button" id="docket-print">Print</button>
@@ -699,6 +743,28 @@
     paintRead();
   }
 
+  function syncRatingsFromStorage(event) {
+    const R = ratingsApi();
+    if (!R) return;
+    if (event && event.key && event.key !== R.STORAGE_KEY) return;
+    state.ratings = R.load(window.localStorage);
+    if (ratingsCtl) ratingsCtl.setState(state.ratings);
+    paintRatingControls();
+  }
+
+  function bindRatings() {
+    const R = ratingsApi();
+    if (!R || ratingsCtl) return;
+    ratingsCtl = R.bind(document.body, {
+      storage: window.localStorage,
+      state: state.ratings,
+      onChange(next) {
+        state.ratings = next;
+        paintTallies();
+      }
+    });
+  }
+
   async function loadAgreements() {
     try {
       const response = await fetch("docket/agreements.json");
@@ -728,7 +794,15 @@
     if (D.chairQuery(window.location) !== name) return;
     const page = D.chairPage(name, catalog, state.agreementRows);
     document.title = `${(page && page.name) || name} · Tonight's docket`;
-    host.innerHTML = `<p class="kicker">A chair</p><p class="hint"><a class="tap-target" href="docket.html">Tonight's docket</a></p>${D.chairPageHtml(page)}${searchBox()}`;
+    const chairName = (page && page.name) || name;
+    const chairTally = thinkerTallySpan(chairName);
+    const chairNote = ratingsApi() ? ratingsApi().hintHtml() : "";
+    let chairHtml = D.chairPageHtml(page);
+    if (chairTally || chairNote) {
+      const inject = `${chairTally}${chairNote}`;
+      chairHtml = chairHtml.includes("</h2>") ? chairHtml.replace("</h2>", "</h2>" + inject) : inject + chairHtml;
+    }
+    host.innerHTML = `<p class="kicker">A chair</p><p class="hint"><a class="tap-target" href="docket.html">Tonight's docket</a></p>${chairHtml}${searchBox()}`;
     bindSearch();
     if (window.AthenaeumReaderUI) {
       window.AthenaeumReaderUI.sync({
@@ -765,6 +839,8 @@
     state.nights = D.liveNights(indexNights, storedArchive);
     state.openable = D.openableNights(indexNights, storedArchive);
     state.read = D.loadReadMap(window.localStorage);
+    const R = ratingsApi();
+    state.ratings = R ? R.load(window.localStorage) : { version: 1, ratings: {} };
     const theme = (() => { try { return localStorage.getItem("athenaeum.theme"); } catch (err) { return null; } })();
     const prefer = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
     applyTheme(theme === "dark" || theme === "light" ? theme : prefer);
@@ -779,7 +855,9 @@
       await showNight(asked && !known ? asked : known, false);
     }
     document.body.addEventListener("click", onClick);
+    bindRatings();
     window.addEventListener("storage", syncReadFromStorage);
+    window.addEventListener("storage", syncRatingsFromStorage);
     window.addEventListener("popstate", () => {
       const nextChair = D.chairQuery(window.location);
       if (nextChair) {
