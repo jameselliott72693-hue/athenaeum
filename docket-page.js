@@ -148,6 +148,22 @@
     return `<p class="agree-tally"><strong class="agree-count">${esc(row.count)}</strong> <span>${esc(label)}</span></p>`;
   }
 
+
+  function showPrepHref(sitting) {
+    const date = shownDate();
+    const S = window.AthenaeumShowPrep;
+    if (S && S.sheetUrl) return S.sheetUrl(date, sitting && sitting.id) || "";
+    const id = sitting && sitting.id ? String(sitting.id) : "";
+    if (!date || !/^[A-Za-z0-9-]+$/.test(id)) return "";
+    return "showprep.html?night=" + encodeURIComponent(date) + "&sitting=" + encodeURIComponent(id);
+  }
+
+  function showPrepLink(sitting) {
+    const href = showPrepHref(sitting);
+    if (!href) return "";
+    return `<p class="sitting-tools"><a class="show-prep-link tap-target" href="${esc(href)}">Show prep</a></p>`;
+  }
+
   function sittingHtml(sitting) {
     const steps = stepsOf(sitting);
     const storyId = D.storyIdForSitting(state.report, sitting.id);
@@ -160,6 +176,7 @@
       <div class="docket-setup">${paragraphs([sitting.setup], sitting.quotes)}</div>
       <p class="docket-question">${esc(sitting.question)}</p>
       ${agreementHtml(sitting.id)}
+      ${showPrepLink(sitting)}
       <p class="why-chairs"><span class="note-flag">Why these chairs</span> ${esc(sitting.why_these_chairs)}</p>
       <div class="playback docket-play" role="group" aria-label="Turns in this sitting">
         <button type="button" data-docket-play aria-pressed="false">Play</button>
