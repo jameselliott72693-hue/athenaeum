@@ -12,6 +12,12 @@ const dates = index.nights.map((night) => night.date);
 assert.deepStrictEqual(dates, dates.slice().sort().reverse());
 const archiveDates = archive.nights.map((night) => night.date);
 assert.deepStrictEqual(archiveDates, [
+  "2026-11-06",
+  "2026-11-05",
+  "2026-11-04",
+  "2026-11-03",
+  "2026-11-02",
+  "2026-11-01",
   "2026-10-31",
   "2026-10-30",
   "2026-10-29",
@@ -174,21 +180,13 @@ assert.strictEqual(index.nights[12].report, "2026-11-08-report.json");
 assert.strictEqual(index.nights[13].date, "2026-11-07");
 assert.strictEqual(index.nights[13].file, "2026-11-07.json");
 assert.strictEqual(index.nights[13].report, "2026-11-07-report.json");
-assert.strictEqual(index.nights[14].date, "2026-11-06");
-assert.strictEqual(index.nights[14].file, "2026-11-06.json");
-assert.strictEqual(index.nights[14].report, "2026-11-06-report.json");
-assert.strictEqual(index.nights[15].date, "2026-11-05");
-assert.strictEqual(index.nights[15].file, "2026-11-05.json");
-assert.strictEqual(index.nights[15].report, "2026-11-05-report.json");
-assert.strictEqual(index.nights[16].date, "2026-11-04");
-assert.strictEqual(index.nights[16].file, "2026-11-04.json");
-assert.strictEqual(index.nights[16].report, "2026-11-04-report.json");
-assert.strictEqual(index.nights[17].date, "2026-11-03");
-assert.strictEqual(index.nights[17].file, "2026-11-03.json");
-assert.strictEqual(index.nights[17].report, "2026-11-03-report.json");
-assert.strictEqual(index.nights[18].file, "2026-11-02.json");
-assert.strictEqual(index.nights[19].file, "2026-11-01.json");
-assert.strictEqual(index.nights.length, 20);
+assert.strictEqual(index.nights.length, 14);
+assert.ok(!dates.includes("2026-11-06"));
+assert.ok(!dates.includes("2026-11-05"));
+assert.ok(!dates.includes("2026-11-04"));
+assert.ok(!dates.includes("2026-11-03"));
+assert.ok(!dates.includes("2026-11-02"));
+assert.ok(!dates.includes("2026-11-01"));
 assert.ok(!dates.includes("2026-10-31"));
 assert.ok(!dates.includes("2026-10-30"));
 assert.ok(!dates.includes("2026-10-29"));
@@ -202,6 +200,12 @@ assert.ok(!dates.includes("2026-10-28"));
 assert.deepStrictEqual(
   archive.nights.map((night) => [night.date, night.label, night.file, night.report]),
   [
+    ["2026-11-06", "Friday, November 6, 2026", "2026-11-06.json", "2026-11-06-report.json"],
+    ["2026-11-05", "Thursday, November 5, 2026", "2026-11-05.json", "2026-11-05-report.json"],
+    ["2026-11-04", "Wednesday, November 4, 2026", "2026-11-04.json", "2026-11-04-report.json"],
+    ["2026-11-03", "Tuesday, November 3, 2026", "2026-11-03.json", "2026-11-03-report.json"],
+    ["2026-11-02", "Monday, November 2, 2026", "2026-11-02.json", "2026-11-02-report.json"],
+    ["2026-11-01", "Sunday, November 1, 2026", "2026-11-01.json", "2026-11-01-report.json"],
     ["2026-10-31", "Saturday, October 31, 2026", "2026-10-31.json", "2026-10-31-report.json"],
     ["2026-10-30", "Friday, October 30, 2026", "2026-10-30.json", "2026-10-30-report.json"],
     ["2026-10-29", "Thursday, October 29, 2026", "2026-10-29.json", "2026-10-29-report.json"],
@@ -451,12 +455,18 @@ assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-26", hash:
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-29", hash: "" }, openable), "2026-10-29");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-30", hash: "" }, openable), "2026-10-30");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-31", hash: "" }, openable), "2026-10-31");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-01", hash: "" }, index.nights), "2026-11-01");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-02", hash: "" }, index.nights), "2026-11-02");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-03", hash: "" }, index.nights), "2026-11-03");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-04", hash: "" }, index.nights), "2026-11-04");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-05", hash: "" }, index.nights), "2026-11-05");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-06", hash: "" }, index.nights), "2026-11-06");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-01", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-02", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-03", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-04", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-05", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-06", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-01", hash: "" }, openable), "2026-11-01");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-02", hash: "" }, openable), "2026-11-02");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-03", hash: "" }, openable), "2026-11-03");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-04", hash: "" }, openable), "2026-11-04");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-05", hash: "" }, openable), "2026-11-05");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-06", hash: "" }, openable), "2026-11-06");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-07", hash: "" }, index.nights), "2026-11-07");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-08", hash: "" }, index.nights), "2026-11-08");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-09", hash: "" }, index.nights), "2026-11-09");
@@ -747,6 +757,12 @@ assert.ok(archiveHtml.includes("Stored"));
 assert.ok(!docket.archiveListHtml([{ date: "2026-10-22", label: "<script>" }]).includes("<script>"));
 assert.deepStrictEqual(docket.liveNights(index.nights, archive.nights).map((night) => night.date), dates);
 assert.deepStrictEqual(docket.archivedNights(index.nights, archive.nights).map((night) => night.date), [
+  "2026-11-06",
+  "2026-11-05",
+  "2026-11-04",
+  "2026-11-03",
+  "2026-11-02",
+  "2026-11-01",
   "2026-10-31",
   "2026-10-30",
   "2026-10-29",
@@ -757,6 +773,12 @@ assert.deepStrictEqual(docket.archivedNights(index.nights, archive.nights).map((
   "2026-10-22"
 ]);
 [
+  "2026-11-06",
+  "2026-11-05",
+  "2026-11-04",
+  "2026-11-03",
+  "2026-11-02",
+  "2026-11-01",
   "2026-10-31",
   "2026-10-30",
   "2026-10-29",

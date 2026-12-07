@@ -1,6 +1,42 @@
 {
   "nights": [
     {
+      "date": "2026-11-06",
+      "label": "Friday, November 6, 2026",
+      "file": "2026-11-06.json",
+      "report": "2026-11-06-report.json"
+    },
+    {
+      "date": "2026-11-05",
+      "label": "Thursday, November 5, 2026",
+      "file": "2026-11-05.json",
+      "report": "2026-11-05-report.json"
+    },
+    {
+      "date": "2026-11-04",
+      "label": "Wednesday, November 4, 2026",
+      "file": "2026-11-04.json",
+      "report": "2026-11-04-report.json"
+    },
+    {
+      "date": "2026-11-03",
+      "label": "Tuesday, November 3, 2026",
+      "file": "2026-11-03.json",
+      "report": "2026-11-03-report.json"
+    },
+    {
+      "date": "2026-11-02",
+      "label": "Monday, November 2, 2026",
+      "file": "2026-11-02.json",
+      "report": "2026-11-02-report.json"
+    },
+    {
+      "date": "2026-11-01",
+      "label": "Sunday, November 1, 2026",
+      "file": "2026-11-01.json",
+      "report": "2026-11-01-report.json"
+    },
+    {
       "date": "2026-10-31",
       "label": "Saturday, October 31, 2026",
       "file": "2026-10-31.json",
