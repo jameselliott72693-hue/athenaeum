@@ -1,0 +1,704 @@
+{
+ "schema_version": "1.0",
+ "date": "2026-12-06",
+ "date_long": "Week of Nov 30 to Dec 6",
+ "title": "Weekly Discourse Report",
+ "note": null,
+ "note_links": [],
+ "source": {
+  "format": "data_json",
+  "file": "athenaeum-sittings/nights/2026-12-06/weekly-input/data_2026-12-06.json",
+  "sha256": "163b13019ba339108c190efa101f5e282489cd8332aa9a69eac4df5f5b38e304",
+  "question_split": "separate_fields"
+ },
+ "sections": [
+  {
+   "name": "Political",
+   "stories": [
+    {
+     "id": "political-1",
+     "number": 1,
+     "headline": "The Army executes Fort Hood gunman Nidal Hasan by firing squad, the first U.S. military execution since 1961",
+     "summary": "Nidal Hasan, the former Army psychiatrist who killed 13 people and wounded more than 30 at Fort Hood in 2009, was executed by a 14-soldier volunteer firing squad at the Texas base on Saturday and pronounced dead at 1:17 p.m. CST. His lawyers' last appeal failed this week; 55 victims and family members watched, President Trump called it \"an act of justice,\" and protesters outside held signs reading \"thou shall not kill\" and \"no military executions.\"",
+     "sources": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968",
+       "archived": "https://web.archive.org/web/20261207041918/https://www.nbcnews.com/politics/national-security/federal-appeals-court-rules-firing-squad-execution-nidal-hasan-back-rcna610968"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-19bcc80c8319ee53f42fb07ae51068c5",
+       "archived": "http://web.archive.org/web/20261203040256/http://apnews.com/article/fort-hood-nidal-hasan-army-execution-shooter-19bcc80c8319ee53f42fb07ae51068c5"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution",
+       "archived": "http://web.archive.org/web/20261203104712/https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision",
+       "archived": "https://web.archive.org/web/20261207041952/https://www.theguardian.com/us-news/2026/dec/02/fort-hood-shooter-execution-appeals-court-decision"
+      },
+      {
+       "name": "TPR (families)",
+       "url": "https://www.tpr.org/military-veterans-issues/2026-11-25/as-fort-hood-shooter-looks-to-delay-execution-families-shift-focus-back-onto-the-loved-ones-lost",
+       "archived": "http://web.archive.org/web/20261203124611/https://www.tpr.org/military-veterans-issues/2026-11-25/as-fort-hood-shooter-looks-to-delay-execution-families-shift-focus-back-onto-the-loved-ones-lost"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cv8e0507432jo",
+       "archived": "https://web.archive.org/web/20261205192642/https://www.bbc.com/news/articles/cv8e0507432jo"
+      },
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/",
+       "archived": "https://web.archive.org/web/20261205125415/https://www.cbsnews.com/news/fort-hood-gunman-execution-firing-squad-today/"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
+       "archived": "https://web.archive.org/web/20261205195943/https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/"
+      }
+     ],
+     "side_a": "Supporters of the execution say some crimes are so grave that only the ultimate penalty answers them. Hasan murdered unarmed fellow soldiers in an act of terror, admitted it at trial, and waited 17 years while the families relived the attack through appeals. For them a military court's lawful sentence, finally carried out, is justice owed to the dead and a statement that the Army will not tolerate treason from within its ranks. Joy Clark, a former staff sergeant Hasan shot, watched the execution and told the BBC it was \"efficient.\"",
+     "side_a_label": null,
+     "side_b": "Opponents, including human-rights advocates and many religious protesters at the gate, say the state should not kill even a man who killed, because it does not need to in order to protect anyone: Hasan was paralyzed and imprisoned for life. They argue capital punishment coarsens the society that carries it out, that a firing squad makes a spectacle of death (the administration had earlier planned to livestream it), and that answering a terrorist with an execution hands him the martyrdom he wanted.",
+     "side_b_label": null,
+     "question_underneath": "Does justice require that the gravest crimes be repaid in kind, or can a society that has the guilty safely in hand choose mercy without betraying the victims?",
+     "thinkers_note": "Retributive justice (Kant): punishment is owed because it is deserved, and a society that refuses to execute a murderer shares in the guilt of leaving justice undone. The lex talionis and its limits (Exodus 21; Matthew 5:38-39): 'an eye for an eye' as a principle of proportion, set against Christ's call not to return evil for evil. Catholic teaching on the death penalty: the Catechism now calls it 'inadmissible' when society can protect itself by other means, a development from Aquinas's older defense of it for public safety. Utilitarian deterrence (Bentham, Beccaria): Beccaria argued that long imprisonment deters better than a brief execution, while others answer that some crimes demand a public, final response. The state's monopoly on legitimate force (Weber): whether the military's power to kill in war extends to killing its own condemned in peacetime.",
+     "sitting_id": "p1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-2",
+     "number": 2,
+     "headline": "Shutdown deadline nears as Democrats push to attach limits on Iran war funding to the stopgap bill",
+     "summary": "Government funding expires Dec. 11, and Democrats are pressing to add a ban on funding offensive U.S. operations against Iran, including the naval blockade, to a short-term spending bill, while offering extra defense money to replenish munitions. AP reports Republicans have warmed to some guardrails but no deal had been announced, and Democrats were split on whether to risk a shutdown if the limits are dropped.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/iran-war-democrats-congress-trump/",
+       "archived": "http://web.archive.org/web/20261203100711/https://www.cbsnews.com/news/iran-war-democrats-congress-trump/"
+      },
+      {
+       "name": "Al-Monitor",
+       "url": "https://www.al-monitor.com/originals/2026/11/democrats-split-using-shutdown-deadline-curb-iran-war-funding",
+       "archived": "http://web.archive.org/web/20261127221337/https://www.al-monitor.com/originals/2026/11/democrats-split-using-shutdown-deadline-curb-iran-war-funding"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/senate/6217635-senate-democrats-threaten-shutdown-iran/"
+      },
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba",
+       "archived": "https://web.archive.org/web/20261207010635/https://apnews.com/article/government-funding-shutdown-deadline-trump-iran-war-eeccad52e4d6cdebb884339ee8b438ba"
+      },
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675",
+       "archived": "https://web.archive.org/web/20261207012407/https://www.politico.com/news/2026/12/02/iran-war-funding-government-shutdown-01190675"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/administration/6261777-live-updates-schumer-wont-seek-2028-reelection-government-funding-deadline-looms/"
+      }
+     ],
+     "side_a": "Advocates of the limits say Congress, not the president, holds the power of the purse and the power to declare war, and the funding bill is the one tool lawmakers have to rein in a war they never authorized. Using a deadline to force that question, they argue, is how the Constitution's checks are supposed to work, and continuing to pay for open-ended operations without a vote abdicates Congress's duty.",
+     "side_a_label": null,
+     "side_b": "Opponents, including most Republicans and some Democrats wary of a shutdown, say tying the government's basic operations to war policy endangers troops already in harm's way and federal workers who did nothing wrong. They argue foreign policy in an active conflict needs a unified commander, that a shutdown would hurt ordinary people far more than Tehran, and that war powers should be debated on their own merits rather than as a hostage in a spending fight.",
+     "side_b_label": null,
+     "question_underneath": "Who should decide whether a nation goes on fighting a war, and is withholding the purse a legitimate check or reckless brinkmanship?",
+     "thinkers_note": "Separation of powers (Madison, Federalist 51; Article I): Congress declares war and controls spending so that no one man can take a nation to war. Executive energy in war (Hamilton, Federalist 70): decision, secrecy and dispatch belong to a single executive. Just war tradition (Augustine, Aquinas): legitimate authority and proportionality as conditions for continuing a war, not only starting it. Consequentialist objections to shutdowns: weighing concrete harms to workers and services against a procedural principle.",
+     "sitting_id": "p2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-3",
+     "number": 3,
+     "headline": "Supreme Court hears AR-15 ban challenges: four conservatives lean one way, three liberals the other, Roberts and Barrett undecided",
+     "summary": "On Dec. 2 the Court heard Khaya v. Cook County (Illinois) and Grant v. Higgins (Connecticut), with the Trump administration backing the challengers. AP reported that four conservative justices appeared inclined to find the bans unconstitutional and the three liberals inclined to uphold them, leaving Chief Justice Roberts and Justice Barrett as the likely deciding votes; a ruling is expected around the end of June. Reporting on the hearing also says Roberts and Barrett pressed whether 'common use' is a workable test and how ownership numbers should be measured.",
+     "sources": [
+      {
+       "name": "SCOTUSblog (case page)",
+       "url": "https://www.scotusblog.com/cases/grant-v-higgins/",
+       "archived": "http://web.archive.org/web/20261024033641/https://www.scotusblog.com/cases/grant-v-higgins/"
+      },
+      {
+       "name": "Supreme Court December calendar",
+       "url": "https://www.supremecourt.gov/oral_arguments/argument_calendars/MonthlyArgumentCalDecember2026.pdf",
+       "archived": "http://web.archive.org/web/20261202023335/https://www.supremecourt.gov/oral_arguments/argument_calendars/monthlyargumentcaldecember2026.pdf"
+      },
+      {
+       "name": "AP News live updates",
+       "url": "https://apnews.com/live/supreme-court-assault-weapons-ban-arguments-updates",
+       "archived": "http://web.archive.org/web/20261203191448/https://apnews.com/live/supreme-court-assault-weapons-ban-arguments-updates"
+      },
+      {
+       "name": "Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-hears-oral-arguments-assault-weapons-ar-15-bans-live-updates/",
+       "archived": "http://web.archive.org/web/20261203115728/https://www.washingtonpost.com/politics/2026/12/02/supreme-court-hears-oral-arguments-assault-weapons-ar-15-bans-live-updates/"
+      },
+      {
+       "name": "CNN takeaways",
+       "url": "https://edition.cnn.com/2026/12/02/politics/takeaways-supreme-court-ar-15-bans"
+      },
+      {
+       "name": "Supreme Court argument transcript",
+       "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf",
+       "archived": "http://web.archive.org/web/20261203101022/https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-238_a86c.pdf"
+      }
+     ],
+     "side_a": "Challengers argue under Heller that the AR-15 is the most popular rifle in America, owned by millions for lawful purposes, so a state cannot ban it. Their lawyer warned that a balancing approach 'has no stopping point' and could reach handguns, and the Solicitor General argued the same for the United States.",
+     "side_a_label": null,
+     "side_b": "Defenders of the bans, led by Elizabeth Prelogar, argue the rifles are unusually dangerous. AP reports the three liberal justices appeared inclined to uphold the bans. CNN's account says Justice Kavanaugh pressed ban opponents with handgun-crime statistics, and that Justice Barrett asked for workable alternatives for mass shootings, such as sensitive-place rules for schools.",
+     "side_b_label": null,
+     "question_underneath": "Should a weapon's popularity decide whether it can be banned, or its danger?",
+     "thinkers_note": "Originalist and history-and-tradition reasoning (Heller, Bruen): the Second Amendment protects arms in common use and does not allow judges to weigh whether a ban is wise. Mill's harm principle and the older police-power tradition: liberty yields where an activity imposes grave risk on others, and legislatures are the ones to judge it. The measurement problem Roberts and Barrett raised: if protection depends on how many people own a weapon, the right can grow or shrink with the market.",
+     "sitting_id": "p3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-4",
+     "number": 4,
+     "headline": "Trump's Justice Department tells the Supreme Court that voting 'per se' is not a constitutionally protected right",
+     "summary": "In a Dec. 2 brief filed at the Court's invitation in RNC v. Eakin, the case over Pennsylvania's rule that mail voters handwrite a date on the return envelope, the Solicitor General's office argued that the Constitution forbids discriminatory denial of the vote but does not create an independent right to vote, and that neutral election rules like the date requirement should get rational-basis review rather than the Anderson-Burdick balancing test. It said the date rule is a trivial burden that serves legitimate interests, including fraud prevention.",
+     "sources": [
+      {
+       "name": "U.S. brief in RNC v. Eakin (supremecourt.gov)",
+       "url": "https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf",
+       "archived": "https://web.archive.org/web/20261207042149/https://www.supremecourt.gov/DocketPDF/25/25-962/434428/20261202200237964_Eakin%20CVSG.pdf"
+      },
+      {
+       "name": "Election Law Blog",
+       "url": "https://electionlawblog.org/2026/trump-sgs-office-files-scotus-brief-seeking-reformulation-of-the-anderson-burdick-standard/",
+       "archived": "https://web.archive.org/web/20261207042202/https://electionlawblog.org/2026/trump-sgs-office-files-scotus-brief-seeking-reformulation-of-the-anderson-burdick-standard/"
+      },
+      {
+       "name": "Democracy Docket",
+       "url": "https://www.democracydocket.com/news-alerts/trumps-doj-tells-supreme-court-voting-is-not-a-constitutionally-protected-right-in-dangerous-new-argument/",
+       "archived": "https://web.archive.org/web/20261203233710/https://www.democracydocket.com/news-alerts/trumps-doj-tells-supreme-court-voting-is-not-a-constitutionally-protected-right-in-dangerous-new-argument/"
+      }
+     ],
+     "side_a": "Voting-rights advocates and many Democrats call the brief an attack on the foundation of self-government. They point to rejected ballots from otherwise eligible voters over a missing or wrong handwritten date, and say a test as lenient as rational basis would let states pile up rules that quietly shrink the electorate. To them, a right the government can burden for almost any reason is not much of a right, and the timing, weeks after a midterm the president's party lost badly, looks like an effort to make the next election harder to win.",
+     "side_a_label": null,
+     "side_b": "Defenders of the brief say it states settled law accurately. The 'per se' line comes from a 1973 Supreme Court footnote, and the Constitution's text protects the vote through bans on discrimination (by race, sex, age, poll tax) rather than a free-standing grant. On this view, states run elections, a signature-and-date rule is an even-handed requirement any voter can meet, and judges second-guessing neutral rules under a vague balancing test is what actually threatens orderly, trusted elections.",
+     "side_b_label": null,
+     "question_underneath": "Is the vote a natural right that belongs to citizens before any law, or a civil privilege that the political community grants and regulates?",
+     "thinkers_note": "Natural rights and popular sovereignty (Locke, the Declaration): legitimate government rests on consent, so participation is close to the core of liberty itself. Textualism and originalism (Scalia): courts should enforce what the Constitution says, and it frames voting through prohibitions, not an affirmative grant. Federalism and the 'Elections Clause': the Founders left the times, places and manner of elections to the states, with Congress as the check. Proceduralism and the rule of law (Hart, Fuller): clear, neutral rules that everyone can follow are themselves a protection against arbitrary outcomes. Consequentialist concern about disenfranchisement: what matters is how many eligible votes a rule actually discards, whatever its form.",
+     "sitting_id": "p4",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-5",
+     "number": 5,
+     "headline": "Jensen Huang's first public hearing: Warren says he lied about chip smuggling, Kennedy presses him on an affair with a former Megaspeed executive",
+     "summary": "Nvidia CEO Jensen Huang testified under oath before the Senate Banking Committee on Dec. 3 at a hearing titled 'Protecting America's AI Advantage: Oversight of U.S. Export Controls.' Reuters and AP describe senators of both parties grilling him; Reuters reports he said he believes computers with Nvidia chips are being smuggled into China. Megaspeed, a Singapore customer that bought billions of dollars of Nvidia chips, is under U.S. and Singaporean investigation for possible diversion to China; it says it conducted 'lawful business.' Axios reports the committee also voted to authorize a subpoena for Commerce Secretary Howard Lutnick if he again fails to testify.",
+     "sources": [
+      {
+       "name": "AP News live updates",
+       "url": "https://apnews.com/live/jensen-huang-nvidia-congress-news-updates-12-3-2026",
+       "archived": "http://web.archive.org/web/20261204060027/https://apnews.com/live/jensen-huang-nvidia-congress-news-updates-12-3-2026"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/5f374b32b07b/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+      },
+      {
+       "name": "Senate Banking Committee: Warren questioning transcript",
+       "url": "https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang",
+       "archived": "http://web.archive.org/web/20261204183612/https://www.banking.senate.gov/newsroom/minority/warren-questioning-of-nvidia-ceo-jensen-huang"
+      },
+      {
+       "name": "Sen. John Kennedy press release",
+       "url": "https://www.kennedy.senate.gov/2026/12/03/kennedy-presses-nvidia-ceo-jensen-huang-on-potential-national-security-risks-ive-seen-this-vampire-movie-before/",
+       "archived": "http://web.archive.org/web/20261203232002/https://www.kennedy.senate.gov/2026/12/03/kennedy-presses-nvidia-ceo-jensen-huang-on-potential-national-security-risks-ive-seen-this-vampire-movie-before/"
+      },
+      {
+       "name": "Axios: Lutnick subpoena vote",
+       "url": "https://www.axios.com/politics-policy/2026/12/03"
+      }
+     ],
+     "side_a": "Critics in both parties say Huang's past public assurances do not hold up. Sen. Warren told him, 'You lied to the public and you lied to your investors,' over his 2025 statements that there was no evidence of chip diversion. Sen. Kennedy asked whether his relationship with Alice Huang, a former Megaspeed executive, raised any red flag, and whether security ever vetted her ('I've seen this vampire movie before'). To them, America's AI lead is a national-security asset, and a company's success does not exempt it from accountability.",
+     "side_a_label": null,
+     "side_b": "Huang and his defenders say he answered truthfully. He testified, 'It was not a lie. It is my belief that Megaspeed had not diverted chips to China,' and said Nvidia sent teams to check deployments. He told Kennedy, 'I did not believe she was a spy.' Some online, including Rep. Thomas Massie in a widely shared clip, argue the smuggling fears are overblown ('you can't ban math') and that the hearings risk turning a leading American firm into a political target.",
+     "side_b_label": null,
+     "question_underneath": "When private success becomes a matter of national power, how much does a company owe the public, and how much benefit of the doubt does it deserve?",
+     "thinkers_note": "Raison d'état and the realist tradition: the security of the political community comes before commercial freedom when strategic technology is at stake. Liberal, market-order reasoning (Smith, Hayek): innovation thrives when firms are not hauled before politicians, and export controls rarely stop diffusion of knowledge. Due process and the presumption of good faith: calling a witness a liar before facts are established can be its own injustice. Virtue and fitness for office (Aristotle, Cicero's De Officiis): private conduct is read as evidence of the judgment of a person trusted with great power.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-6",
+     "number": 6,
+     "headline": "Chuck Schumer says he will not seek re-election in 2028, days after locking up the Senate majority leader's post",
+     "summary": "Sen. Chuck Schumer (D-N.Y.), just chosen to lead the incoming Democratic Senate majority, announced Sunday that he will retire when his term ends in 2028, closing a nearly five-decade career in Congress. Politico reports more than a dozen New York Democrats now see Rep. Alexandria Ocasio-Cortez as the front-runner for the open seat; she praised Schumer and announced no plans.",
+     "sources": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-6-rcna612956",
+       "archived": "https://web.archive.org/web/20261207005024/https://www.nbcnews.com/news/us-news/weekend-rundown-december-6-rcna612956"
+      },
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068",
+       "archived": "https://web.archive.org/web/20261206222146/https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068"
+      },
+      {
+       "name": "Fox 5 New York",
+       "url": "https://www.fox5ny.com/news/chuck-schumer-retirement-lawmakers-react-schumers-decision-not-seek-reelection",
+       "archived": "https://web.archive.org/web/20261207024229/https://www.fox5ny.com/news/chuck-schumer-retirement-lawmakers-react-schumers-decision-not-seek-reelection"
+      }
+     ],
+     "side_a": "Schumer's defenders see a statesman choosing his own exit: he wins the gavel he spent years pursuing, leads the new majority for two years, and hands the seat to a new generation without a bruising primary. In their view experience and deal-making still matter in a narrowly divided Senate, and a long career of service deserves an orderly, honorable close rather than a forced one.",
+     "side_a_label": null,
+     "side_b": "Critics on the left say the announcement proves their point: the party's base wanted generational change now, Schumer survived a rare leadership challenge only days ago, and he is leaving only because an Ocasio-Cortez challenge loomed. Critics on the right and some on the left alike argue he should step aside sooner rather than lead for two years as a lame duck, and many posts on X frame his exit as the progressive wing's rise.",
+     "side_b_label": null,
+     "question_underneath": "What do the old owe the young in public life, and when does faithful service become clinging to power?",
+     "thinkers_note": "Generational succession (Ecclesiastes 3, 'a time to every purpose'): the idea that wisdom includes knowing when one's season has passed. The Cincinnatus ideal: the leader who lays down power voluntarily is honored precisely because he could have kept it, a theme Washington's farewell made central to American politics. Burkean prudence: institutions are carried by experienced hands, and abrupt change in leadership risks losing hard-won knowledge. Populist and democratic-renewal arguments (Jefferson's 'the earth belongs to the living'): each generation should govern itself rather than be ruled by the preferences of the last.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  },
+  {
+   "name": "Cultural",
+   "stories": [
+    {
+     "id": "cultural-1",
+     "number": 1,
+     "headline": "David Fincher's AI-built 'Cliff Booth' scenes split Hollywood over where film craft ends and replacement begins",
+     "summary": "Fincher has told interviewers he used generative AI on Netflix's 'The Further Mis-Adventures of Cliff Booth' to fix wigs and eye lines, re-sync dialogue, de-age actor Scott Caan, and drop full-body digital doubles of Brad Pitt and Caan into a beach scene they never shot. The admissions have drawn criticism from viewers and critics and a defense from Fincher that he is 'fixing things you may never be aware of.'",
+     "sources": [
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth",
+       "archived": "https://web.archive.org/web/20261207042337/https://www.theguardian.com/film/2026/dec/01/david-fincher-ai-further-mis-adventures-of-cliff-booth"
+      },
+      {
+       "name": "Variety",
+       "url": "https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/",
+       "archived": "https://web.archive.org/web/20261202173847/https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/"
+      },
+      {
+       "name": "The Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/",
+       "archived": "https://web.archive.org/web/20261202084340/https://www.hollywoodreporter.com/movies/movie-news/david-fincher-brad-pitt-ai-cliff-booth-interview-1236764784/"
+      },
+      {
+       "name": "People",
+       "url": "https://people.com/how-david-fincher-used-ai-in-brad-pitts-new-cliff-booth-movie-12289690",
+       "archived": "https://web.archive.org/web/20261206024836/https://people.com/how-david-fincher-used-ai-in-brad-pitts-new-cliff-booth-movie-12289690"
+      }
+     ],
+     "side_a": "Fincher's defenders say AI is the latest in a long line of tools, from ADR to digital makeup to his own 'Benjamin Button,' that let a director realize a vision more fully. The performances are still the actors', the AI only polishes and patches, and audiences have accepted invisible effects for decades. Some add that a careful director using it openly is better than studios using it quietly.",
+     "side_a_label": null,
+     "side_b": "Critics, including many actors and film fans, say there is a line between touching up a performance and manufacturing one. Digital doubles that walk through scenes the actors never played, and faces reshaped by software, erode the human craft that makes film art and hand studios a blueprint to need fewer performers. They also object that consent and pay rules have not caught up, and that viewers can spot AI artifacts that cheapen the work.",
+     "side_b_label": null,
+     "question_underneath": "Is art defined by the finished image, or by the human presence and labor behind it, and what is lost when the two can be separated?",
+     "thinkers_note": "Benjamin's 'aura' ('The Work of Art in the Age of Mechanical Reproduction'): what happens to authenticity when an image can be produced without the original presence. Instrumental view of technology: tools are morally neutral and judged by the ends they serve. Heidegger's 'Question Concerning Technology': technology can turn persons into resources to be optimized ('standing reserve'). The dignity of labor (Rerum Novarum, Marx on alienation): work is part of human flourishing, not just a cost to be engineered away. The slippery slope: today's wig fix as precedent for tomorrow's fully synthetic performer.",
+     "sitting_id": "c1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-2",
+     "number": 2,
+     "headline": "The holiday mac-and-cheese war: a white TikTok chef's viral recipe reopens the cultural-ownership debate",
+     "summary": "TikTok chef Tini Younger's baked mac and cheese, which went viral in 2023 and is in her cookbook, is again at the center of a holiday debate over whether Black family recipes are being repackaged for mainstream audiences. Her version uses cavatappi, a roux-based sauce and Dijon mustard. The argument has pulled in James Hemings, the enslaved chef who cooked a French-style macaroni for Thomas Jefferson.",
+     "sources": [
+      {
+       "name": "The Root",
+       "url": "https://www.theroot.com/why-a-white-influencer-s-viral-mac-and-cheese-recipe-ha-2000137231",
+       "archived": "http://web.archive.org/web/20261127081133/https://www.theroot.com/why-a-white-influencer-s-viral-mac-and-cheese-recipe-ha-2000137231"
+      },
+      {
+       "name": "Monticello: James Hemings",
+       "url": "https://www.monticello.org/jameshemings/",
+       "archived": "http://web.archive.org/web/20260713235207/https://www.monticello.org/jameshemings/"
+      }
+     ],
+     "side_a": "One side says baked mac and cheese as Americans know it was carried by generations of Black cooks, from Hemings to Sunday dinners, who rarely got credit or money for it. When a white creator builds brand deals on it, they argue, it repeats an old pattern, so the fair response is to celebrate and support the families and cooks who kept the tradition alive.",
+     "side_a_label": null,
+     "side_b": "The other side says food has always moved between cultures. Pasta with cheese appears in medieval Italian and English cookbooks and in Elizabeth Raffald's 1769 recipe. On this view, a modern variation is a tribute, not a theft, and policing who may cook a dish divides people over something meant to bring them to the table.",
+     "side_b_label": null,
+     "question_underneath": "Can a culture own what it created, and what do we owe to the people whose work became everyone's inheritance?",
+     "thinkers_note": "Arguments from justice and recognition (Hegel's struggle for recognition, Axel Honneth): credit and dignity are owed to those whose labor was erased. The cosmopolitan tradition, from Diogenes' 'citizen of the world' to Kwame Anthony Appiah's Cosmopolitanism: cultures are made by mixing, not by fences. Locke's labor theory of property set against the idea of a cultural commons that no one owns.",
+     "sitting_id": "c2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-3",
+     "number": 3,
+     "headline": "Music-video director Joseph Kahn says rap 'died' when white fans were told it was not their culture",
+     "summary": "In a widely shared Dec. 3 post on X, director Joseph Kahn, who has made videos for major rap and pop artists, argued that rap's mainstream decline came after white listeners, whom he called its main consumers, were told to 'stay outside and watch your manners, this is ultimately not your culture,' including over the N-word, and so 'kicked off their Jordans and put back on their cowboy boots.' A Pop Crave post of the claim drew more than 9,000 likes and a wave of rebuttals.",
+     "sources": [
+      {
+       "name": "Joseph Kahn's post on X",
+       "url": "https://x.com/JosephKahn/status/2128569898142179363"
+      },
+      {
+       "name": "Pop Crave summary on X",
+       "url": "https://x.com/PopCrave/status/2128955354293711346"
+      }
+     ],
+     "side_a": "Kahn and those who agree say popular art lives on a broad audience, and that rap's turn toward policing who may participate, from lyrics to concerts, pushed away the suburban fans who made it the biggest genre in America. They point to country's recent surge among young white listeners as evidence the audience went somewhere, and argue that cultures which grow by inviting outsiders in shrink when they start guarding the door.",
+     "side_a_label": null,
+     "side_b": "Critics say the premise is false and condescending. Rap still fills stadiums and tops charts, they note, and it has always spoken first for and about the Black American experience rather than for outside consumers. Many argue that asking non-Black fans not to say a slur is basic respect, not exclusion, that a genre's health is not measured by white approval, and that a director who profited from rap's marketing machine is not its authority.",
+     "side_b_label": null,
+     "question_underneath": "Does a culture belong to the people who made it, or to everyone it reaches, and what does each owe the other?",
+     "thinkers_note": "Cultural ownership and authenticity: arguments from identity and lived experience (W.E.B. Du Bois on 'double consciousness'; bell hooks on 'eating the other'). Cosmopolitanism (Kwame Anthony Appiah): culture has always spread by borrowing, and contamination is how traditions stay alive. Market reasoning: art that depends on mass audiences answers to what those audiences will pay for. Respect and the ethics of speech: some words carry a history that makes their use depend on who is speaking.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-4",
+     "number": 4,
+     "headline": "Vance's 'Holiday Season' post, with a menorah and no Nativity, draws a revolt from parts of the right",
+     "summary": "On Dec. 2 Vice President JD Vance posted photos of decorations at the Naval Observatory: 'The Holiday Season is here... The Second Family looks forward to welcoming guests for a Hearthside Holiday.' The post drew more than 5,000 replies. HuffPost and the Daily Beast report a backlash from conservatives over the absence of the word 'Christmas' and over a menorah in one photo, coming days after a White House post that said 'We're saying Merry Christmas again!' Some attacks also targeted Usha Vance's Indian heritage.",
+     "sources": [
+      {
+       "name": "Vance's post on X",
+       "url": "https://x.com/VP/status/2127930800326754314"
+      },
+      {
+       "name": "HuffPost",
+       "url": "https://www.huffpost.com/entry/jd-vance-christmas-right-wing-mad_n_6b119ba5e4b0aec87acd308b",
+       "archived": "http://web.archive.org/web/20261204203117/https://www.huffpost.com/entry/jd-vance-christmas-right-wing-mad_n_6b119ba5e4b0aec87acd308b"
+      },
+      {
+       "name": "The Daily Beast",
+       "url": "https://www.thedailybeast.com/maga-revolts-over-jd-vance-declaring-war-on-christmas"
+      }
+     ],
+     "side_a": "Critics say a Catholic vice president, in an administration that made 'Merry Christmas' a point of pride, should name the feast. Todd Starnes wrote, 'Your boss said it's okay to say, \"Merry Christmas.\"' Others asked why there was a menorah but no cross or Nativity. To them, public language marks what a nation treats as its own, and generic 'holiday' wording gives up ground in that fight.",
+     "side_a_label": null,
+     "side_b": "Defenders see a normal, inclusive greeting from an official residence that hosts guests of every faith, and an interfaith family. They note that 'holiday season' has long covered Christmas, Hanukkah and New Year's. Some on the right, such as James Lindsay, mocked the outrage as the 'Woke Right,' and others pointed to the ugliness of attacks on the second lady's ethnicity.",
+     "side_b_label": null,
+     "question_underneath": "Does a public greeting have to confess a faith to honor it, or can a government hospitably make room for neighbors who don't share it?",
+     "thinkers_note": "Civil religion (Rousseau, Robert Bellah): shared public rituals and words bind a nation, and dropping them thins out its identity. Pluralism and hospitality (Locke's Letter Concerning Toleration; the biblical duty to the stranger): the state keeps the peace by not privileging one creed's language. The purity spiral: movements that police their own leaders for symbolic lapses tend to shrink and fracture. The Christian distinction between the feast and its signs (Augustine on the inner and outer word): faith is shown by charity more than by vocabulary.",
+     "sitting_id": "c3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-5",
+     "number": 5,
+     "headline": "Channel 4 pulls its Huw Edwards documentary two hours before air; reaction splits between 'right decision' and 'why so late'",
+     "summary": "Channel 4 chief executive Priya Dogra paused 'Huw Edwards - Guilty' on Tuesday evening after what she called unprecedented concern from victims' groups, survivors and the Victims' Commissioner, Claire Waxman. The film featured extensive interviews with the ex-BBC presenter, convicted in 2024 of making indecent images of children. On Wednesday Waxman called the late pause 'avoidable' and distressing, the prime minister's spokesman said it was the right decision, and the culture secretary said broadcasters should listen to victims while calling programme choices editorial. Channel 4 says it still believes the film is in the public interest and will consult before deciding how to proceed.",
+     "sources": [
+      {
+       "name": "Channel 4 statement",
+       "url": "https://www.channel4.com/press/news/statement-priya-dogra-chief-executive-channel-4",
+       "archived": "http://web.archive.org/web/20261203045110/https://www.channel4.com/press/news/statement-priya-dogra-chief-executive-channel-4"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo",
+       "archived": "http://web.archive.org/web/20261203082932/https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo"
+      },
+      {
+       "name": "Victims' Commissioner letter",
+       "url": "https://victimscommissioner.org.uk/document/letter-to-priya-dogra-ceo-of-channel-4-regarding-the-huw-edwards-documentary/",
+       "archived": "http://web.archive.org/web/20261201052908/https://victimscommissioner.org.uk/document/letter-to-priya-dogra-ceo-of-channel-4-regarding-the-huw-edwards-documentary/"
+      },
+      {
+       "name": "The Guardian analysis",
+       "url": "https://www.theguardian.com/media/2026/dec/01/late-retreat-on-huw-edwards-documentary-hard-questions-channel-4-bosses-analysis",
+       "archived": "https://web.archive.org/web/20261207042513/https://www.theguardian.com/media/2026/dec/01/late-retreat-on-huw-edwards-documentary-hard-questions-channel-4-bosses-analysis"
+      }
+     ],
+     "side_a": "Survivor groups, the NSPCC and ministers say a broadcaster has a moral duty to consider the people harmed, and that survivors were never consulted. Giving an offender a platform for his first TV interview since conviction, they argue, puts his story ahead of theirs.",
+     "side_a_label": null,
+     "side_b": "Channel 4 itself says the film is in the public interest and calls it an observational documentary, not a forensic interrogation, and it says it guards its editorial independence. The question sceptics raise is whether commissioned journalism on an uncomfortable subject should be pulled two hours before air after a petition and an open letter, a point the Guardian's analysis says leaves its bosses facing hard questions.",
+     "side_b_label": null,
+     "question_underneath": "Where does a broadcaster's right to examine a wrongdoer end, and its duty to the people he harmed begin?",
+     "thinkers_note": "The public-interest case for journalism: understanding how harm happens requires hearing from those who did it, as with documentaries about other offenders. The harm and dignity case: victims are not an audience for a perpetrator's self-presentation, and the platform itself is a kind of power. Editorial independence versus accountability: who decides, and what consultation a free press owes the people it covers.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-6",
+     "number": 6,
+     "headline": "Chappelle declines to apologize for Charlie Kirk joke",
+     "summary": "In newly released footage, Dave Chappelle was asked whether he regrets remarks about the murdered Turning Point USA founder made during a Madison Square Garden set. He declined to apologize or add context, said critics weren't at the show, and called people who pirate and post shows 'the real enemy of free speech.'",
+     "sources": [
+      {
+       "name": "Los Angeles Times",
+       "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-12-01/dave-chappelle-responds-charlie-kirk-joke-backlash",
+       "archived": "http://web.archive.org/web/20261204011533/https://www.latimes.com/entertainment-arts/tv/story/2026-12-01/dave-chappelle-responds-charlie-kirk-joke-backlash"
+      }
+     ],
+     "side_a": "Chappelle's defenders say comedy works by going where it shouldn't, and that the line repurposed a Tony Hinchcliffe roast joke about George Floyd that many conservatives laughed off. Clips taken out of a phone-free show, they argue, strip away the setup, and comics shouldn't be made to apologize on demand.",
+     "side_a_label": null,
+     "side_b": "Critics say joking about feeling 'better' after a man was shot to death while speaking crosses from edgy into celebrating violence against a political opponent. Kirk was a husband and father who invited debate on campuses, they argue, and refusing even to clarify shows contempt for his family and for the norm against cheering political murder.",
+     "side_b_label": null,
+     "question_underneath": "Does the comic's license to offend have limits when the subject is a real person's violent death?",
+     "thinkers_note": "The classical defense of the jester and satire (Aristophanes, the court fool) and Mill's harm principle: offense is not harm. Virtue ethics on mockery and the dead, from the old maxim 'speak no ill of the dead' to Aristotle's mean between buffoonery and boorishness. Charges of a double standard, the moral argument from consistency (treat like cases alike), used by both sides about the Floyd and Kirk jokes.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-7",
+     "number": 7,
+     "headline": "After Orange County drops John Wayne's name from its airport, Trump signs an order naming a national forest for him",
+     "summary": "Orange County supervisors voted 3-2 on Dec. 1 to restore the name Orange County Airport, citing Wayne's 1971 Playboy interview in which he expressed support for white supremacy. On Dec. 4, President Trump signed an executive order renaming the San Bernardino National Forest 'John Wayne National Forest' and directing the Interior Secretary to rename Santiago Peak 'John Wayne Peak,' and the FAA said it will keep 'John Wayne Airport' on aviation charts.",
+     "sources": [
+      {
+       "name": "AP News: supervisors' vote",
+       "url": "https://apnews.com/article/john-wayne-airport-name-change-orange-county-e5211b1c9104544dfee92d04ed56c875",
+       "archived": "https://web.archive.org/web/20261201143516/https://apnews.com/article/john-wayne-airport-name-change-orange-county-e5211b1c9104544dfee92d04ed56c875"
+      },
+      {
+       "name": "White House: executive order",
+       "url": "https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne/",
+       "archived": "https://web.archive.org/web/20261207042542/https://www.whitehouse.gov/presidential-actions/2026/12/renaming-geographic-features-in-the-state-of-california-to-preserve-the-legacy-of-american-icon-john-wayne-5f4c/"
+      },
+      {
+       "name": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county",
+       "archived": "https://web.archive.org/web/20261207042606/https://www.theguardian.com/us-news/2026/dec/04/trump-john-wayne-airport-orange-county"
+      },
+      {
+       "name": "ABC News: FAA keeps name on charts",
+       "url": "https://abcnews.com/US/faa-john-wayne-airport-aviation-charts-maps-after/story?id=138670078"
+      }
+     ],
+     "side_a": "Supporters of the renaming say public honors are statements of what a community values, and that a man who said what Wayne said about Black and Native Americans should not be the name travelers see on arrival. Restoring the original, neutral name, they argue, is not erasing history; the films and the record remain, and a local body has every right to decide what its own airport is called.",
+     "side_a_label": null,
+     "side_b": "Opponents, including actor Ron Perlman and many residents, see a beloved American icon being judged by one interview from more than 50 years ago while his patriotism, wartime morale work and decades of philanthropy are ignored. Trump's order, they say, answers a pattern of tearing down heroes over present-day standards. Some critics of both moves also object to taxpayer time and money spent on renaming fights at all.",
+     "side_b_label": null,
+     "question_underneath": "How should a people honor flawed heroes, and who gets to decide which memories a public place keeps?",
+     "thinkers_note": "Piety toward ancestors and tradition (Burke, Cicero): gratitude for those who came before is a civic virtue, even when they fell short. Presentism and moral progress: whether earlier figures should be judged by standards their own time did not hold. Subsidiarity and local self-government: decisions about local honors belong to the community closest to them, versus national symbols the whole country shares. Public memory as moral teaching (Aristotle on habituation): what we honor publicly forms what citizens come to admire.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  },
+  {
+   "name": "Religious",
+   "stories": [
+    {
+     "id": "religious-1",
+     "number": 1,
+     "headline": "Public money and religious schooling: Maine's Christian school asks the Supreme Court to step in again as an Oregon homeschool mom gets her day in court",
+     "summary": "First Liberty asked the Supreme Court on Dec. 4 to strike down Maine's rule that schools in its tuition program follow state anti-discrimination law on sexual orientation and gender identity, which it says works around the 2022 Carson v. Makin ruling. A day earlier, a federal judge in Oregon heard a homeschooling mother's challenge to the Hillsboro district's refusal to reimburse Christian curriculum from its $2,000-per-child allowance.",
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/supreme-court-vaccine-maine-6f86aa705fbbc0f919db0113cfc42b18",
+       "archived": "http://web.archive.org/web/20261207030739/https://apnews.com/article/supreme-court-vaccine-maine-6f86aa705fbbc0f919db0113cfc42b18"
+      },
+      {
+       "name": "NPR",
+       "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+       "archived": "http://web.archive.org/web/20261205152742/https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+      },
+      {
+       "name": "SCOTUSblog",
+       "url": "https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/",
+       "archived": "http://web.archive.org/web/20261204050710/https://www.scotusblog.com/2026/12/court-declines-to-block-enforcement-of-school-vaccine-requirement/"
+      },
+      {
+       "name": "Reason",
+       "url": "https://reason.com/2026/12/04/oregon-mom-sues-for-right-to-use-homeschool-funds-for-christian-curriculum/",
+       "archived": "https://web.archive.org/web/20261204230352/https://reason.com/2026/12/04/oregon-mom-sues-for-right-to-use-homeschool-funds-for-christian-curriculum/"
+      },
+      {
+       "name": "First Liberty Institute",
+       "url": "https://firstliberty.org/news/supreme-court-asked-to-end-maines-discrimination-against-religious-schools/",
+       "archived": "https://web.archive.org/web/20261207042710/https://firstliberty.org/news/supreme-court-asked-to-end-maines-discrimination-against-religious-schools/"
+      }
+     ],
+     "side_a": "Religious families and their lawyers say that once government offers a public benefit, it may not exclude people because of their faith. Carson v. Makin already held that, and Maine's new conditions and Hillsboro's 'non-religious' rule are workarounds that force families to choose between their beliefs and a benefit their neighbors receive. Parents, not the state, direct their children's education, and treating faith as disqualifying is discrimination.",
+     "side_a_label": null,
+     "side_b": "The states and their supporters say taxpayers should not fund religious instruction or schools that can turn away students or staff on grounds the state forbids. Public money comes with public rules, and anyone who takes it must follow the same anti-discrimination laws as everyone else. The Establishment Clause, they argue, exists so that no citizen is made to pay for another's religion, and schools that want full freedom can decline the funds.",
+     "side_b_label": null,
+     "question_underneath": "When the state funds education, may it require neutrality from religious schools, or does excluding faith turn neutrality into hostility?",
+     "thinkers_note": "Free exercise and equal treatment (Carson v. Makin, Trinity Lutheran): government may not penalize religious status or use. No establishment and the 'no compelled tithe' tradition (Madison's 'Memorial and Remonstrance'): citizens should not be taxed to support religion. Subsidiarity and parental rights (Pierce v. Society of Sisters; Catholic social teaching): parents are the first educators of their children. Liberal neutrality and its critics (Rawls versus MacIntyre): whether the state can be neutral among worldviews at all. Conditions on public funds: the long debate over whether government may attach strings that burden constitutional rights.",
+     "sitting_id": "r1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-2",
+     "number": 2,
+     "headline": "Vatican declares SSPX clergy in schism; their confessions and marriages invalid",
+     "summary": "The Dicastery for the Doctrine of the Faith's declaration 'Gravis vulneris,' approved by Pope Leo XIV, says the Society of St. Pius X's July 1 consecration of four bishops without papal mandate was a schismatic act, that its clergy are excommunicated for schism, and that SSPX priests can no longer validly hear confessions or witness marriages. Lay members' adherence is to be judged case by case.",
+     "sources": [
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html",
+       "archived": "http://web.archive.org/web/20261203141245/https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html"
+      },
+      {
+       "name": "America Magazine",
+       "url": "https://www.americamagazine.org/vatican-dispatch/2026/12/01/pope-leo-sspx-excommunication-schism-vatican/",
+       "archived": "https://web.archive.org/web/20261207042736/https://www.americamagazine.org/vatican-dispatch/2026/12/01/pope-leo-sspx-excommunication-schism-vatican/"
+      }
+     ],
+     "side_a": "Supporters of the ruling say unity with the successor of Peter is not optional: consecrating bishops against the pope's explicit refusal is the textbook act of schism, and faithful Catholics deserve clarity about which sacraments are valid. Love for tradition, they argue, cannot be expressed by breaking communion with the Church that hands it on.",
+     "side_a_label": null,
+     "side_b": "SSPX members and sympathetic traditionalists say they are not in schism. They argue the consecrations were a necessity to preserve the traditional Mass and teaching in a time of crisis, the same case Archbishop Lefebvre made in 1988. Some ask why a Church that seeks dialogue with the Orthodox treats faithful traditionalists so severely.",
+     "side_b_label": null,
+     "question_underneath": "What holds a church together: obedience to legitimate authority, or fidelity to the tradition that authority is meant to serve?",
+     "thinkers_note": "Cyprian of Carthage and Ignatius of Antioch: unity with the bishop as the mark of the Church ('where the bishop is, there let the people be'). The argument from necessity and conscience, invoked in canon law's 'state of necessity' and in appeals to Newman on conscience. The tension between Vincent of Lérins' rule (what has been believed everywhere, always, by all) and living magisterial authority to interpret it.",
+     "sitting_id": "r2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-3",
+     "number": 3,
+     "headline": "The SSPX refuses to recognize Pope Leo XIV's declaration that its priests cannot validly hear confessions or witness marriages",
+     "summary": "On Dec. 1 the Vatican's doctrine office published Gravis vulneris, signed by Pope Leo XIV, revoking the Society of St. Pius X's faculties for confession and marriage after the July 2026 consecration of four bishops without papal mandate, and declaring any appeal 'inadmissible.' In a Dec. 3 statement the SSPX rejected the ruling and said its priests' sacraments remain valid, a dispute that kept traditionalist Catholics arguing online this weekend.",
+     "sources": [
+      {
+       "name": "EWTN News",
+       "url": "https://ewtnvatican.com/articles/sspx-refuses-to-recognize-pope-leo-xiv-ruling-that-its-confessions-marriages-are-invalid",
+       "archived": "https://web.archive.org/web/20261207024802/https://ewtnvatican.com/articles/sspx-refuses-to-recognize-pope-leo-xiv-ruling-that-its-confessions-marriages-are-invalid"
+      }
+     ],
+     "side_a": "Supporters of the SSPX say the Society is defending the faith as it was handed down against post-Vatican II novelties, and that a 'state of necessity' justifies acting for the salvation of souls when Rome will not. Traditionalist voices on X argue the Vatican moved the goalposts and that its real target is all traditional Catholics, not just one society.",
+     "side_a_label": null,
+     "side_b": "Supporters of the Vatican's decision say unity with the pope is not optional for Catholics, and that consecrating bishops against his explicit will is a schismatic act whatever one's grievances. They argue the Church has been patient for decades, that Pope Francis even extended faculties as a gesture, and that obedience is the test of fidelity; many are urging prayer for the SSPX's return to full communion.",
+     "side_b_label": null,
+     "question_underneath": "When conscience and tradition seem to collide with legitimate authority, which one binds the believer?",
+     "thinkers_note": "Authority and unity (Ignatius of Antioch: 'where the bishop is, there let the Church be'; Cyprian on unity): communion with the bishop of Rome as the mark of the Church. Appeals to tradition (Vincent of Lérins: 'what has been believed everywhere, always, by all'): the SSPX's core argument. Necessity and epikeia in canon law: whether emergency can suspend ordinary law (the SSPX's claim) or is abused to excuse disobedience. Newman on conscience and authority: conscience as 'the aboriginal Vicar of Christ', but formed within, not against, the Church.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-4",
+     "number": 4,
+     "headline": "Netflix renews 'The Body,' its hit teen series built around a mock satanic Communion, despite a petition and Catholic boycott calls",
+     "summary": "Netflix renewed 'The Body' for a second season on Dec. 2. The show, set at a fictional Catholic school, opens with students parodying the Eucharist with a drug they call the 'body of Satan.' It has drawn 20.3 million views in three weeks, while a petition demanding its cancellation passed roughly 270,000 signatures and Catholic groups and priests urged a boycott, per Religion News Service and Deadline.",
+     "sources": [
+      {
+       "name": "Religion News Service",
+       "url": "https://religionnews.com/2026/12/04/netflix-body-catholic-teen-horror-drama-series-blasphemy/",
+       "archived": "https://web.archive.org/web/20261206025217/https://religionnews.com/2026/12/04/netflix-body-catholic-teen-horror-drama-series-blasphemy/"
+      },
+      {
+       "name": "Deadline",
+       "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
+       "archived": "https://web.archive.org/web/20261203215308/https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/"
+      },
+      {
+       "name": "The Independent",
+       "url": "https://www.the-independent.com/arts-entertainment/tv/news/netflix-the-body-season-two-b3095724.html"
+      }
+     ],
+     "side_a": "Critics, led by Catholic organizations and petitioners, say the show mocks the most sacred act of Catholic worship, the Eucharist, which Catholics believe is Christ's real body, and sells it to teenagers as campy entertainment. They argue Netflix would not treat other faiths' holiest rites this way, and that renewing it after hundreds of thousands objected shows contempt for Christian viewers. Many call it blasphemy and ask believers to cancel their subscriptions.",
+     "side_a_label": null,
+     "side_b": "Defenders, including many viewers and the show's creator, say it is a horror-tinged coming-of-age story about girlhood, guilt and hysteria at a Catholic school, a long tradition in film and fiction, and that portraying a sin is not endorsing it. Some former Catholic-school students say it reflects their own experience. They argue that art about religion must be free to be provocative and that offended viewers can simply choose not to watch.",
+     "side_b_label": null,
+     "question_underneath": "What do a free society and its artists owe to the things other people hold sacred, and is blasphemy a real wrong or only an offense to feelings?",
+     "thinkers_note": "The sacred and the profane (Eliade, Durkheim): communities set apart holy things, and profaning them strikes at the community's identity. Mill's harm principle ('On Liberty'): offense alone is not harm, so speech should be free unless it injures others. Catholic sacramental theology (Aquinas on the Real Presence; 1 Corinthians 11:27): why mocking the Eucharist is grave to believers rather than mere bad taste. Art as moral exploration (Flannery O'Connor, Graham Greene): Catholic artists who used dark and grotesque material to reveal grace. Market and conscience: whether boycotts are legitimate democratic pressure or a chill on expression.",
+     "sitting_id": "r3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-5",
+     "number": 5,
+     "headline": "Four U.S. Orthodox jurisdictions suspend participation in the Assembly of Bishops over Alexander Belya's consecration",
+     "summary": "In a Dec. 1 letter to Archbishop Elpidophoros of the Greek Orthodox Archdiocese, Metropolitans Saba (Antiochian), Longin (Serbian), Nicolae (Romanian) and Tikhon (OCA) announced they are suspending participation in the Assembly of Canonical Orthodox Bishops of the USA after the consecration of Alexander Belya in Argentina. They say they learned of it from photos showing Elpidophoros there for Patriarch Bartholomew, and that he concelebrated with Belya in Miami on Nov. 22. They will not concelebrate with Belya or his ordinands, and say reconciliation can only begin after written assurance from Constantinople that he will not return to the U.S. in any ecclesial role. Metropolitan Tikhon told OCA clergy of the decision on Dec. 2.",
+     "sources": [
+      {
+       "name": "OrthoChristian",
+       "url": "https://orthochristian.com/181940.html",
+       "archived": "https://web.archive.org/web/20261207042843/https://orthochristian.com/181940.html"
+      },
+      {
+       "name": "Helleniscope (letter text)",
+       "url": "https://www.helleniscope.com/2026/12/02/american-orthodoxy-faces-a-schism-four-jurisdictions-suspend-participation-in-the-assembly-of-bishops/",
+       "archived": "https://web.archive.org/web/20261207042913/https://www.helleniscope.com/2026/12/02/american-orthodoxy-faces-a-schism-four-jurisdictions-suspend-participation-in-the-assembly-of-bishops/"
+      },
+      {
+       "name": "Union of Orthodox Journalists",
+       "url": "https://uoj.news/news/orthodox-hierarchs-suspend-participation-in-assembly-of-bishops-over-belya-consecration/"
+      },
+      {
+       "name": "OrthoChristian (OCA letter)",
+       "url": "https://orthochristian.com/181957.html",
+       "archived": "https://web.archive.org/web/20261207043013/https://orthochristian.com/181957.html"
+      }
+     ],
+     "side_a": "The four hierarchs say they raised objections to Belya's proposed elevation for years, in letters dating to 2022. They add that he had been deposed by his competent ecclesiastical authority (ROCOR) and that ethnic vicariates inside an ecclesial territory are the underlying problem.",
+     "side_a_label": null,
+     "side_b": "No public reply from Elpidophoros or the Patriarchate appears in the sources reviewed. The letter itself marks limits: it is not signed by the Georgian, Bulgarian or Moscow-linked hierarchs, is not aimed at the Assembly's agencies or faithful, and does not announce a break in communion with Constantinople.",
+     "side_b_label": null,
+     "question_underneath": "Who has the final say over a bishop and a territory: the local church, or the church that claims the right to act for the whole?",
+     "thinkers_note": "Canonical territory: the early councils (Nicaea, canon 8) say one city has one bishop, and the question is whether 'ethnic vicariates' breach it. The primacy debate: Constantinople's claim to a universal role in disputes versus a conciliar view that no see rules the others. Trust and unity: whether a visible communion can survive when members no longer trust the person who chairs it.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-6",
+     "number": 6,
+     "headline": "Vatican abuse commission's third report spotlights abuse inside religious orders; consecrated-life office says it got about 24,000 complaints in 2025",
+     "summary": "The Pontifical Commission for the Protection of Minors released its Third Annual Report on Dec. 3. It turns for the first time to religious life, where vows of obedience, dependence on superiors and isolation can leave nuns and friars vulnerable. It examines groups including the Missionaries of Charity and Opus Dei. It also condemns an 'institutional self-protective instinct,' warns that 'too much secrecy itself becomes a scandal,' and proposes administrative removal of negligent bishops or superiors in serious cases. At the launch, Sister Tiziana Merletti said her dicastery received about 24,000 case files in 2025 and that complaints 'are exploding.'",
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460",
+       "archived": "http://web.archive.org/web/20261204071032/https://apnews.com/article/vatican-abuse-nuns-vulnerability-pope-76ddbc2abb7e96102c1dc03ddc352460"
+      },
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html",
+       "archived": "http://web.archive.org/web/20261204144220/https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html"
+      },
+      {
+       "name": "EWTN News",
+       "url": "https://www.ewtnnews.com/vatican/vatican-dicastery-for-consecrated-life-receives-24-000-abuse-complaints-in-a-single-year",
+       "archived": "https://web.archive.org/web/20261207043046/https://www.ewtnnews.com/vatican/vatican-dicastery-for-consecrated-life-receives-24-000-abuse-complaints-in-a-single-year"
+      },
+      {
+       "name": "Commission report (PDF)",
+       "url": "https://www.tutelaminorum.va/wp-content/uploads/2026/11/Third-Annual-Report-EN-Digital.pdf",
+       "archived": "http://web.archive.org/web/20261203131607/https://www.tutelaminorum.va/wp-content/uploads/2026/11/Third-Annual-Report-EN-Digital.pdf"
+      }
+     ],
+     "side_a": "Survivors and reformers say the Church must make accountability 'visible and explicit.' That means publishing statistics and the names of abusers and enablers, writing spiritual abuse of adults into canon law (Merletti called the current 'legislative vacuum' a burden), and making it easier to remove negligent superiors. Obedience, they argue, can never be a cover for domination.",
+     "side_a_label": null,
+     "side_b": "Others in the Church stress what the report itself also affirms: the rights of the accused, the presumption of innocence, the sacramental seal, and the legitimate autonomy of religious institutes. They warn that loose definitions of 'spiritual abuse' could treat demanding but legitimate religious formation as a crime, and that Rome has limited power to compel data from independent orders.",
+     "side_b_label": null,
+     "question_underneath": "How does a community built on obedience and trust protect the vulnerable without destroying the trust it is built on?",
+     "thinkers_note": "Justice as truth-telling (the report's own 'justice cannot be separated from truth'): wrongs hidden for the sake of reputation corrupt the institution itself. Lord Acton's maxim on power, and the Gospel warning against those who 'lord it over' others: authority without oversight invites abuse. Due process and natural justice (audi alteram partem): accusations must be tested, not presumed. Subsidiarity and the charism of religious life: orders have a right to govern themselves, but subsidiarity fails when the lower body will not act.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-7",
+     "number": 7,
+     "headline": "Pope Leo XIV to Bartholomew: unity through 'shared profession of the truth,' not doctrinal compromise",
+     "summary": "In his message to Ecumenical Patriarch Bartholomew for the feast of St. Andrew on Nov. 30, Pope Leo XIV said full Catholic-Orthodox communion 'cannot be achieved through doctrinal compromises.' He asked that the remaining differences be studied to see which ones truly block a shared Eucharist, and he urged all autocephalous Orthodox churches to rejoin the joint theological commission.",
+     "sources": [
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-message-patriarch-bartholomew-communion-fatih.html",
+       "archived": "http://web.archive.org/web/20261203125735/https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-message-patriarch-bartholomew-communion-fatih.html"
+      },
+      {
+       "name": "Vatican: full message",
+       "url": "https://www.vatican.va/content/leo-xiv/en/messages/pont-messages/2026/documents/20261130-messaggio-sant-andrea.html",
+       "archived": "https://web.archive.org/web/20261207043120/https://www.vatican.va/content/leo-xiv/en/messages/pont-messages/2026/documents/20261130-messaggio-sant-andrea.html"
+      },
+      {
+       "name": "EWTN News",
+       "url": "https://www.ewtnnews.com/vatican/leo-xiv-to-patriarch-bartholomew-we-must-study-our-differences-not-compromise-on-them",
+       "archived": "http://web.archive.org/web/20261203124418/https://www.ewtnnews.com/vatican/leo-xiv-to-patriarch-bartholomew-we-must-study-our-differences-not-compromise-on-them"
+      }
+     ],
+     "side_a": "Ecumenists welcome it as a serious, truth-first path to healing the 1054 schism. They see it as honest about real differences such as the papacy and the filioque while opening the door to a 'legitimate plurality' of traditions, and as the kind of patient dialogue Christ's prayer 'that they may all be one' (John 17:21) requires.",
+     "side_a_label": null,
+     "side_b": "Skeptics on both sides are wary. Some Orthodox see Rome's primacy claims as non-negotiable obstacles, and they point to divisions within Orthodoxy, including Moscow's absence and the Jerusalem patriarch's visible tension at the Phanar. Some traditionalist Catholics fear that talk of shared Eucharist will blur doctrine whatever the stated intent.",
+     "side_b_label": null,
+     "question_underneath": "Can unity and truth be pursued together, or does every reunion require one side to give up something it holds sacred?",
+     "thinkers_note": "John 17 and the patristic idea of the Church as one body, set against Cyprian and Irenaeus on unity grounded in apostolic faith. Newman's Essay on the Development of Doctrine: telling legitimate development apart from corruption. Vatican II's Unitatis Redintegratio and its 'hierarchy of truths,' in tension with the traditionalist line 'lex orandi, lex credendi.'",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  }
+ ]
+}

@@ -102,7 +102,7 @@ files.forEach((name) => {
     }
   });
 });
-assert.strictEqual(sittings, 279);
+assert.strictEqual(sittings, 289);
 assert.deepStrictEqual(enc.themesForSitting({ id: "x", question: "zzzz" }, "1999-01-01", { sittings: {} }), []);
 assert.deepStrictEqual(enc.themesForSitting({ id: "p1", themes: ["mercy", "justice", "nope"] }, "1999-01-01", map), ["mercy", "justice"]);
 
@@ -155,7 +155,23 @@ const replaced = {
   "poem-slumber": "https://en.wikipedia.org/wiki/A_slumber_did_my_spirit_seal",
   "poem-fears": "https://en.wikipedia.org/wiki/When_I_Have_Fears",
   "poem-house": "https://en.wikipedia.org/wiki/Verses_upon_the_Burning_of_Our_House",
-  "poem-wheatley": "https://en.wikipedia.org/wiki/Poems_on_Various_Subjects,_Religious_and_Moral#%22On_Being_Brought_from_Africa_to_America%22"
+  "poem-wheatley": "https://en.wikipedia.org/wiki/Poems_on_Various_Subjects,_Religious_and_Moral#%22On_Being_Brought_from_Africa_to_America%22",
+  "song-will": "https://en.wikipedia.org/wiki/Various_Positions#Track_listing",
+  "song-vieux": "https://en.wikipedia.org/wiki/Jacques_Brel_67#Track_listing",
+  "song-amanda": "https://en.wikipedia.org/wiki/Pongo_en_tus_manos_abiertas",
+  "poem-uphill": "https://en.wikipedia.org/wiki/Goblin_Market_and_Other_Poems",
+  "poem-love-iii": "https://en.wikipedia.org/wiki/Five_Mystical_Songs#3._Love_Bade_Me_Welcome",
+  "poem-pulley": "https://en.wikipedia.org/wiki/George_Herbert#Poetry",
+  "poem-america": "https://en.wikipedia.org/wiki/Claude_McKay",
+  "poem-tropics": "https://en.wikipedia.org/wiki/Claude_McKay#Early_life_in_Jamaica",
+  "poem-channel": "https://en.wikipedia.org/wiki/Satires_of_Circumstance",
+  "poem-nations": "https://en.wikipedia.org/wiki/Thomas_Hardy#Poetry",
+  "poem-remember": "https://en.wikipedia.org/wiki/Christina_Rossetti",
+  "poem-tide": "https://en.wikipedia.org/wiki/Henry_Wadsworth_Longfellow#Poetry_collections",
+  "poem-husband": "https://en.wikipedia.org/wiki/Anne_Bradstreet#Selected_works",
+  "poem-dirge": "https://en.wikipedia.org/wiki/Edna_St._Vincent_Millay#In_popular_culture",
+  "poem-caged": "https://en.wikipedia.org/wiki/Shaker,_Why_Don%27t_You_Sing%3F",
+  "poem-hap": "https://en.wikipedia.org/wiki/Wessex_Poems_and_Other_Verses#Notable_poems"
 };
 Object.keys(replaced).forEach((id) => {
   const work = catalog.works.find((row) => row.id === id);
@@ -167,7 +183,23 @@ Object.keys(replaced).forEach((id) => {
   "https://en.wikipedia.org/wiki/A_Slumber_Did_My_Spirit_Seal",
   "https://en.wikipedia.org/wiki/When_I_Have_Fears_That_I_May_Cease_to_Be",
   "https://en.wikipedia.org/wiki/Here_Follows_Some_Verses_upon_the_Burning_of_Our_House",
-  "https://en.wikipedia.org/wiki/On_Being_Brought_from_Africa_to_America"
+  "https://en.wikipedia.org/wiki/On_Being_Brought_from_Africa_to_America",
+  "https://en.wikipedia.org/wiki/If_It_Be_Your_Will",
+  "https://en.wikipedia.org/wiki/La_chanson_des_vieux_amants",
+  "https://en.wikipedia.org/wiki/Te_recuerdo_Amanda",
+  "https://en.wikipedia.org/wiki/Up-Hill",
+  "https://en.wikipedia.org/wiki/Love_(III)",
+  "https://en.wikipedia.org/wiki/The_Pulley_(poem)",
+  "https://en.wikipedia.org/wiki/America_(Claude_McKay_poem)",
+  "https://en.wikipedia.org/wiki/Tropics_in_New_York",
+  "https://en.wikipedia.org/wiki/Channel_Firing",
+  "https://en.wikipedia.org/wiki/In_Time_of_%22The_Breaking_of_Nations%22",
+  "https://en.wikipedia.org/wiki/Remember_(Rossetti_poem)",
+  "https://en.wikipedia.org/wiki/The_Tide_Rises,_the_Tide_Falls",
+  "https://en.wikipedia.org/wiki/To_My_Dear_and_Loving_Husband",
+  "https://en.wikipedia.org/wiki/Dirge_Without_Music",
+  "https://en.wikipedia.org/wiki/Caged_Bird_(poem)",
+  "https://en.wikipedia.org/wiki/Hap_(poem)"
 ].forEach((url) => {
   assert.ok(!raw.works.some((work) => work.url === url), url);
 });
