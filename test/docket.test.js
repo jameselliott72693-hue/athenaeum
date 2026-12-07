@@ -11,7 +11,16 @@ assert.ok(Array.isArray(archive.nights) && archive.nights.length);
 const dates = index.nights.map((night) => night.date);
 assert.deepStrictEqual(dates, dates.slice().sort().reverse());
 const archiveDates = archive.nights.map((night) => night.date);
-assert.deepStrictEqual(archiveDates, ["2026-10-23", "2026-10-22"]);
+assert.deepStrictEqual(archiveDates, [
+  "2026-10-31",
+  "2026-10-30",
+  "2026-10-29",
+  "2026-10-26",
+  "2026-10-25",
+  "2026-10-24",
+  "2026-10-23",
+  "2026-10-22"
+]);
 assert.deepStrictEqual(archiveDates, archiveDates.slice().sort().reverse());
 function assertPlain(value, label) {
   if (value == null) return;
@@ -179,13 +188,13 @@ assert.strictEqual(index.nights[17].file, "2026-11-03.json");
 assert.strictEqual(index.nights[17].report, "2026-11-03-report.json");
 assert.strictEqual(index.nights[18].file, "2026-11-02.json");
 assert.strictEqual(index.nights[19].file, "2026-11-01.json");
-assert.strictEqual(index.nights[20].file, "2026-10-31.json");
-assert.strictEqual(index.nights[21].file, "2026-10-30.json");
-assert.strictEqual(index.nights[22].file, "2026-10-29.json");
-assert.strictEqual(index.nights[23].file, "2026-10-26.json");
-assert.strictEqual(index.nights[24].file, "2026-10-25.json");
-assert.strictEqual(index.nights[25].file, "2026-10-24.json");
-assert.strictEqual(index.nights.length, 26);
+assert.strictEqual(index.nights.length, 20);
+assert.ok(!dates.includes("2026-10-31"));
+assert.ok(!dates.includes("2026-10-30"));
+assert.ok(!dates.includes("2026-10-29"));
+assert.ok(!dates.includes("2026-10-26"));
+assert.ok(!dates.includes("2026-10-25"));
+assert.ok(!dates.includes("2026-10-24"));
 assert.ok(!dates.includes("2026-10-23"));
 assert.ok(!dates.includes("2026-10-22"));
 assert.ok(!dates.includes("2026-10-27"));
@@ -193,6 +202,12 @@ assert.ok(!dates.includes("2026-10-28"));
 assert.deepStrictEqual(
   archive.nights.map((night) => [night.date, night.label, night.file, night.report]),
   [
+    ["2026-10-31", "Saturday, October 31, 2026", "2026-10-31.json", "2026-10-31-report.json"],
+    ["2026-10-30", "Friday, October 30, 2026", "2026-10-30.json", "2026-10-30-report.json"],
+    ["2026-10-29", "Thursday, October 29, 2026", "2026-10-29.json", "2026-10-29-report.json"],
+    ["2026-10-26", "Monday, October 26, 2026", "2026-10-26.json", "2026-10-26-report.json"],
+    ["2026-10-25", "Sunday, October 25, 2026", "2026-10-25.json", "2026-10-25-report.json"],
+    ["2026-10-24", "Saturday, October 24, 2026", "2026-10-24.json", "2026-10-24-report.json"],
     ["2026-10-23", "Friday, October 23, 2026", "2026-10-23.json", "2026-10-23-report.json"],
     ["2026-10-22", "Thursday, October 22, 2026", "2026-10-22.json", "2026-10-22-report.json"]
   ]
@@ -424,12 +439,18 @@ assert.strictEqual(docket.nightFromLocation({ search: "", hash: "#night=2026-10-
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-22", hash: "" }, openable), "2026-10-22");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-23", hash: "" }, openable), "2026-10-23");
 assert.strictEqual(docket.nightFromLocation({ search: "", hash: "#night=2026-10-22" }, openable), "2026-10-22");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-24", hash: "" }, index.nights), "2026-10-24");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-25", hash: "" }, index.nights), "2026-10-25");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-26", hash: "" }, index.nights), "2026-10-26");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-29", hash: "" }, index.nights), "2026-10-29");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-30", hash: "" }, index.nights), "2026-10-30");
-assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-31", hash: "" }, index.nights), "2026-10-31");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-24", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-25", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-26", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-29", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-30", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-31", hash: "" }, index.nights), "");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-24", hash: "" }, openable), "2026-10-24");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-25", hash: "" }, openable), "2026-10-25");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-26", hash: "" }, openable), "2026-10-26");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-29", hash: "" }, openable), "2026-10-29");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-30", hash: "" }, openable), "2026-10-30");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-31", hash: "" }, openable), "2026-10-31");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-01", hash: "" }, index.nights), "2026-11-01");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-02", hash: "" }, index.nights), "2026-11-02");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-03", hash: "" }, index.nights), "2026-11-03");
@@ -725,9 +746,28 @@ assert.ok(archiveHtml.includes('href="docket.html?night=2026-10-22"'));
 assert.ok(archiveHtml.includes("Stored"));
 assert.ok(!docket.archiveListHtml([{ date: "2026-10-22", label: "<script>" }]).includes("<script>"));
 assert.deepStrictEqual(docket.liveNights(index.nights, archive.nights).map((night) => night.date), dates);
-assert.deepStrictEqual(docket.archivedNights(index.nights, archive.nights).map((night) => night.date), ["2026-10-23", "2026-10-22"]);
-assert.ok(docket.archiveListHtml(archive.nights).includes('href="docket.html?night=2026-10-23"'));
-assert.ok(docket.archiveListHtml(archive.nights).includes('href="docket.html?night=2026-10-22"'));
+assert.deepStrictEqual(docket.archivedNights(index.nights, archive.nights).map((night) => night.date), [
+  "2026-10-31",
+  "2026-10-30",
+  "2026-10-29",
+  "2026-10-26",
+  "2026-10-25",
+  "2026-10-24",
+  "2026-10-23",
+  "2026-10-22"
+]);
+[
+  "2026-10-31",
+  "2026-10-30",
+  "2026-10-29",
+  "2026-10-26",
+  "2026-10-25",
+  "2026-10-24",
+  "2026-10-23",
+  "2026-10-22"
+].forEach((date) => {
+  assert.ok(docket.archiveListHtml(archive.nights).includes(`href="docket.html?night=${date}"`), date);
+});
 assert.ok(!index.nights.some((night) => night.archived === true));
 assert.strictEqual(docket.quoteSourceUrl({ verified: true, source_url: "https://www.gutenberg.org/ebooks/17897" }), "https://www.gutenberg.org/ebooks/17897");
 assert.strictEqual(docket.quoteSourceUrl({ verified: true, source_url: "https://www.gutenberg.org/ebooks/17897", passage_url: "https://www.gutenberg.org/files/17897/17897-h/17897-h.htm#Q19" }), "https://www.gutenberg.org/files/17897/17897-h/17897-h.htm#Q19");
