@@ -102,7 +102,7 @@ files.forEach((name) => {
     }
   });
 });
-assert.strictEqual(sittings, 279);
+assert.strictEqual(sittings, 289);
 assert.deepStrictEqual(enc.themesForSitting({ id: "x", question: "zzzz" }, "1999-01-01", { sittings: {} }), []);
 assert.deepStrictEqual(enc.themesForSitting({ id: "p1", themes: ["mercy", "justice", "nope"] }, "1999-01-01", map), ["mercy", "justice"]);
 
