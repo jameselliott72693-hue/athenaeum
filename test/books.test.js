@@ -151,17 +151,26 @@ seen.forEach((row) => {
 
 async function linkCheck() {
   const urls = [...new Set(manifest.books.map((book) => book.sourceUrl))];
+  const transient = new Set([429, 502, 503, 504]);
   const bad = [];
+  const skipped = [];
   for (const url of urls) {
     try {
       const res = await fetch(url, { redirect: "follow", headers: { "user-agent": "AthenaeumLinkCheck/1.0" } });
+      if (transient.has(res.status)) {
+        skipped.push(url + " " + res.status);
+        continue;
+      }
       if (res.status < 200 || res.status >= 400) bad.push(url + " " + res.status);
     } catch (err) {
       bad.push(url + " " + err.message);
     }
   }
+  if (skipped.length) {
+    console.warn("link check skipped " + skipped.length + " upstream outages:", skipped);
+  }
   assert.deepStrictEqual(bad, []);
-  console.log("links", urls.length);
+  console.log("links", urls.length, "skipped", skipped.length);
 }
 
 linkCheck().then(() => console.log("book tests passed")).catch((err) => {
