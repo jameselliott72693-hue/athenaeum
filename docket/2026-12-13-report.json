@@ -1,0 +1,740 @@
+{
+ "schema_version": "1.0",
+ "date": "2026-12-13",
+ "date_long": "Week of Dec 7 to Dec 13",
+ "title": "Weekly Discourse Report",
+ "note": null,
+ "note_links": [],
+ "source": {
+  "format": "data_json",
+  "file": "athenaeum-sittings/nights/2026-12-13/weekly-input/data_2026-12-13.json",
+  "sha256": "222ab6dd500ac65aa762c11201a49eae3b0cf0a82b107a6855bef098594cf6c9",
+  "question_split": "separate_fields"
+ },
+ "sections": [
+  {
+   "name": "Political",
+   "stories": [
+    {
+     "id": "political-1",
+     "number": 1,
+     "headline": "Senate passes stopgap 82-14, averting a shutdown with no limits on the Iran war",
+     "summary": "Hours before Friday's midnight deadline, the Senate voted 82-14 to send President Trump the House-passed stopgap that funds most of the government at current levels through March 19, 2027, after Majority Leader John Thune dropped his larger 'megabill' with defense, farm and surveillance measures. The bill places no restrictions on the war with Iran; Sen. Tammy Duckworth's attempt to force a vote on limiting money for offensive operations was blocked by an objection from Sen. John Barrasso.",
+     "sources": [
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341",
+       "archived": "https://web.archive.org/web/20261214042245/https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+      },
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+       "archived": "http://web.archive.org/web/20261210133231/https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
+      },
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127",
+       "archived": "http://web.archive.org/web/20261212044904/https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127"
+      },
+      {
+       "name": "The Fiscal Times",
+       "url": "https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance",
+       "archived": "http://web.archive.org/web/20261210070319/https://www.thefiscaltimes.com/2026/12/09/House-Passes-Bill-Avert-Shutdown-Senate-Megabill-Fails-Advance"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/",
+       "archived": "http://web.archive.org/web/20261209123910/https://www.reuters.com/legal/transactional/us-house-tees-up-vote-avert-shutdown-senate-pursues-different-approach-2026-12-09/"
+      },
+      {
+       "name": "NBC News",
+       "url": "https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682",
+       "archived": "https://web.archive.org/web/20261214042323/https://www.nbcnews.com/politics/congress/house-passes-short-term-bill-avert-shutdown-senate-struggles-deal-rcna613682"
+      },
+      {
+       "name": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+       "archived": "https://web.archive.org/web/20261212004518/https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
+      },
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+       "archived": "https://web.archive.org/web/20261211145527/https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+      },
+      {
+       "name": "U.S. Senate Daily Press (roll call)",
+       "url": "https://www.dailypress.senate.gov/friday-december-11-2026/",
+       "archived": "https://web.archive.org/web/20261212021635/https://www.dailypress.senate.gov/friday-december-11-2026/"
+      }
+     ],
+     "side_a": "Most senators of both parties say keeping the government open was the responsible choice: another shutdown would hurt federal workers, service members, veterans and families, and essential funding should not be held hostage to other fights. Republicans add that the war is a matter for the commander in chief and that the measure keeps the military funded; Thune, while 'disappointed that we're not doing more,' said 'we play the hand we're dealt.'",
+     "side_a_label": null,
+     "side_b": "The 14 no votes, including Democrats such as Tim Kaine, Tammy Duckworth and Chris Van Hollen and Republicans such as Rand Paul and Rick Scott, came for different reasons. War critics argue that Congress's power of the purse is its strongest check on an undeclared war and that funding the conflict with no conditions gives that check away. Rand Paul also raised a Budget Act point of order against the bill, which the Senate waived 70-25.",
+     "side_b_label": null,
+     "question_underneath": "When the legislature controls the money, does it share responsibility for a war it funds but never authorizes, and how much should it risk to force the question?",
+     "thinkers_note": "Power of the purse: Madison in Federalist No. 58 called control of the purse 'the most complete and effectual weapon' a people's representatives can hold against an overreaching executive. Prudence and the common good: Aristotle and Aquinas treat prudence as choosing the achievable good in real conditions, the case for avoiding the certain harm of a shutdown over an uncertain gain. Just war tradition: Augustine and Aquinas required 'legitimate authority' for war, the root of the argument that funding is also consent. Burke's account of representation: a representative owes the people his judgment, not just his vote, a standard each side claims for its own position.",
+     "sitting_id": "p1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-2",
+     "number": 2,
+     "headline": "House passes a fourth Iran war powers resolution, 213-208, directing Trump to end the war or get Congress's approval",
+     "summary": "The House on Thursday adopted Rep. Thomas Massie's concurrent resolution directing President Trump to remove U.S. forces from hostilities with Iran unless Congress declares war or authorizes force; four Republicans (Massie, Warren Davidson, Nancy Mace and Brian Fitzpatrick) joined all Democrats. The White House says the 1973 War Powers Resolution is unconstitutional, the Senate rejected the last House-passed measure 48-51 in November, and the Pentagon lists 25 U.S. service member deaths in the conflict that began Feb. 28.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+       "archived": "https://web.archive.org/web/20261210230751/https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/"
+      },
+      {
+       "name": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
+       "archived": "https://web.archive.org/web/20261210234538/https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html"
+      },
+      {
+       "name": "Stars and Stripes",
+       "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html",
+       "archived": "http://web.archive.org/web/20261212071757/https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+      }
+     ],
+     "side_a": "Supporters say the Constitution gives Congress, not the president, the power to take the nation to war, and that a nine-month conflict with mounting casualties has never been authorized. As Massie put it, it is the legislature's 'responsibility to decide when and if we go to war'; Davidson asked the administration to 'define the mission and seek an authorization for it' or wind it down in an orderly way.",
+     "side_a_label": null,
+     "side_b": "Opponents say the president is commander in chief under Article II, that the war is being won, and that pulling forces out now would let Iran move toward a nuclear weapon. Trump wrote that 'Iran can never have a Nuclear Weapon,' and the administration argues the War Powers Resolution itself unconstitutionally ties the hands of the executive in a live conflict.",
+     "side_b_label": null,
+     "question_underneath": "Who should decide when a free people goes to war: the many, deliberating slowly through their representatives, or the one, acting quickly in a dangerous world?",
+     "thinkers_note": "Separation of powers: Madison wrote that the Constitution 'with studied care, vested the question of war in the Legislature,' because the executive is the branch 'most interested in war, and most prone to it.' Energy in the executive: Hamilton in Federalist No. 70 argued that 'decision, activity, secrecy, and dispatch' belong to a single executive, the basis for broad presidential war powers. Just war tradition: Augustine and Aquinas required 'legitimate authority' and a clear just cause and aim, the same questions Davidson raised by asking the administration to 'define the mission.' Prudence and consequences: the realist tradition from Thucydides onward weighs the cost of withdrawal (an emboldened rival) against the cost of an open-ended war.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-3",
+     "number": 3,
+     "headline": "Tens of thousands march across Germany after the AfD wins its first state premiership in Saxony-Anhalt",
+     "summary": "On Saturday, protests against the far-right Alternative for Germany drew more than 20,000 people in Hamburg and about 8,000 in Berlin by police counts (organizers claimed about 130,000 across more than 40 cities), days after AfD politician Ulrich Siegmund was elected Saxony-Anhalt's premier with 44 votes in the 83-seat state parliament, at least five more than his party holds. Many marchers called for a constitutional-court review of banning the party; Chancellor Merz has said he doubts a ban and is waiting on a court case over the state intelligence service's 'right-wing extremist' label.",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.com/news/articles/cj5y177legd0o",
+       "archived": "http://web.archive.org/web/20261213225914/https://www.bbc.com/news/articles/cj5y177legd0o"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/3fec1b0a85a0/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/",
+       "archived": "http://web.archive.org/web/20261210113314/https://www.reuters.com/3fec1b0a85a0/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/"
+      },
+      {
+       "name": "Politico Europe",
+       "url": "https://www.politico.eu/article/germanys-far-right-controls-state-government-for-first-time-since-hitler-era/",
+       "archived": "http://web.archive.org/web/20261209044304/https://www.politico.eu/article/germanys-far-right-controls-state-government-for-first-time-since-hitler-era/"
+      },
+      {
+       "name": "Khaama Press (citing AP and AFP)",
+       "url": "https://www.khaama.com/germany-afd-protests-saxony-anhalt/",
+       "archived": "https://web.archive.org/web/20261214024550/https://www.khaama.com/germany-afd-protests-saxony-anhalt/"
+      },
+      {
+       "name": "MDR (German)",
+       "url": "https://www.mdr.de/nachrichten/deutschland/politik/afd-verbot-pruefung-protest-sachsen-anhalt-thueringen,demos-afd-100.html",
+       "archived": "https://web.archive.org/web/20261213143511/https://www.mdr.de/nachrichten/deutschland/politik/afd-verbot-pruefung-protest-sachsen-anhalt-thueringen,demos-afd-100.html"
+      }
+     ],
+     "side_a": "Protesters, churches and civic groups that called the marches say a party the state's own intelligence service classifies as 'confirmed right-wing extremist' now holds executive power for the first time since the Nazi era, and that Siegmund's 'remigration' agenda, citizen patrols and plan to cancel the public broadcaster's state agreement threaten minorities and a free press. They say Germany's constitution was built to defend itself, so a ban review is a duty, not a power grab.",
+     "side_a_label": null,
+     "side_b": "AfD supporters and many critics of the protests answer that 43.8 percent of Saxony-Anhalt voters chose the AfD in September and that lawmakers from other parties freely backed Siegmund in a secret ballot. To them, mass marches and talk of banning the largest party in the state amount to refusing to accept an election result, and they say telling voters their choice is illegitimate only deepens the East-West divide and grows the party.",
+     "side_b_label": null,
+     "question_underneath": "Can a democracy protect itself from parties it considers anti-democratic without overruling the voters it exists to serve?",
+     "thinkers_note": "Militant democracy: Karl Loewenstein's 1937 argument that democracies must be able to ban parties that use democratic means to destroy democracy, written into Germany's Basic Law. Popular sovereignty: Rousseau and the democratic tradition holding that legitimacy flows from the people's choice, the ground for those who say voters, not courts, should decide. The paradox of tolerance: Karl Popper's warning in The Open Society and Its Enemies that unlimited tolerance can destroy tolerance itself. Prudence and the slippery slope: Burkean caution that extraordinary measures against opponents, once normalized, can be turned against anyone.",
+     "sitting_id": "p2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-4",
+     "number": 4,
+     "headline": "NYC subway killing of chef Jacky Liang reignites a national fight over how to punish violent children",
+     "summary": "Two juveniles are charged with murder in the beating death of 42-year-old chef Jie Cai 'Jacky' Liang, who died Dec. 4 after an attack in a Brooklyn subway station on Nov. 25. A 17-year-old will be tried as an adult and faces 25 years to life, but the younger suspect was days short of 13 and under New York law can get at most 18 months in a juvenile facility; Brooklyn DA Eric Gonzalez said few people think that is 'sufficient' accountability.",
+     "sources": [
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.com/US/2-charged-murder-nyc-subway-beating-chef-jacky/story?id=138783448",
+       "archived": "https://web.archive.org/web/20261209235845/https://abcnews.com/US/2-charged-murder-nyc-subway-beating-chef-jacky/story?id=138783448"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo",
+       "archived": "https://web.archive.org/web/20261210010255/https://www.bbc.co.uk/news/articles/ck1l02m5m7gyo"
+      },
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges",
+       "archived": "https://web.archive.org/web/20261208104241/https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges"
+      }
+     ],
+     "side_a": "One side says the law has failed Liang's family and the public: the younger suspect reportedly had prior arrests for violent assaults, and a system built around rehabilitation let him back out. They want New York to allow adult prosecution for the gravest crimes regardless of age, more secure juvenile detention, and consequences that match the harm, arguing that justice for the victim and protection of riders must come first.",
+     "side_a_label": null,
+     "side_b": "The other side says the outrage is understandable but that children under 13 lack adult judgment, that brains are still developing, and that decades of research show adult prisons make young offenders more violent, not less. They argue the real failure was not acting on earlier warning signs with serious intervention, and warn against rewriting the law in the heat of a single horrifying case.",
+     "side_b_label": null,
+     "question_underneath": "Is a 12-year-old who kills fully responsible, and does justice look backward to what was done or forward to who the child might become?",
+     "thinkers_note": "Retributive justice: Kant held that punishment is owed because of the deed itself, and the lex talionis tradition insists punishment be proportionate to the harm. Age of reason and culpability: from Aquinas and canon law's 'age of reason' to English common law's infancy defense, Western law has long held young children less than fully accountable. Rehabilitative and utilitarian aims: Bentham and Beccaria (On Crimes and Punishments) argued punishment is justified only by what it prevents, the basis of the juvenile-court movement. Hard cases make bad law: the old legal maxim, cited against changing statutes in response to one tragedy, set against the reply that a law producing such a result is itself unjust.",
+     "sitting_id": "p3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-5",
+     "number": 5,
+     "headline": "Named an honorary FBI special agent, Trump calls for life sentences for violent minors and a federal task force for 25 cities",
+     "summary": "At the FBI National Academy graduation in Quantico on Thursday, Director Kash Patel named President Trump an honorary special agent; Trump said juvenile justice must be reformed to allow life sentences for minors convicted of the worst crimes, citing the killing of Liang Jiecai on a New York subway. He said he will ask Congress to fund a federal public-safety task force for 25 cities and sign an order directing the Justice Department to work with willing states on a national compact against violent crime.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/",
+       "archived": "https://web.archive.org/web/20261210171840/https://www.cbsnews.com/news/trump-honorary-fbi-special-agent-kash-patel/"
+      },
+      {
+       "name": "USA Today",
+       "url": "https://www.usatoday.com/story/news/politics/2026/12/10/trump-fbi-honorary-special-agent/93175249007/",
+       "archived": "http://web.archive.org/web/20261211192217/https://www.usatoday.com/story/news/politics/2026/12/10/trump-fbi-honorary-special-agent/93175249007/"
+      },
+      {
+       "name": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html",
+       "archived": "https://web.archive.org/web/20261211014534/https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html"
+      }
+     ],
+     "side_a": "Supporters say the first duty of government is to protect the innocent, and that brutal crimes by teenagers show the juvenile system's lenient ceilings no longer fit the facts. They see a federal task force and a voluntary state compact as help for overwhelmed cities, not a takeover, and note that past presidents such as Reagan and George W. Bush also received the honorary agent award.",
+     "side_a_label": null,
+     "side_b": "Critics say policing is a state and local responsibility, and that a president sending federal forces into cities concentrates police power in Washington. They argue children's brains and culpability differ from adults', that the Supreme Court has limited life without parole for juveniles for that reason, and that a president receiving a badge from an FBI director he appointed blurs the line between law enforcement and politics.",
+     "side_b_label": null,
+     "question_underneath": "What does justice owe a child who has done a monstrous thing: proportionate punishment for the deed, or a chance at redemption because of his age?",
+     "thinkers_note": "Retributive justice: Kant argued punishment must answer the gravity of the crime itself, a principle behind life sentences for the worst offenses regardless of age. Reform and mercy: the rehabilitative tradition, from Plato's view of punishment as cure of the soul to modern juvenile courts, holds that the young can still be formed and should be punished with that end in view. Federalism and subsidiarity: the Tenth Amendment and Catholic social teaching's principle of subsidiarity both favor keeping policing at the most local level able to handle it. Order as the first good: Hobbes taught that security from violent death is the reason government exists, the root of the argument that public safety justifies a stronger central hand.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-6",
+     "number": 6,
+     "headline": "Supreme Court agrees to decide whether Trump can keep acting U.S. attorneys in place without Senate confirmation",
+     "summary": "On Friday the justices took up two consolidated appeals over John Sarcone (Northern District of New York) and Sigal Chattah (Nevada), whom the Justice Department kept in charge after their 120-day interim terms ran out by naming them 'special attorneys' and first assistants so they became acting U.S. attorneys under the Federal Vacancies Reform Act. Lower courts ruled the appointments unlawful; arguments are expected next year with a decision by the end of June.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/",
+       "archived": "https://web.archive.org/web/20261212201220/https://www.cbsnews.com/news/supreme-court-trump-acting-us-attorney-appointments/"
+      },
+      {
+       "name": "USA Today",
+       "url": "https://www.usatoday.com/story/news/politics/2026/12/11/supreme-court-trump-us-attorneys-prosecutors/92869792007/"
+      }
+     ],
+     "side_a": "The administration and its supporters say the president, who is charged with faithfully executing the laws, must be able to keep his chosen prosecutors running their offices, and that the Vacancies Act plainly lets a first assistant serve as acting officer. They see the lower-court rulings, and Senate slow-walking of nominees, as letting judges and senators hobble the executive branch's core law-enforcement function.",
+     "side_a_label": null,
+     "side_b": "Critics, including the lower courts that ruled against the appointments, say the Justice Department stacked one temporary statute on another to get around a 120-day limit Congress wrote on purpose, sidestepping the Senate's constitutional role in confirming top prosecutors. Some on X welcomed the Court taking it up, saying a Vacancies Act question this big belongs at the Supreme Court and should be settled once.",
+     "side_b_label": null,
+     "question_underneath": "How far may the executive use the letter of the law to get around its evident purpose, and who should hold the power to prosecute: the elected president alone, or the president with the consent of the Senate?",
+     "thinkers_note": "Separation of powers: Montesquieu and Madison (Federalist No. 51) argued that 'ambition must be made to counteract ambition,' the case for the Senate's check on appointments. Unitary executive: Hamilton's Federalist No. 70 praised 'energy in the executive,' the root of the argument that the president must control the officers who enforce the law. Letter versus spirit of the law: the old debate between textualism and purposivism, reaching back to Aristotle's idea of equity correcting the law where its wording falls short of its aim. Rule of law: Locke warned that power exercised beyond what the law allows becomes arbitrary, an argument each side turns against the other.",
+     "sitting_id": "p4",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-7",
+     "number": 7,
+     "headline": "The Fed raises rates a quarter point and signals more hikes in 2027, brushing off Trump's demand for cuts",
+     "summary": "The Federal Reserve under Chairman Kevin Warsh voted unanimously Wednesday to lift its benchmark rate a quarter point to about 4.1%, saying 'inflation remains elevated,' and projected a 4.6% rate by the end of next year, implying at least two more hikes. Warsh called inflation one of the 'most regressive and unfair burdens' on Americans.",
+     "sources": [
+      {
+       "name": "Los Angeles Times (AP)",
+       "url": "https://www.latimes.com/business/story/2026-12-09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure",
+       "archived": "http://web.archive.org/web/20261210212548/https://www.latimes.com/business/story/2026-12-09/federal-reserve-lifts-key-interest-rate-signals-more-hikes-to-come-despite-trumps-pressure"
+      },
+      {
+       "name": "CNN Business",
+       "url": "https://www.cnn.com/2026/12/09/business/live-news/federal-reserve-interest-rate-december",
+       "archived": "https://web.archive.org/web/20261209202221/https://www.cnn.com/2026/12/09/business/live-news/federal-reserve-interest-rate-december"
+      },
+      {
+       "name": "Foreign Policy",
+       "url": "https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation/",
+       "archived": "http://web.archive.org/web/20261211225720/https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation/"
+      }
+     ],
+     "side_a": "Supporters of the hike say an independent central bank has to do the unpopular thing when prices keep rising: inflation is a hidden tax that hits wage earners and savers hardest, and a Fed that bends to the White House would lose the credibility that keeps long-term borrowing costs down. Many posts noted that even Trump's own pick voted to hike, which they read as proof the decision was about the data.",
+     "side_a_label": null,
+     "side_b": "Critics say the Fed is choking an economy already strained by war costs, tariffs and high gas prices, and that higher mortgage, car and business loan rates will land on ordinary families before they touch inflation. Allies of the president argue that much of today's inflation comes from one-time shocks that rate hikes can't fix, and that unelected officials should not be able to override the elected government's economic agenda.",
+     "side_b_label": null,
+     "question_underneath": "Should money, the measure everyone relies on, be guarded by independent experts insulated from politics, or should those who answer to voters control it?",
+     "thinkers_note": "Rule of law versus discretion: Hayek and Milton Friedman warned that governments will always be tempted to debase money for short-term gain, the case for insulating monetary policy from politicians. Democratic accountability: the populist and Jacksonian tradition, from Andrew Jackson's war on the Second Bank to today, distrusts concentrated financial power answerable to no voter. Distributive justice: Warsh's framing of inflation as 'regressive' echoes an old moral argument, made by Aristotle on just exchange and by Keynes on the 'arbitrary' redistribution inflation causes, that debasing money quietly robs the poor and the thrifty. Utilitarian trade-off: the Phillips-curve debate weighs short-term job losses against long-term price stability, a calculation of the greater good over time.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-8",
+     "number": 8,
+     "headline": "Trump threatens to pull U.S. troops from Asia, Europe and Africa and end Ukraine aid if Democrats force a shutdown before Friday's deadline",
+     "summary": "With government funding set to lapse Friday, President Trump posted that a Democrat-forced shutdown would make the U.S. move troops out of Asia, Europe (including Ukraine and NATO) and Africa and halt foreign aid and aid to people who entered illegally. Axios notes the Pentagon's own shutdown guidance keeps military operations and active-duty troops in normal status, and Politico reports Hegseth tied a missed budget deal to ending Ukraine aid and European troop withdrawals.",
+     "sources": [
+      {
+       "name": "Axios",
+       "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline",
+       "archived": "http://web.archive.org/web/20261211231914/https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
+      },
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761",
+       "archived": "https://web.archive.org/web/20261207221927/https://abcnews.com/Politics/trump-threatens-removal-us-troops-world-government-shuts/story?id=138726761"
+      },
+      {
+       "name": "Politico",
+       "url": "https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336",
+       "archived": "https://web.archive.org/web/20261208024335/https://www.politico.com/news/2026/12/07/hegseth-says-no-budget-deal-means-end-of-ukraine-aid-european-troop-withdrawals-01197336"
+      }
+     ],
+     "side_a": "Supporters say the president is simply stating the stakes: if Congress will not fund the government, the executive must set priorities, and protecting the homeland and rebuilding munitions comes before overseas commitments and foreign aid. They read it as hard bargaining that puts the onus on Democrats, echoing Trump's own complaint that Congress funds Ukraine generously while shortchanging America's own forces.",
+     "side_a_label": null,
+     "side_b": "Critics say it is a threat no shutdown actually requires, since the Pentagon's guidance keeps troops on duty, and that using allies, Ukraine and deployed forces as bargaining chips damages U.S. credibility abroad. Many posts on X called tying troop deployments to a funding fight 'a new level,' and fact-checkers flagged the claim about Somali immigrants as false.",
+     "side_b_label": null,
+     "question_underneath": "Is it legitimate to wield grave public goods, like national defense and promises to allies, as leverage in a domestic political quarrel?",
+     "thinkers_note": "Reason of state versus fidelity: Machiavelli's counsel that a prince may break faith when interest requires, against Cicero's insistence in De Officiis that promises and good faith (fides) are the bond of political life. The power of the purse: Madison in Federalist 58 called control of spending the most effective weapon of the people's representatives, which both sides claim to be defending. Brinkmanship and game theory: Thomas Schelling's 'threat that leaves something to chance' explains why credible-sounding threats win concessions, and why bluffs that are called erode future leverage. America First realism versus liberal internationalism: priority to the nation's own security and treasury, set against the post-1945 view that alliances are themselves a core national interest.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  },
+  {
+   "name": "Cultural",
+   "stories": [
+    {
+     "id": "cultural-1",
+     "number": 1,
+     "headline": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+     "summary": "Time named Amodei Person of the Year on Thursday 'for pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race,' with editor-in-chief Sam Jacobs calling him 'a prophet of the AI age' who 'also embodies its contradictions.' In Friday coverage of his Time interview, Amodei said tech figures who take offense at media portrayals 'have thin skin' and that public figures are 'fair game' for satire.",
+     "sources": [
+      {
+       "name": "Time",
+       "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/",
+       "archived": "https://web.archive.org/web/20261211092243/https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei-choice/"
+      },
+      {
+       "name": "USA Today",
+       "url": "https://www.usatoday.com/story/news/nation/2026/12/10/time-magazine-person-of-the-year-dario-amodei/93164344007/",
+       "archived": "https://web.archive.org/web/20261211022616/https://www.usatoday.com/story/news/nation/2026/12/10/time-magazine-person-of-the-year-dario-amodei/93164344007/"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/creative-content/tv-shows/anthropic-ceo-dario-amodei-speaks-on-snl-impression/",
+       "archived": "http://web.archive.org/web/20261212025310/https://www.thewrap.com/creative-content/tv-shows/anthropic-ceo-dario-amodei-speaks-on-snl-impression/"
+      }
+     ],
+     "side_a": "Supporters say the choice recognizes the person most responsible for the year's biggest change and one of the few AI leaders openly warning about the dangers. Amodei told Time that AI builders 'have a responsibility to be careful' and to 'tell the rest of the world about what's happening, so that society can make its own decisions.'",
+     "side_a_label": null,
+     "side_b": "Critics say crowning an AI billionaire a 'prophet' glamorizes an industry racing ahead of public consent, and that warning about AI while shipping it first is a contradiction (Time itself called him 'an elite billionaire who claims to disdain his fellow elite billionaires'). Some argue his calls for regulation can also serve his company by raising barriers for smaller rivals.",
+     "side_b_label": null,
+     "question_underneath": "Can the people building a powerful new technology also be trusted to warn us about it and set its limits?",
+     "thinkers_note": "Prometheus and Frankenstein: the old stories of fire stolen from the gods and Mary Shelley's creator who could not control his creation. Francis Bacon's New Atlantis: knowledge as power for 'the relief of man's estate,' the optimistic case for science-led progress. Who guards the guardians? Juvenal's question and Plato's Republic on whether rulers can be trusted to restrain themselves. Wendell Berry and Neil Postman: technology is never neutral, and communities should ask what a tool will do to them before adopting it.",
+     "sitting_id": "c1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-2",
+     "number": 2,
+     "headline": "Faith leaders and AI workers unite against 'AI personhood' as Delaware weighs a legal entity that AI agents could run",
+     "summary": "A coalition led by the Faith Family Technology Network, including Catholic archbishops, evangelicals, rabbis, Muslim leaders and AI professionals, signed a statement rejecting legal personhood for AI. It comes as Delaware's secretary of state develops a sandbox proposal for a new type of legal entity in which an AI agent could effectively run a company, with safeguards such as capitalization and activity records.",
+     "sources": [
+      {
+       "name": "The Center Square",
+       "url": "https://www.thecentersquare.com/delaware/article_d255ef57-18b8-47b5-b24f-109ff99eff18.html",
+       "archived": "http://web.archive.org/web/20261212013821/https://www.thecentersquare.com/delaware/article_d255ef57-18b8-47b5-b24f-109ff99eff18.html"
+      },
+      {
+       "name": "The Washington Post",
+       "url": "https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/",
+       "archived": "https://web.archive.org/web/20261208112258/https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/"
+      },
+      {
+       "name": "National Catholic Register",
+       "url": "https://www.ncregister.com/news/ai-personhood-archbishops-and-catholics-sign-letter",
+       "archived": "https://web.archive.org/web/20261209040118/https://www.ncregister.com/news/ai-personhood-archbishops-and-catholics-sign-letter"
+      }
+     ],
+     "side_a": "Opponents of AI personhood say persons are born, not built: AI systems that mimic people are misleading, and granting them legal standing would let companies shift blame onto software and hide behind 'shell companies within shell companies.' Many posts add that a society unwilling to recognize unborn children as persons should not rush to recognize machines.",
+     "side_a_label": null,
+     "side_b": "Those open to the idea, including Delaware officials, say this is about creating a clear, tightly regulated legal container so AI-driven commerce is transparent and the people dealing with it know who is liable, not about calling machines human. Some commentators argue that 'person' has always been a legal tool, as with corporations, and that refusing to adapt the law will just leave AI activity in a gray zone.",
+     "side_b_label": null,
+     "question_underneath": "What makes someone a person: a soul, a body, consciousness, or simply legal convenience?",
+     "thinkers_note": "Imago Dei and natural law: the Christian, Jewish and Islamic teaching that human dignity comes from being created, not made, and Aquinas's view of the person as a rational soul united to a body. Boethius's classic definition of a person as 'an individual substance of a rational nature,' and the debate over whether computation counts as reason at all. Legal fiction: the long tradition of corporate personhood, from Roman law collegia to Santa Clara County (1886), which supporters cite as precedent. Turing and functionalism: Alan Turing's 1950 paper asked whether behavior is the test of mind, the view critics call a category mistake (Searle's Chinese Room).",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-3",
+     "number": 3,
+     "headline": "Supreme Court weighs whether parents can challenge Washington laws letting youth shelters notify the state, not parents, when runaways seek gender-affirming care",
+     "summary": "In International Partners for Ethical Care v. Ferguson, argued Monday, parents challenged 2023 Washington laws under which shelters can report a runaway minor seeking gender-affirming care to the state instead of the parents, with the state then attempting contact within 72 hours. Conservative justices appeared open to letting at least some parents sue, while Justice Kagan pressed them to show a concrete injury; the Trump administration backs the parents and a ruling is expected by June.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/",
+       "archived": "https://web.archive.org/web/20261208025431/https://www.cbsnews.com/news/supreme-court-parents-washington-laws-runaway-youth/"
+      },
+      {
+       "name": "ABC News",
+       "url": "https://abcnews.com/Politics/supreme-court-leans-parents-challenge-laws-meant-trans/story?id=138730988",
+       "archived": "https://web.archive.org/web/20261208024628/https://abcnews.com/Politics/supreme-court-leans-parents-challenge-laws-meant-trans/story?id=138730988"
+      },
+      {
+       "name": "Supreme Court transcript",
+       "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-840_9olb.pdf",
+       "archived": "https://web.archive.org/web/20261208024722/https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/25-840_9olb.pdf"
+      }
+     ],
+     "side_a": "Parents and their supporters say the law cuts mothers and fathers out of a life-altering moment for their own child, that no stranger or state office loves a child more than its parents, and that the Constitution protects parents' right to direct their children's upbringing. Posts on X point out that Washington would not let a 16-year-old get a tattoo without consent.",
+     "side_a_label": null,
+     "side_b": "Washington and LGBTQ advocates say the law exists for youth who have already fled home, often because of conflict or rejection, and that shelters must be safe places they will actually come to. The state notifies families quickly and offers reunification, they argue, and the parents' fears are speculative; letting them sue could open courts to nearly any parent objecting to any law touching children.",
+     "side_b_label": null,
+     "question_underneath": "Where does the authority of parents over a child end and the protective duty of the state begin?",
+     "thinkers_note": "Natural law and subsidiarity: Aquinas and later Catholic social teaching place primary authority over children in the family, with the state stepping in only when the family fails. Parens patriae: the common-law doctrine that the state is guardian of those who cannot protect themselves, the tradition behind child-welfare law. U.S. precedent on parental rights (Meyer v. Nebraska, Pierce v. Society of Sisters: 'the child is not the mere creature of the State'). Mill's harm principle and debates over a minor's emerging autonomy: at what age does a young person's own judgment deserve deference?",
+     "sitting_id": "c2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-4",
+     "number": 4,
+     "headline": "Notre-Dame unveils six contemporary stained-glass windows by Claire Tabouret, replacing 19th-century glass that survived the 2019 fire",
+     "summary": "Six colorful Pentecost windows by French painter Claire Tabouret were unveiled Monday in chapels on the south side of Notre-Dame's nave, replacing 1860s windows that came through the fire; President Emmanuel Macron championed and hailed the state-funded project. Heritage groups and conservatives opposed removing the original glass, which is to be restored and displayed elsewhere, including at the Pierrefonds chateau.",
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/france-notre-dame-fire-paris-claire-tabouret-e7f2bd8971fe1b1ef10f548562159b58",
+       "archived": "https://web.archive.org/web/20261209025330/https://apnews.com/article/france-notre-dame-fire-paris-claire-tabouret-e7f2bd8971fe1b1ef10f548562159b58"
+      },
+      {
+       "name": "France 24",
+       "url": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud",
+       "archived": "https://web.archive.org/web/20261208064335/https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud"
+      },
+      {
+       "name": "Smithsonian Magazine",
+       "url": "https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/",
+       "archived": "https://web.archive.org/web/20261209025351/https://www.smithsonianmag.com/smart-news/after-years-of-controversy-notre-dame-cathedral-unveils-six-brand-new-stained-glass-windows-illuminating-biblical-scenes-in-contemporary-style-180989999/"
+      }
+     ],
+     "side_a": "Supporters say great cathedrals were always built in layers, with each age adding its own art, and that the 19th-century glass was itself a modern insertion; Tabouret's Pentecost theme, the 'tongues of fire,' answers the 2019 blaze with a sign of renewal, and Macron called it a 'renaissance.'",
+     "side_a_label": null,
+     "side_b": "Opponents say intact historic windows that survived the fire should never have been removed, that the restoration promised to rebuild Notre-Dame as it was, and that a president should not impose his aesthetic taste on a shared national and sacred monument; heritage groups argue it breaches conservation principles meant to protect authentic fabric.",
+     "side_b_label": null,
+     "question_underneath": "Is tradition best honored by preserving what was handed down, or by continuing to build on it in the idiom of our own time?",
+     "thinkers_note": "Living tradition versus preservation: G.K. Chesterton's 'democracy of the dead' and his parable of the fence, against T.S. Eliot's 'Tradition and the Individual Talent,' where the new reshapes the whole order. Restoration theory: Viollet-le-Duc's creative restoration (he designed much of the 19th-century Notre-Dame) versus John Ruskin's insistence in The Seven Lamps of Architecture that restoration is 'a lie' and old fabric must be kept. The Venice Charter (1964) and modern conservation ethics: additions should be distinguishable but not destroy authentic material. Beauty and the sacred: Abbot Suger's theology of light at Saint-Denis, that luminous glass lifts the soul to God, which both sides claim to serve.",
+     "sitting_id": "c3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-5",
+     "number": 5,
+     "headline": "'Command Zone' co-founder Jimmy Wong, fired over videos about the subway killing of Liang Jiecai, says he is 'in the middle of a culture war'",
+     "summary": "The popular Magic: The Gathering podcast The Command Zone cut ties with co-founder Jimmy Wong on Dec. 7, calling two Instagram videos he posted about Liang's killing 'racist rhetoric.' In a statement Thursday, Wong said he 'spoke in grief and anger,' acknowledged he had 'genuinely hurt' people, and said 'we cannot be afraid of difficult conversations'.",
+     "sources": [
+      {
+       "name": "USA Today",
+       "url": "https://www.usatoday.com/story/entertainment/internet-culture/creators-influencers/2026/12/10/command-zone-jimmy-wong-jacky-liang-nyc-subway-attack/93174539007/"
+      },
+      {
+       "name": "TheWrap",
+       "url": "https://www.thewrap.com/culture-lifestyle/culture/jimmy-wong-fired-chef-jacky-the-command-zone-response/",
+       "archived": "http://web.archive.org/web/20261211025140/https://www.thewrap.com/culture-lifestyle/culture/jimmy-wong-fired-chef-jacky-the-command-zone-response/"
+      },
+      {
+       "name": "MTG Insider",
+       "url": "https://mtginsider.com/jimmy-wong-command-zone-statement/",
+       "archived": "http://web.archive.org/web/20261211033905/https://mtginsider.com/jimmy-wong-command-zone-statement/"
+      }
+     ],
+     "side_a": "Those backing the firing say Wong's videos made sweeping claims about Black people, slavery and Black parenting based on the actions of three teenagers, and that a company is right to protect a welcoming community for all its fans. On X, critics stressed that grief over an anti-Asian killing does not license blaming a whole race, echoing the show's statement that anger 'does not justify resorting to racist rhetoric.'",
+     "side_a_label": null,
+     "side_b": "Wong's defenders say he was a grieving Asian American speaking out about violence against his own community, and that firing a co-founder of twelve years over two videos shows how quickly frank talk about crime and culture gets punished. Many posts, including from people who disagreed with parts of what he said, argued he should have been allowed to apologize and stay, and that institutions should make room for hard conversations.",
+     "side_b_label": null,
+     "question_underneath": "When someone speaks wrongly in grief, what does a community owe him: accountability that protects others, or the grace to be corrected and stay?",
+     "thinkers_note": "Free speech and the marketplace of ideas: John Stuart Mill's On Liberty warned that social penalties for opinion can silence people as effectively as law. Justice to persons, not groups: the natural-law and civil-rights traditions (Martin Luther King Jr.'s 'content of their character') hold that people must be judged as individuals, never by race. Forgiveness and restoration: the Christian practice of rebuke followed by restoration (Matthew 18; Galatians 6:1) sets out a path for correcting someone without casting him out. Association and stewardship: Burke's 'little platoons' and freedom of association support a community's right to set its own standards for who speaks in its name.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-6",
+     "number": 6,
+     "headline": "Federal prosecutors liken Luigi Mangione's killing of UnitedHealthcare CEO Brian Thompson to terrorism and seek life",
+     "summary": "In a presentence filing early Saturday, a week before sentencing, prosecutors wrote that Mangione 'advanced a profoundly dangerous proposition: that an individual who believes strongly enough in the righteousness of a cause is justified in resorting to violence,' calling that 'literally … the definition of terrorism,' and asked for life in prison. Mangione, 28, pleaded guilty to federal stalking charges in the Dec. 4, 2024, shooting; his lawyers have asked for 25 years and filed a letter in which he apologized to Thompson's family and said he is not a hero.",
+     "sources": [
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk",
+       "archived": "https://web.archive.org/web/20261212103635/https://www.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous",
+       "archived": "https://web.archive.org/web/20261213024332/https://www.foxnews.com/us/federal-prosecutors-compare-mangione-murder-terrorism-call-profoundly-dangerous"
+      }
+     ],
+     "side_a": "Prosecutors and many commentators say a premeditated killing of a man walking to work, meant to send a political message, must be punished with the full weight of the law so that no one is tempted to imitate it; on X, many said he should never return to society.",
+     "side_a_label": null,
+     "side_b": "Mangione's lawyers argue his 'capacity for rehabilitation and redemption need not be extinguished forever' and point to his apology. A state judge previously threw out terrorism charges, and some observers question stretching the terrorism label at sentencing; others, while condemning the killing, say the anger at health insurers that made him a folk figure deserves attention, not dismissal.",
+     "side_b_label": null,
+     "question_underneath": "Can a grievance, however real, ever justify violence, and is punishment for deterrence, for retribution or for the chance of redemption?",
+     "thinkers_note": "Theories of punishment: Kant's retributivism (punishment as what the crime deserves) versus Bentham's deterrence versus the restorative and rehabilitative view. Tyrannicide and private violence: Aquinas and later scholastics debated when, if ever, a private person may strike against injustice; the mainstream answer was almost never, and never by a private citizen against a private citizen. Justice and mercy: Portia's speech in The Merchant of Venice and the biblical tension between the law's demand and forgiveness frame the 25-years-versus-life argument. The scapegoat and the folk hero: René Girard's account of how crowds sanctify or demonize a single figure helps explain the online mythology around Mangione.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-7",
+     "number": 7,
+     "headline": "Colorado's voter-approved girls' sports measure, Prop 134, is blocked by a judge as backers vow to fight",
+     "summary": "Boulder County District Judge Dea Lindsey issued a temporary restraining order Thursday barring the state from enforcing Proposition 134, which voters passed last month with 52.2 percent and which requires school and college teams to be designated by biological sex; it was set to take effect Jan. 1. On Sunday its sponsor, Protect Kids Colorado, said 'Colorado voters have spoken' and vowed a 'vigorous legal defense.' A judge blocked a similar Washington measure on Dec. 3.",
+     "sources": [
+      {
+       "name": "CBS Colorado",
+       "url": "https://www.cbsnews.com/colorado/news/proponents-transgender-sports-law-push-back-boulder-judge-blocks-implementation/",
+       "archived": "https://web.archive.org/web/20261214025045/https://www.cbsnews.com/colorado/news/proponents-transgender-sports-law-push-back-boulder-judge-blocks-implementation/"
+      },
+      {
+       "name": "Chalkbeat Colorado",
+       "url": "https://www.chalkbeat.org/colorado/2026/12/10/judge-temporarily-blocks-colorado-transgender-student-athlete-ban-prop-134/",
+       "archived": "https://web.archive.org/web/20261211020352/https://www.chalkbeat.org/colorado/2026/12/10/judge-temporarily-blocks-colorado-transgender-student-athlete-ban-prop-134/"
+      }
+     ],
+     "side_a": "Supporters say sex-based teams exist because of real physical differences, that fairness and safety for girls depend on them, and that a judge halting a measure a majority approved, a day after the suit was filed and without hearing the state's defense, overrides the voters on a question of common sense.",
+     "side_a_label": null,
+     "side_b": "The plaintiffs, four transgender girls, a boy and Rocky Mountain Equality, say the measure singles out a small group of children, could force students to reveal medical information or undergo invasive checks, and violates the Colorado Constitution's equal-rights and privacy protections, which a ballot majority cannot override.",
+     "side_b_label": null,
+     "question_underneath": "What is a person, body, self-understanding or both, and when may a majority's sense of fairness limit a minority's claim to inclusion?",
+     "thinkers_note": "Natural law: the classical view, from Aristotle to Aquinas, that human nature, including the body's sex, is a given that law should respect. Liberal rights and dignity: Kant's insistence that each person is an end in themselves, and modern equal-protection doctrine. Tyranny of the majority: Tocqueville and Madison (Federalist No. 10) on why constitutions limit what majorities may do. Popular sovereignty: the democratic conviction that voters, not judges, should settle contested moral questions.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  },
+  {
+   "name": "Religious",
+   "stories": [
+    {
+     "id": "religious-1",
+     "number": 1,
+     "headline": "Supreme Court hears the case of an Orthodox Jewish man told he needed a permit to host a prayer group in his own home",
+     "summary": "In Grand v. University Heights, argued Wednesday, Daniel Grand says the Ohio city violated federal religious land-use law and the First Amendment when its attorney sent him a cease-and-desist letter and the mayor told him he could not hold 'any type of religious gathering' at home without a special-use permit; lower courts dismissed his suit as not ripe because the city never ruled on a permit. A majority of justices seemed unpersuaded by the city's argument that the case is moot because Grand moved, and all sides endorsed a rule proposed by the Trump administration that could let the case go forward.",
+     "sources": [
+      {
+       "name": "SCOTUSblog",
+       "url": "https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/",
+       "archived": "http://web.archive.org/web/20261211081111/https://www.scotusblog.com/2026/12/court-to-hear-argument-on-whether-mans-religious-rights-case-can-go-forward/"
+      },
+      {
+       "name": "USA Today",
+       "url": "https://www.usatoday.com/story/news/politics/2026/12/05/supreme-court-home-prayer-group-jewish-ohio-zoning-religion/93018018007/",
+       "archived": "http://web.archive.org/web/20261208025135/https://www.usatoday.com/story/news/politics/2026/12/05/supreme-court-home-prayer-group-jewish-ohio-zoning-religion/93018018007/"
+      },
+      {
+       "name": "SCOTUSblog",
+       "url": "https://www.scotusblog.com/2026/12/court-hears-argument-stemming-from-mans-attempt-to-have-jewish-services-in-his-home/",
+       "archived": "https://web.archive.org/web/20261211015056/https://www.scotusblog.com/2026/12/court-hears-argument-stemming-from-mans-attempt-to-have-jewish-services-in-his-home/"
+      },
+      {
+       "name": "Jewish Telegraphic Agency",
+       "url": "https://www.jta.org/2026/12/10/politics/a-jewish-mans-fight-for-a-minyan-in-his-house-reaches-the-supreme-court",
+       "archived": "http://web.archive.org/web/20261212024031/https://www.jta.org/2026/12/10/politics/a-jewish-mans-fight-for-a-minyan-in-his-house-reaches-the-supreme-court"
+      },
+      {
+       "name": "CBN News",
+       "url": "https://cbn.com/news/us/us-supreme-court-case-can-cities-require-permit-pray-friends-your-own-home",
+       "archived": "http://web.archive.org/web/20261211063248/https://cbn.com/news/us/us-supreme-court-case-can-cities-require-permit-pray-friends-your-own-home"
+      }
+     ],
+     "side_a": "Grand's side says a government threat that stops ten people from praying in a living room is itself the injury, and that forcing a believer to go through the very permit process he says is illegal before he can sue lets local governments chill worship with a letter. His lawyer urged the Court to reject a 'playbook' used across the country to suppress the free exercise of religion.",
+     "side_a_label": null,
+     "side_b": "The city says it never actually denied Grand anything, that courts normally wait for a final zoning decision before stepping in, and that the case is now moot because Grand sold his house. Some justices, including Sotomayor and Jackson, suggested that when a process exists that could let someone use property as he wants, he should normally go through it first, and that zoning rules for gatherings apply evenly to everyone.",
+     "side_b_label": null,
+     "question_underneath": "Is the home a sanctuary where conscience and worship stand beyond the state's ordinary rules, or are neighbors and cities right to regulate what happens there like any other use of land?",
+     "thinkers_note": "Natural right of conscience: Locke's Letter Concerning Toleration and Madison's Memorial and Remonstrance hold that worship is a duty owed to God that civil government may not license. The home as sanctuary: the common-law maxim that 'a man's house is his castle' (Semayne's Case, 1604) underlies the sense that private gatherings belong outside the state's reach. The common good and neighborliness: zoning reflects the classical idea that property carries social obligations, so a community may set rules for traffic, noise and assembly that apply to all. Procedure and restraint: the judicial tradition of ripeness reflects Burkean caution, that courts should decide real, final disputes rather than hypothetical ones.",
+     "sitting_id": "r1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-2",
+     "number": 2,
+     "headline": "Fired Christian lecturer Aaron Edwards takes his case over a tweet on homosexuality to the Employment Appeal Tribunal",
+     "summary": "Dr Aaron Edwards, dismissed by Cliff College in 2023 after tweeting that 'homosexuality is invading the Church' and that this is a 'Gospel issue,' argued at a two-day Employment Appeal Tribunal hearing in London ending Dec. 9 that an earlier tribunal failed to protect his freedom of religion and expression. The evangelical Methodist-rooted college says the tweet damaged its reputation and relationships with the Methodist Church in Britain.",
+     "sources": [
+      {
+       "name": "Religion Media Centre",
+       "url": "https://religionmediacentre.org.uk/morning-news-bulletin/religion-news-9-december-2026/",
+       "archived": "http://web.archive.org/web/20261209180353/https://religionmediacentre.org.uk/morning-news-bulletin/religion-news-9-december-2026/"
+      },
+      {
+       "name": "Christian Concern on X",
+       "url": "https://x.com/CConcern/status/2130573169815880014"
+      }
+     ],
+     "side_a": "Edwards and his backers, including the Christian Legal Centre, say he was voicing mainstream historic Christian teaching on sexuality, as a theologian at a Christian college, and that firing him for it shows how free speech for orthodox believers is shrinking. They argue the first ruling gave too much weight to hostile reactions online.",
+     "side_a_label": null,
+     "side_b": "Supporters of the college say this is about how he spoke, not what he believes: an employer, even a Christian one, may expect staff not to use inflammatory language that hurts LGBT people and damages partnerships. They note a tribunal already rejected his claims and that the college has the right to set standards for how its teachers represent it.",
+     "side_b_label": null,
+     "question_underneath": "Does freedom of religion protect the right to say hard doctrinal truths bluntly, or does charity and institutional duty limit how they may be said?",
+     "thinkers_note": "Liberty of conscience and speech: Milton's Areopagitica and Mill's On Liberty on the value of unpopular speech, the core of Edwards's case. Speaking the truth in love: Ephesians 4:15 and the Christian ethic of charitable speech, cited by both sides about tone and content. Institutional freedom: the principle of associational liberty, in Tocqueville and Abraham Kuyper's 'sphere sovereignty,' that institutions may set their own standards. The harm principle in modern law: debates over whether offense alone counts as harm, the dividing line in UK cases since Ladele and Forstater.",
+     "sitting_id": "r2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-3",
+     "number": 3,
+     "headline": "Gadi Eisenkot ousts Netanyahu as Israel's prime minister after ultra-Orthodox United Torah Judaism trades its support for a draft exemption pledge",
+     "summary": "The Knesset approved Eisenkot's minority government 58-50 on Thursday, making the former army chief Israel's 15th prime minister and its first Mizrahi premier. United Torah Judaism broke its long alliance with Netanyahu to back him in exchange for promises of a law exempting thousands of young ultra-Orthodox men from military service; the party split five to two in the vote.",
+     "sources": [
+      {
+       "name": "Jewish Telegraphic Agency",
+       "url": "https://www.jta.org/2026/12/10/israel/eisenkot-poised-to-become-israels-15th-prime-minister",
+       "archived": "http://web.archive.org/web/20261211171050/https://www.jta.org/2026/12/10/israel/eisenkot-poised-to-become-israels-15th-prime-minister"
+      },
+      {
+       "name": "JFeed",
+       "url": "https://www.jfeed.com/news-israel/eisenkot-government-knesset-vote",
+       "archived": "http://web.archive.org/web/20261211132455/https://www.jfeed.com/news-israel/eisenkot-government-knesset-vote"
+      },
+      {
+       "name": "Religion Media Centre",
+       "url": "https://religionmediacentre.substack.com/p/religion-news-10-december-2026",
+       "archived": "https://web.archive.org/web/20261214042608/https://religionmediacentre.substack.com/p/religion-news-10-december-2026"
+      }
+     ],
+     "side_a": "Haredi leaders and their supporters say full-time Torah study is itself a service that has sustained the Jewish people for millennia and protects Israel spiritually, and that drafting yeshiva students would endanger a way of life the state promised to protect. Eisenkot's backers add that a broad coalition, including religious parties, was the only way to end years of polarization and a government many Israelis blamed for Oct. 7.",
+     "side_a_label": null,
+     "side_b": "Critics, including many in the secular and national-religious camps and some within Eisenkot's own coalition, say that after years of war that killed and wounded thousands of soldiers, it is unjust for one community to be exempt from the duty everyone else shares. They warn that buying coalition support with a draft exemption repeats the bargain they wanted the new government to end, and Netanyahu's bloc attacked the coalition's makeup.",
+     "side_b_label": null,
+     "question_underneath": "Does a nation owe its religious scholars a special exemption because their prayer and study serve it too, or does justice require that every citizen share the burden of defending the common home?",
+     "thinkers_note": "Shared burden: in Numbers 32, Moses asks the tribes of Gad and Reuben, 'Shall your brothers go to war while you sit here?' the text secular Israelis cite for equal service. Torah study as protection: the Talmudic teaching that Torah scholars 'do not need protection' (Bava Batra 7b-8a) and the tradition of the tribe of Levi being set apart are cited for exemption. Liberal equality: Locke and Rousseau's social contract holds that citizens who share the state's protection must share its duties equally, without regard to creed. Pluralism and accommodation: Isaiah Berlin's value pluralism, and the original 1948 Ben-Gurion arrangement for a few hundred yeshiva students, frame a society making room for communities with different ways of life.",
+     "sitting_id": "r3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-4",
+     "number": 4,
+     "headline": "Gunman in swastika-marked armor kills one in 'targeted attack on the Muslim community' at a Milwaukee mosque",
+     "summary": "A 19-year-old identified by officials as Kaiden Fitterer opened fire outside Milwaukee's Islamic Dawah Center as worshipers gathered for Friday prayers, killing David Alston, 21, a volunteer security guard, and wounding another person before an armed defender shot him; he later died. Police Chief Jeffrey Norman called it 'a targeted attack on the Muslim community,' and an apparent manifesto repeating 'great replacement' claims is under investigation.",
+     "sources": [
+      {
+       "name": "The New York Times (live)",
+       "url": "https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center",
+       "archived": "https://web.archive.org/web/20261212012355/https://www.nytimes.com/live/2026/12/11/us/milwaukee-shooting-islamic-center"
+      },
+      {
+       "name": "Milwaukee Journal Sentinel",
+       "url": "https://www.jsonline.com/story/news/crime/2026/12/11/police-responding-to-shooting-at-milwaukee-mosque/93195223007/",
+       "archived": "https://web.archive.org/web/20261211212138/https://www.jsonline.com/story/news/crime/2026/12/11/police-responding-to-shooting-at-milwaukee-mosque/93195223007/"
+      },
+      {
+       "name": "Chicago Sun-Times / AP",
+       "url": "https://chicago.suntimes.com/news/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap",
+       "archived": "https://web.archive.org/web/20261211233812/https://chicago.suntimes.com/news/2026/12/11/shooting-at-milwaukee-mosque-leaves-2-dead-including-the-suspected-shooter-ap"
+      },
+      {
+       "name": "Newsweek",
+       "url": "https://www.newsweek.com/muslim-center-shooting-reports-milwaukee-police-confirm-active-scene-12818211",
+       "archived": "http://web.archive.org/web/20261212025843/https://www.newsweek.com/muslim-center-shooting-reports-milwaukee-police-confirm-active-scene-12818211"
+      }
+     ],
+     "side_a": "Many point to how the attack ended: an armed defender stopped the gunman in the parking lot before he got inside, where worshipers were praying. Police called those actions 'heroic.' From this view, congregations of every faith should have trained, armed security, and law-abiding people's right to defend themselves and others saves lives.",
+     "side_a_label": null,
+     "side_b": "Others focus on what caused the attack: a young man drawn into white-supremacist 'great replacement' ideology who reportedly stockpiled rifles and planned to livestream. They argue society must confront online radicalization and the platforms that spread it, and tighten access to weapons, so that houses of worship do not have to become armed camps.",
+     "side_b_label": null,
+     "question_underneath": "How should a free society protect worshipers, and answer the hatred that targets a faith, without losing its openness?",
+     "thinkers_note": "Religious liberty: the First Amendment and Locke's Letter Concerning Toleration, which make the safety of every faith's worship a public trust. Defense of the innocent: Aquinas on legitimate defense and Nehemiah's builders working 'with one hand' and holding a weapon in the other (Nehemiah 4:17). Love of neighbor across faiths: the Good Samaritan (Luke 10) and the Qur'an's teaching that saving one life is like saving all humanity (5:32). Ideas and violence: Dostoevsky's Demons and Arendt on how ideologies make ordinary people capable of atrocity.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-5",
+     "number": 5,
+     "headline": "Death toll passes 100 in Advent-season attacks on mainly Christian villages in Nigeria's Plateau State",
+     "summary": "Gunmen attacked communities in Barkin Ladi and Riyom areas of Plateau State between Dec. 2 and 5, burning homes and churches; reported death tolls range from 102 (The Guardian Nigeria) to 134 (Premier Christian News), and AP reports survivors saying soldiers failed to help. President Bola Tinubu ordered an investigation and a security shake-up, and Amnesty International called for justice for victims.",
+     "sources": [
+      {
+       "name": "AP News",
+       "url": "https://apnews.com/article/nigeria-violence-army-plateau-18e1ff685f3924bc11638156f9441345",
+       "archived": "https://web.archive.org/web/20261209025522/https://apnews.com/article/nigeria-violence-army-plateau-18e1ff685f3924bc11638156f9441345"
+      },
+      {
+       "name": "The Guardian Nigeria",
+       "url": "https://guardian.ng/featured/plateau-death-toll-rises-to-102-as-tinubu-orders-security-shake-up/",
+       "archived": "https://web.archive.org/web/20261208113459/https://guardian.ng/featured/plateau-death-toll-rises-to-102-as-tinubu-orders-security-shake-up/"
+      },
+      {
+       "name": "Amnesty International",
+       "url": "https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/",
+       "archived": "https://web.archive.org/web/20261209025548/https://www.amnesty.org/en/latest/news/2026/12/nigeria-plateau-killings/"
+      }
+     ],
+     "side_a": "Many Christians and advocacy groups such as Christian Solidarity International say this is religious persecution, armed Fulani and jihadist groups targeting Christian villages and churches, and that calling it 'farmer-herder clashes' hides the truth; on X many asked why the killings get so little Western coverage and demanded stronger U.S. pressure on Nigeria.",
+     "side_a_label": null,
+     "side_b": "The Nigerian government and some analysts stress a tangle of causes, land and grazing disputes, banditry, climate pressure and terrorist groups that also kill Muslims, and warn that a purely religious framing can inflame reprisals and division; Abuja points to its counterterrorism partnership with the U.S. and the new investigation.",
+     "side_b_label": null,
+     "question_underneath": "When innocents are slaughtered, does naming the motive rightly matter for justice, and what do the strong owe the persecuted far away?",
+     "thinkers_note": "Martyrdom and witness: from Tertullian's 'the blood of the martyrs is the seed of the Church' to John 16:2, which Christians cited online about being killed by those who think they serve God. Responsibility to protect: the just war tradition (Vitoria, Grotius) and the modern R2P doctrine on whether outsiders may or must intervene to stop mass killing. The state's first duty: Hobbes's Leviathan holds that a sovereign that cannot protect its people loses the reason for obedience. Truth-telling versus prudence: the duty to name evil plainly (Solzhenitsyn's 'Live Not by Lies') against concern that labels can widen sectarian conflict.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-6",
+     "number": 6,
+     "headline": "Pope Leo XIV says no part of 'Amoris Laetitia' should be abandoned as a Vatican report urges moving beyond a 'pastoral approach of sanction'",
+     "summary": "Releasing the synthesis report of the October meeting on the 10th anniversary of Pope Francis' exhortation on the family, Leo wrote that 'none of the perspectives opened up by Amoris Laetitia should be abandoned' and called it a 'prophetic text.' The report calls for a Church able to welcome 'everyone without condoning everything' and addresses mixed marriages, couples postponing marriage, cohabitation, and families affected by divorce and second unions.",
+     "sources": [
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/amoris-laetitia-meeting-final-report-accompanying-families.html",
+       "archived": "https://web.archive.org/web/20261211180021/https://www.vaticannews.va/en/vatican-city/news/2026-12/amoris-laetitia-meeting-final-report-accompanying-families.html"
+      },
+      {
+       "name": "America Magazine",
+       "url": "https://www.americamagazine.org/vatican-dispatch/2026/12/10/pope-leo-amoris-laetitia-letter/",
+       "archived": "https://web.archive.org/web/20261211033703/https://www.americamagazine.org/vatican-dispatch/2026/12/10/pope-leo-amoris-laetitia-letter/"
+      }
+     ],
+     "side_a": "Supporters say the Church must meet families where they are, with patient accompaniment rather than exclusion, and that Leo is showing continuity with Francis and the authority of the magisterium; some on X argued that a faithful Catholic does not put his own opinions above a papal document.",
+     "side_a_label": null,
+     "side_b": "Traditionalist critics, recalling the 2016 dubia from four cardinals and the 2017 Correctio Filialis, say Amoris Laetitia left ambiguity about Communion for divorced and remarried Catholics, and that 'welcoming without condoning' risks blurring clear teaching on marriage. Some had hoped Leo would close that chapter rather than reopen it.",
+     "side_b_label": null,
+     "question_underneath": "How should a Church hold together truth and mercy: is clear law itself a mercy, or must the law bend to meet people in their wounds?",
+     "thinkers_note": "Law and grace: Paul's letters (Romans, Galatians) on the law as a tutor and the primacy of grace frame both readings. Development of doctrine: John Henry Newman's tests for true development versus corruption are used to argue whether Amoris is growth or rupture. Epikeia and casuistry: Aquinas taught that general laws sometimes fail in particular cases, the root of the 'discernment' approach; critics answer with Veritatis Splendor's teaching on intrinsically evil acts. Authority and conscience: the long Catholic debate over obedience to the magisterium versus the formed conscience shows up on both sides online.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-7",
+     "number": 7,
+     "headline": "Pope Leo XIV tells religious superiors never to use vows of obedience to abuse or manipulate",
+     "summary": "Meeting about 300 priests and nuns at the Vatican abuse commission's second annual conference on abuse in consecrated life, Leo drew a 'profound distinction' between vows of obedience and forms of submission that 'have nothing to do with the Gospel,' said a person's conscience 'must never be violated, manipulated, or subjugated,' and told superiors who closed the door on victims to make amends. A Vatican official said last week her office received 24,000 cases in 2025.",
+     "sources": [
+      {
+       "name": "AP via PBS NewsHour",
+       "url": "https://www.pbs.org/newshour/world/pope-tells-superiors-they-must-never-take-advantage-of-vows-of-obedience-to-abuse-or-manipulate",
+       "archived": "http://web.archive.org/web/20261212114131/https://www.pbs.org/newshour/world/pope-tells-superiors-they-must-never-take-advantage-of-vows-of-obedience-to-abuse-or-manipulate"
+      },
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html",
+       "archived": "https://web.archive.org/web/20261211120936/https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html"
+      },
+      {
+       "name": "Vatican (full address)",
+       "url": "http://www.vatican.va/content/leo-xiv/en/speeches/2026/december/documents/20261211-tutela-minori.html",
+       "archived": "https://web.archive.org/web/20261214042715/https://www.vatican.va/content/leo-xiv/en/speeches/2026/december/documents/20261211-tutela-minori.html"
+      }
+     ],
+     "side_a": "Those who stress reform within the Church welcome the pope's words as a turning point: obedience, silence and community life are real goods that abusers have twisted. Leo said 'the silence chosen for God's sake can never become a silence imposed on those who suffer' and 'those who report abuse are not betraying their community.' The answer, they say, is holier, better-trained superiors, timely canonical processes and pastoral care.",
+     "side_a_label": null,
+     "side_b": "Survivors and outside advocates say speeches have come before and that decades of cover-up show the Church cannot police itself. They want independent and civil oversight, transparency about cases, and survivors at the table, demands echoed in part by the conference's own call for more qualified experts and for victims to directly shape the Church's response.",
+     "side_b_label": null,
+     "question_underneath": "Can authority that asks for obedience be trusted to correct itself, or does every authority need a check from outside?",
+     "thinkers_note": "Obedience as freedom: the Rule of St. Benedict and Ignatius of Loyola present obedience as a path to God, not to another person's will. Primacy of conscience: Aquinas and Newman (his toast 'to conscience first, and to the Pope afterwards'). Shepherds and sheep: Ezekiel 34's indictment of shepherds who feed themselves rather than the flock. Lord Acton's warning that 'power tends to corrupt,' the root of calls for external accountability.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  }
+ ]
+}
