@@ -59,6 +59,7 @@
     const works = (catalog.works || []).filter((work) => work.type === type && (theme === "all" || work.themes.indexOf(theme) >= 0));
     const label = E.TYPE_LABELS[type];
     host.innerHTML = `<div role="tabpanel" id="enc-browse-panel" data-encounter-panel="${type}" aria-labelledby="enc-browse-tab-${type}">
+      <h3 class="encounter-results-heading">${E.escapeText(label)}</h3>
       ${works.map((work) => E.cardHtml(work)).join("") || `<p class="empty">Nothing in ${E.escapeText(label.toLowerCase())} for this theme.</p>`}
     </div>`;
     host.setAttribute("data-encounter-question", theme === "all" ? "Further encounters" : (E.themeById(theme) || {}).label || "");

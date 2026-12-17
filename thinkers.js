@@ -635,7 +635,7 @@
     const meta = [row.yearsLabel, row.place].filter(Boolean).join(" · ");
     const portraitPath = docket.portraitPath(row.portrait);
     const portrait = portraitPath
-      ? `<img src="${docket.escapeAttr(portraitPath)}" alt="" width="84" height="84" decoding="async" />`
+      ? `<img src="${docket.escapeAttr(portraitPath)}" alt="" width="84" height="84" loading="lazy" decoding="async" />`
       : `<span class="monogram" aria-hidden="true">${docket.escapeText(initials(row.name))}</span>`;
     const epithet = row.epithet ? `<p class="meta">${docket.escapeText(row.epithet)}</p>` : "";
     const note = row.dossier ? `<p>${docket.escapeText(row.dossier)}</p>` : "";
