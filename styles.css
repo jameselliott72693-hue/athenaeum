@@ -224,6 +224,17 @@ button.solid { background: var(--solid); color: var(--solid-ink); border-color: 
 button.wide { width: 100%; }
 button:disabled { opacity: 0.45; cursor: not-allowed; }
 button.danger-text { color: var(--low-ink); }
+.table-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  margin: 0 0 8px;
+}
+.table-head .hint { margin: 0; flex: 1 1 12rem; }
+#clear-table { flex: 0 0 auto; }
+#clear-note { min-height: 1.2em; margin: 0 0 8px; }
 .chips { min-height: 54px; }
 .chip {
   display: flex;
@@ -388,6 +399,8 @@ footer { color: var(--soft); font-size: 14px; }
   .pane + .pane { margin-top: 14px; }
   h1 { font-size: 34px; }
   .session-tools button, .random-actions button, .row-btns button, .playback > button { flex: 1 1 140px; }
+  .table-head { align-items: stretch; }
+  #clear-table { width: 100%; }
   .speed { width: 100%; }
   .speed button { flex: 1 1 90px; }
 }

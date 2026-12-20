@@ -4,6 +4,7 @@
   const Compare = window.AthenaeumCompare;
   const Books = window.AthenaeumBooks;
   const Store = window.AthenaeumStore;
+  const Seating = window.AthenaeumSeating;
   const Share = window.AthenaeumShare;
   const Lines = window.AthenaeumLines;
   const Paths = window.AthenaeumPaths;
@@ -545,6 +546,39 @@
       note.textContent = `Larger panels take longer and cost more per sitting; ${limits.recommendedMax} or fewer is recommended.`;
     } else note.hidden = true;
     renderLineup(people);
+    syncClearControl();
+  }
+
+  function syncClearControl() {
+    const btn = $("clear-table");
+    if (!btn) return;
+    const ready = Seating ? Seating.canClear(state.seated) : state.seated.length > 0;
+    btn.disabled = !ready;
+    btn.setAttribute("aria-disabled", ready ? "false" : "true");
+  }
+
+  function dropSittingPlace() {
+    if (!window.history || typeof history.replaceState !== "function" || !Seating) return;
+    const next = Seating.placeAfterClear({
+      pathname: location.pathname,
+      search: location.search,
+      hash: location.hash
+    });
+    const current = location.pathname + location.search + location.hash;
+    if (next !== current) history.replaceState(null, "", next);
+  }
+
+  function clearTable() {
+    if (!(Seating ? Seating.canClear(state.seated) : state.seated.length)) return;
+    state.undo = null;
+    state.undoTable = null;
+    if ($("undo-random")) $("undo-random").disabled = true;
+    setSeated(Seating ? Seating.cleared() : []);
+    $("err").textContent = "";
+    if ($("random-note")) $("random-note").textContent = "";
+    const note = $("clear-note");
+    if (note) note.textContent = "The table is empty. Seat chairs to start a new sitting.";
+    dropSittingPlace();
   }
 
   function renderLineup(people) {
@@ -626,6 +660,8 @@
     }
     err.textContent = "";
     setSeated(state.seated.concat(id));
+    const note = $("clear-note");
+    if (note) note.textContent = "";
   }
 
   function seatPreset() {
@@ -637,6 +673,8 @@
     if (!table) return;
     setSeated((table.preset || []).filter((id) => onTable(byId(id), table.id)).slice(0, table.limits.hardMax));
     $("err").textContent = "";
+    const note = $("clear-note");
+    if (note) note.textContent = "";
   }
 
   async function randomSeat(reroll) {
@@ -671,6 +709,7 @@
       renderTradition();
     }
     setSeated(drawn.ids);
+    if ($("clear-note")) $("clear-note").textContent = "";
     const verb = reroll ? "Rerolled" : "Seated";
     note.textContent = `${verb} ${drawn.ids.length} from ${drawn.table.name}. ${drawn.note}`.trim();
     $("err").textContent = "";
@@ -1797,11 +1836,7 @@
       const btn = e.target.closest("[data-remove]");
       if (btn) trySeat(btn.dataset.remove);
     });
-    $("clear-table").addEventListener("click", () => {
-      setSeated([]);
-      $("err").textContent = "";
-      $("random-note").textContent = "";
-    });
+    $("clear-table").addEventListener("click", clearTable);
     $("seat-preset").addEventListener("click", seatPreset);
     $("random-table").addEventListener("click", () => randomSeat(false));
     $("reroll").addEventListener("click", () => randomSeat(true));
@@ -2020,6 +2055,7 @@
     setSeated((row.thinkerIds || []).filter((id) => byId(id)));
     $("memory-note").textContent = `Loaded “${row.name || "seating"}”.`;
     $("err").textContent = "";
+    if ($("clear-note")) $("clear-note").textContent = "";
   }
 
   function openReading(reading, opts) {
@@ -2029,6 +2065,7 @@
     renderHub();
     renderTradition();
     setSeated(reading.seated || []);
+    if ($("clear-note")) $("clear-note").textContent = "";
     if (!(opts && opts.books === false)) scheduleScore();
     renderReading(reading, { play: false, animate: false, sound: false });
   }
