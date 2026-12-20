@@ -105,10 +105,13 @@
       <section class="pane" aria-labelledby="table-heading">
         <p class="kicker">2 · The table</p>
         <h2 id="table-heading">Seated</h2>
-        <p id="seat-count" class="hint"></p>
+        <div class="table-head">
+          <p id="seat-count" class="hint"></p>
+          <button type="button" id="clear-table" disabled aria-disabled="true" title="Empty every seated chair so you can start a new sitting.">Clear the table</button>
+        </div>
+        <p id="clear-note" class="hint" role="status"></p>
         <div id="table" class="chips"></div>
         <p id="limit-note" class="note gentle" hidden></p>
-        <button type="button" class="text-btn" id="clear-table">Clear the table</button>
 
         <div class="random-box">
           <p class="kicker">Random table</p>
@@ -223,6 +226,7 @@
   <script src="lines.js"></script>
   <script src="paths.js"></script>
   <script src="store.js"></script>
+  <script src="seating.js"></script>
   <script src="share.js"></script>
   <script src="keys.js"></script>
   <script src="reader.js"></script>
