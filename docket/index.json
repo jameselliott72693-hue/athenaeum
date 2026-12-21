@@ -62,54 +62,6 @@
       "file": "2026-11-14.json",
       "report": "2026-11-14-report.json",
       "audio": "audio/2026-11-14.mp3"
-    },
-    {
-      "date": "2026-11-13",
-      "label": "Friday, November 13, 2026",
-      "file": "2026-11-13.json",
-      "report": "2026-11-13-report.json",
-      "audio": "audio/2026-11-13.mp3"
-    },
-    {
-      "date": "2026-11-12",
-      "label": "Thursday, November 12, 2026",
-      "file": "2026-11-12.json",
-      "report": "2026-11-12-report.json",
-      "audio": "audio/2026-11-12.mp3"
-    },
-    {
-      "date": "2026-11-11",
-      "label": "Wednesday, November 11, 2026",
-      "file": "2026-11-11.json",
-      "report": "2026-11-11-report.json",
-      "audio": "audio/2026-11-11.mp3"
-    },
-    {
-      "date": "2026-11-10",
-      "label": "Tuesday, November 10, 2026",
-      "file": "2026-11-10.json",
-      "report": "2026-11-10-report.json",
-      "audio": "audio/2026-11-10.mp3"
-    },
-    {
-      "date": "2026-11-09",
-      "label": "Monday, November 9, 2026",
-      "file": "2026-11-09.json",
-      "report": "2026-11-09-report.json",
-      "audio": "audio/2026-11-09.mp3"
-    },
-    {
-      "date": "2026-11-08",
-      "label": "Sunday, November 8, 2026",
-      "file": "2026-11-08.json",
-      "report": "2026-11-08-report.json",
-      "audio": "audio/2026-11-08.mp3"
-    },
-    {
-      "date": "2026-11-07",
-      "label": "Saturday, November 7, 2026",
-      "file": "2026-11-07.json",
-      "report": "2026-11-07-report.json"
     }
   ]
 }
