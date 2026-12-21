@@ -1,0 +1,636 @@
+{
+ "schema_version": "1.0",
+ "date": "2026-12-20",
+ "date_long": "Week of Dec 14 to Dec 20",
+ "title": "Weekly Discourse Report",
+ "note": null,
+ "note_links": [],
+ "source": {
+  "format": "data_json",
+  "file": "athenaeum-sittings/nights/2026-12-20/weekly-input/data_2026-12-20.json",
+  "sha256": "d7efac39504b8bc3caf72dcef9b657c4036fa38012af52ae0a4a616006b2a46c",
+  "question_split": "separate_fields"
+ },
+ "sections": [
+  {
+   "name": "Political",
+   "stories": [
+    {
+     "id": "political-1",
+     "number": 1,
+     "headline": "Ohio Supreme Court upholds the state's ban on gender-transition drugs for minors",
+     "summary": "On Saturday, Dec. 19, the Supreme Court of Ohio ruled that House Bill 68, the SAFE Act, which bars physicians from prescribing cross-sex hormones or puberty blockers to minors for gender transitions, is constitutional, reversing a 2025 appeals court ruling in a challenge brought by two minors and their parents.",
+     "sources": [
+      {
+       "name": "Supreme Court of Ohio",
+       "url": "https://www.courtnewsohio.gov/cases/2026/SCO/1219/250472.asp",
+       "archived": "https://web.archive.org/web/20261219220911/https://www.courtnewsohio.gov/cases/2026/SCO/1219/250472.asp"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/ohio-supreme-court-upholds-ban-gender-transition-drugs-minors-2026-12-19/",
+       "archived": "https://web.archive.org/web/20261220064613/https://www.reuters.com/legal/government/ohio-supreme-court-upholds-ban-gender-transition-drugs-minors-2026-12-19/"
+      },
+      {
+       "name": "PBS News",
+       "url": "https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth",
+       "archived": "https://web.archive.org/web/20261221004038/https://www.pbs.org/newshour/nation/ohio-supreme-court-upholds-state-ban-on-hormone-therapy-puberty-blockers-for-trans-youth"
+      }
+     ],
+     "side_a": "Supporters of the law, including the Ohio Attorney General's office, see the ruling as a landmark defense of the legislature's authority to regulate medicine for children. They argue lawmakers may act cautiously where treatments carry uncertain long-term effects and minors cannot fully consent, leaving adults free to decide for themselves.",
+     "side_a_label": null,
+     "side_b": "Opponents, including the ACLU, which brought the case for the families, call it a devastating loss for transgender youth, their parents and their doctors. They argue medical decisions belong to families guided by physicians and major medical associations, and that singling out one group of minors for a treatment ban denies them equal protection and care.",
+     "side_b_label": null,
+     "question_underneath": "Who should decide medical care for children: parents and doctors, or the elected legislature acting as guardian of minors?",
+     "thinkers_note": "Parens patriae and the state's duty to protect children who cannot yet consent for themselves, weighed against parental authority over a child's upbringing (Meyer v. Nebraska, 1923; Pierce v. Society of Sisters, 1925). Precautionary principle versus autonomy: whether uncertain long-term risks justify restricting a choice, or whether competent individuals and their guardians should decide. Textualism and original public meaning (Justice Antonin Scalia): the majority read Ohio's due-course-of-law clause by its text and history rather than importing federal substantive due process.",
+     "sitting_id": "p4",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-2",
+     "number": 2,
+     "headline": "G20 opens at Trump's Doral resort with leaders split on AI, trade and Ukraine; Putin joins by video",
+     "summary": "The Group of 20 summit opened Monday at Trump National Doral near Miami, with China's Xi Jinping decrying 'protectionism' as Washington moves to tighten chip export limits, Finland's president warning of 'an AI catastrophe in one form or another,' and Putin, appearing by video, saying Russia is 'prepared' to work on ending the war while denying it invaded Ukraine. European leaders including Britain's Andy Burnham and Germany's Friedrich Merz said the onus for a permanent ceasefire is on Putin; Ukraine was not invited and South Africa's president was barred.",
+     "sources": [
+      {
+       "name": "AP via The Philadelphia Inquirer",
+       "url": "https://www.inquirer.com/news/nation-world/trump-g20-summit-miami-doral-china-putin-20261214.html",
+       "archived": "https://web.archive.org/web/20261215024138/https://www.inquirer.com/news/nation-world/trump-g20-summit-miami-doral-china-putin-20261214.html"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/",
+       "archived": "https://web.archive.org/web/20261215024212/https://www.reuters.com/world/china/gold-golf-grilling-putin-takeaways-trumps-g20-summit-florida-2026-12-14/"
+      }
+     ],
+     "side_a": "Supporters of Trump's approach say personal diplomacy with every major power, including Russia and China, is how deals actually get made; they point to the U.S.-Vietnam trade deal signed on the sidelines and argue that America should lead the AI race and cut regulation rather than hobble its own industry. Trump says he will not profit from hosting at Doral, and supporters note the delegations bring spending to the local economy.",
+     "side_a_label": null,
+     "side_b": "Critics, including many European leaders, say giving Putin a seat while Ukraine is shut out rewards aggression, that holding the summit at the president's own properties blurs public duty and private interest, and that racing ahead on AI without shared guardrails risks the kind of catastrophe some leaders warned about. They argue open trade and coordinated rules, not leverage and tariffs, keep the world stable.",
+     "side_b_label": null,
+     "question_underneath": "Is peace and prosperity best secured by dealing with powerful rivals as they are, or by holding firm to shared rules even at the cost of a deal?",
+     "thinkers_note": "Realism: Thucydides' Melian Dialogue ('the strong do what they can') and Hans Morgenthau's view that statesmen must deal with power as it is. Liberal internationalism: Kant's Perpetual Peace, arguing that trade, law and shared institutions make war less likely. Prudence and the precautionary principle: Aristotle's practical wisdom and Hans Jonas's The Imperative of Responsibility, often cited by those urging caution on new technologies. Free trade: Adam Smith and David Ricardo's case that open exchange enriches all nations, invoked by Xi and Merz alike.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-3",
+     "number": 3,
+     "headline": "Minnesota charges a Border Patrol agent with murder in the killing of Alex Pretti",
+     "summary": "Hennepin County Attorney Mary Moriarty on Tuesday charged Border Patrol agent Jesus Ochoa with two counts of second-degree murder in the January shooting of Alex Pretti, an ICU nurse and U.S. citizen killed during the federal immigration surge in Minneapolis; prosecutors say Ochoa fired eight of the 10 shots that struck Pretti, and a judge issued an arrest warrant. The Department of Homeland Security called the charges \"politically motivated retaliation,\" while Moriarty said federal officials still have not handed over all the evidence.",
+     "sources": [
+      {
+       "name": "Minnesota Reformer",
+       "url": "https://minnesotareformer.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/",
+       "archived": "http://web.archive.org/web/20261220032032/https://minnesotareformer.com/2026/12/15/minnesota-files-charges-against-a-federal-agent-in-killing-of-alex-pretti/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/us/us-border-patrol-agent-charged-with-murder-alex-pretti-killing-2026-12-15/"
+      }
+     ],
+     "side_a": "Those welcoming the charges, including Pretti's family and many on the left, say video and body-camera images show Pretti disarmed and held down when he was shot, and that no badge puts anyone above the law. For them, a local prosecutor stepping in when federal authorities won't is exactly how a federal system is supposed to check power.",
+     "side_a_label": null,
+     "side_b": "DHS and many conservatives say the case is political, brought by an outgoing progressive prosecutor in a 'sanctuary' jurisdiction that refused to help with immigration enforcement and made a dangerous scene more chaotic. They argue federal officers making split-second decisions on federal duty shouldn't face state murder charges, and that such cases will deter agents from doing a job the voters asked for.",
+     "side_b_label": null,
+     "question_underneath": "Who guards the guardians, and when the national government and a state disagree over the use of force, whose justice should prevail?",
+     "thinkers_note": "Quis custodiet ipsos custodes? Juvenal's old question, and Madison's Federalist No. 51 on power checking power, which supporters invoke for state oversight of federal agents. Federal supremacy: the Supremacy Clause and the doctrine of federal-officer immunity (In re Neagle, 1890), which defenders of the agent cite to argue states can't punish federal duty. Rule of law as equality before the law: A. V. Dicey's principle that officials answer to the same ordinary courts as everyone else. Order and the protector's burden: Hobbes's view that the sovereign's first task is security, echoed in arguments that prosecuting agents invites disorder.",
+     "sitting_id": "p2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-4",
+     "number": 4,
+     "headline": "FEMA halts all disaster aid to Minnesota as the administration targets alleged state fraud",
+     "summary": "An email from FEMA's acting Region 5 administrator told staff on Monday to \"cease any obligation to MN, effective immediately,\" days after budget director Russell Vought promised \"major actions\" against a state he called \"grossly mismanaged\" and rife with fraud. Gov. Tim Walz called it \"the most brazen escalation of Trump's campaign of retribution to date\"; his office says about $40 million in yearly disaster reimbursements and nearly $52 million in outstanding grants are at stake.",
+     "sources": [
+      {
+       "name": "AP via The Seattle Times",
+       "url": "https://www.seattletimes.com/nation-world/nation/trump-administration-abruptly-halts-disaster-aid-funds-for-minnesota-governor-calls-it-retribution/",
+       "archived": "https://web.archive.org/web/20261217024735/https://www.seattletimes.com/nation-world/nation/trump-administration-abruptly-halts-disaster-aid-funds-for-minnesota-governor-calls-it-retribution/"
+      },
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota",
+       "archived": "https://web.archive.org/web/20261216035710/https://www.cnn.com/2026/12/14/politics/trump-administration-halts-disaster-aid-minnesota"
+      }
+     ],
+     "side_a": "Supporters of the freeze point to Minnesota's long run of fraud cases, from the $250 million Feeding Our Future scandal to Medicaid abuses, and say federal taxpayers shouldn't keep sending money to a state that has failed to police its own programs. Pausing grants for review, in their view, is ordinary stewardship, and Washington has every right to attach conditions to its own money.",
+     "side_a_label": null,
+     "side_b": "Critics, led by Walz and Minnesota Democrats, say disaster aid exists for flood and fire victims who did nothing wrong, and that cutting off a whole state over unrelated fraud cases punishes the innocent for political reasons. They see it as retribution against a blue state, sent without formal notice, and warn it turns emergency help into a tool of party warfare.",
+     "side_b_label": null,
+     "question_underneath": "Can a government punish a community for the sins of some of its members, and is relief for the suffering a duty owed to all or a grant that can be conditioned on good conduct?",
+     "thinkers_note": "Stewardship and accountability: the idea that whoever holds public money answers for it, and that aid to the unfaithful steward rewards misuse (the parable of the talents is often invoked in this spirit). Collective versus individual responsibility: Ezekiel 18's 'the son shall not bear the iniquity of the father,' and the liberal principle that punishment must fall on the guilty person, not the group. Federalism and the spending power: conditional federal grants, limited by the Supreme Court in South Dakota v. Dole and NFIB v. Sebelius when conditions become coercive. Rule of law versus discretion: Locke's warning about power used for the ruler's ends rather than the public good, which critics cite against what they call retribution.",
+     "sitting_id": "p3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-5",
+     "number": 5,
+     "headline": "Congress overrides Trump's veto of the Epstein Files Transparency Act II, the first override of his second term",
+     "summary": "Less than a day after President Trump vetoed the follow-up Epstein records bill, the House voted 415-5 and the Senate 98-1 on Thursday to override him, enacting a law that lets survivors, members of Congress and states sue the Justice Department over Epstein documents they believe were unlawfully withheld or redacted. Trump called the bill \"patently UNCONSTITUTIONAL\" and said it put victims' privacy at risk; Attorney General Todd Blanche said the department may have to \"fight in court\" parts of the statute.",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+       "archived": "https://web.archive.org/web/20261217222417/https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+      },
+      {
+       "name": "The Washington Post",
+       "url": "https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/",
+       "archived": "https://web.archive.org/web/20261217165848/https://www.washingtonpost.com/politics/2026/12/17/house-votes-override-trumps-veto-epstein-bill-stunning-rebuke/"
+      }
+     ],
+     "side_a": "Supporters of the override, including nearly every Republican in both chambers, argue that the public and the survivors are owed a full accounting of the Epstein case, and that letting victims, states and Congress go to court is the only way to test whether records were lawfully withheld. Many Republicans also framed the vote as listening to voters after the midterms; retiring Sen. Thom Tillis said it \"would have to be guilty of political malpractice\" not to overturn the veto.",
+     "side_a_label": null,
+     "side_b": "Trump and the officials defending the veto say millions of pages have already been released, and that the bill would not add real transparency while putting witnesses' personal information at risk and exposing officials to what he called \"highly political\" prosecutions. Sen. Tommy Tuberville, the only senator to vote against the override, said he was giving the president \"the benefit of the doubt,\" and Blanche says the department must defend the executive branch and the Constitution.",
+     "side_b_label": null,
+     "question_underneath": "Who should hold the secrets of the powerful: the executive that keeps them, the legislature that demands them, or the citizens and victims who seek them, and how should the public's right to know be weighed against the privacy of those caught up in an investigation?",
+     "thinkers_note": "Separation of powers and checks and balances: the veto and override designed by the framers in Federalist No. 73, and the rarity of Congress using the override against a president of its own party. Transparency and accountability: the Enlightenment and republican idea, associated with Bentham's call for publicity and Brandeis's 'sunlight is the best disinfectant,' that hidden power invites abuse. Justice for victims and the protection of the innocent: the tension between exposing wrongdoing and shielding witnesses and victims from further harm. Party loyalty versus representation: Burke's distinction between a representative who follows constituents' judgment and one who follows a leader's wishes.",
+     "sitting_id": "p1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "political-6",
+     "number": 6,
+     "headline": "Incoming Speaker Jeffries unveils Democrats' 'First 100 Hours' agenda targeting Medicaid cuts, tariffs, and the Iran war",
+     "summary": "House Democratic Leader Hakeem Jeffries outlined his party's opening legislative agenda ahead of the Jan. 3 convening of the 120th Congress, prioritizing bills to reverse Republican Medicaid cuts, end the war in Iran, and repeal President Trump's tariffs. With a new Democratic majority set to take the gavel, the package sets up immediate clashes with the White House and Senate Republicans.",
+     "sources": [
+      {
+       "name": "Associated Press (via Inquirer)",
+       "url": "https://www.inquirer.com/wires/ap/democratic-leader-jeffries-unveils-agenda-first-100-hours-new-congress-20261218.html",
+       "archived": "https://web.archive.org/web/20261218203843/https://www.inquirer.com/wires/ap/democratic-leader-jeffries-unveils-agenda-first-100-hours-new-congress-20261218.html"
+      },
+      {
+       "name": "The Hill",
+       "url": "https://thehill.com/homenews/house/6291974-jeffries-democrats-120th-congress-first-100-hours/"
+      }
+     ],
+     "side_a": "Democrats and their supporters argue voters delivered a clear midterm mandate to lower everyday costs, restore healthcare coverage, and reassert congressional war powers. Putting Medicaid, tariffs, and Iran at the top of the calendar forces the administration and Senate Republicans onto the record on issues families feel directly.",
+     "side_a_label": null,
+     "side_b": "Republicans and conservative critics contend the 'First 100 Hours' bills are largely messaging votes destined to stall in the Senate or draw presidential vetoes, rather than workable bipartisan deals. They defend Medicaid reforms as needed for fiscal sustainability, tariffs as leverage for domestic industry, and executive flexibility in foreign crises.",
+     "side_b_label": null,
+     "question_underneath": "When control of government is divided, should a new House majority use its opening days to press sharp ideological contrasts with the president or to seek narrower compromises that can become law?",
+     "thinkers_note": "Constitutional separation of powers (James Madison, Federalist No. 51): ambition is meant to counteract ambition, making friction between a new House majority and a sitting president a feature rather than a malfunction. Mandate theory vs. consensual governance (Edmund Burke, Speech to the Electors of Bristol; Robert Dahl, A Preface to Democratic Theory): whether electoral victories authorize sweeping programmatic reversals or require accommodation across competing majorities. Congressional war and trade powers (U.S. Constitution, Article I, Section 8): the recurring struggle over how much authority the legislature should reclaim once delegated to the executive.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-7",
+     "number": 7,
+     "headline": "Senate unanimously passes sweeping AI chip export controls after the Nvidia smuggling controversy",
+     "summary": "Early Sunday, Dec. 20, the Senate unanimously passed the Export Controls Modernization Act, combining the AI Overwatch Act, the Chip Security Act and the MATCH Act to tighten controls on advanced AI chips reaching China. The House is expected to take up the package Monday in a brief session.",
+     "sources": [
+      {
+       "name": "UPI",
+       "url": "https://www.upi.com/Top_News/US/2026/12/20/Senate-unanimously-passes-AI-chip-control-laws-amid-Nvidia-scandal/8441797804090/",
+       "archived": "https://web.archive.org/web/20261221001235/https://www.upi.com/Top_News/US/2026/12/20/Senate-unanimously-passes-AI-chip-control-laws-amid-Nvidia-scandal/8441797804090/"
+      },
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+       "archived": "https://web.archive.org/web/20261221024130/https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/"
+      },
+      {
+       "name": "ABC News (AP)",
+       "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299",
+       "archived": "https://web.archive.org/web/20261221014228/https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299"
+      }
+     ],
+     "side_a": "Backers across both parties say advanced chips are strategic assets and that diversion to China's military is a direct national security threat. Sen. Elizabeth Warren said the bills put Americans' security above the profit motives of 'tech billionaires,' and Sen. Tom Cotton cited China's efforts to buy, smuggle, steal and copy U.S. technology.",
+     "side_a_label": null,
+     "side_b": "Skeptics of broad export curbs, including many in the chip industry, have argued that cutting off sales pushes foreign customers toward Chinese alternatives, costs U.S. firms revenue that funds research, and that overly tight rules can speed up rivals' drive for self-sufficiency rather than slow them.",
+     "side_b_label": null,
+     "question_underneath": "Should a nation restrict profitable trade in powerful technology to protect its security, and how much commercial freedom should yield to the common defense?",
+     "thinkers_note": "National security as the first duty of the state (Thomas Hobbes, Leviathan): security can justify limits on commerce that peacetime markets would not accept. Free trade and comparative advantage (Adam Smith, The Wealth of Nations; David Ricardo): open exchange benefits both sides, and restrictions carry costs for the restricting country too. Security dilemmas and strategic competition (Thucydides; realist international relations): rivals' efforts to deny each other advantages can escalate into broader decoupling.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "political-8",
+     "number": 8,
+     "headline": "Commerce Secretary Lutnick faces a bipartisan grilling over Nvidia chips diverted to China through Megaspeed",
+     "summary": "In more than three hours before the Senate Banking Committee on Thursday, Commerce Secretary Howard Lutnick defended his department's handling of advanced Nvidia AI chips that a Singapore-based cloud provider, Megaspeed, was allowed to buy and that officials say were diverted to Chinese companies. He said he expected Megaspeed executive Alice Huang and an associate to be indicted \"very soon,\" described himself as an \"implementer\" of trade decisions made by others, and drew sharp criticism from both parties, including Republican Sen. John Kennedy.",
+     "sources": [
+      {
+       "name": "WIRED",
+       "url": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+       "archived": "https://web.archive.org/web/20261217215321/https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/"
+      },
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+       "archived": "https://web.archive.org/web/20261217154233/https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/?"
+      }
+     ],
+     "side_a": "Lutnick and his defenders say Commerce has stepped up export-control enforcement, noting that the Bureau of Industry and Security opened an investigation into Megaspeed in late 2024 and that enforcement staff grew 50% over two years. He argued that decisions on China trade belonged to the president and the trade team, that he was \"not the hold-up\" on blacklisting Megaspeed, and that the expected indictments show investigators are pursuing the diversion.",
+     "side_a_label": null,
+     "side_b": "Critics in both parties say the department waited until November to put Megaspeed on the Entity List despite months of evidence, and that a cabinet secretary cannot disclaim responsibility for his own agency. Sen. Elizabeth Warren asked whether it was \"incompetence, or was it corruption?\" and questioned whether Lutnick's family firm's stake in Nvidia created a conflict; Sen. Kennedy mocked the claim that Nvidia's voluntary no-sale list was the same as the government's Entity List.",
+     "side_b_label": null,
+     "question_underneath": "When power is shared across many hands, who is truly responsible for a failure, and can a public official separate the duties of office from private financial interests?",
+     "thinkers_note": "Ministerial responsibility: the principle that those who hold an office answer for what happens under it, even when decisions are delegated. Conflict of interest and public trust: the classical republican fear, echoed by the framers, that private gain corrupts public judgment. National security versus commerce: the long debate over whether trade with a rival strengthens peace through interdependence or arms an adversary. Oversight as a check: Congress's investigative role, from the separation-of-powers tradition, as the means of testing executive claims.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  },
+  {
+   "name": "Cultural",
+   "stories": [
+    {
+     "id": "cultural-1",
+     "number": 1,
+     "headline": "Congress passes the Protect College Sports Act, sending a national overhaul of athlete pay and transfers to Trump",
+     "summary": "Early Sunday, Dec. 20, the Senate gave final approval, 71-27, to the House-amended Protect College Sports Act, the first sweeping federal college sports bill to clear Congress. It gives the NCAA and conferences a limited antitrust shield, sets national rules on athlete compensation and transfers, caps school spending on athletes, and adds a 20% cap on international athletes and limits on coaches' buyouts.",
+     "sources": [
+      {
+       "name": "CBS News",
+       "url": "https://www.cbsnews.com/news/house-passes-protect-college-sports-act/",
+       "archived": "https://web.archive.org/web/20261216015112/https://www.cbsnews.com/news/house-passes-protect-college-sports-act/"
+      },
+      {
+       "name": "ESPN",
+       "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
+       "archived": "https://web.archive.org/web/20261216024240/https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability"
+      },
+      {
+       "name": "CBS Sports",
+       "url": "https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/",
+       "archived": "https://web.archive.org/web/20261221024634/https://www.cbssports.com/college-football/news/congress-protect-college-sports-act-trump-ncaa/"
+      },
+      {
+       "name": "PBS News (AP)",
+       "url": "https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump",
+       "archived": "https://web.archive.org/web/20261220233626/https://www.pbs.org/newshour/politics/congress-approves-sweeping-overhaul-of-college-sports-sending-it-to-trump"
+      }
+     ],
+     "side_a": "Supporters such as co-authors Sens. Ted Cruz and Maria Cantwell say the status quo is unsustainable: women's and Olympic programs are being cut, the transfer portal is out of control, and the educational mission is being lost. They say national rules and a cap will bring stability and close loopholes that fueled runaway spending, while guaranteeing athletes medical coverage and scholarships that cannot be revoked for injury.",
+     "side_a_label": null,
+     "side_b": "Critics, including athlete advocates and coaches' groups, argue the bill limits athletes' earning potential by capping pay and restricting transfers, and that the late-added coach buyout cap and 20% roster limit on international athletes are unfair. Some object that the law leaves open whether athletes are employees.",
+     "side_b_label": null,
+     "question_underneath": "Are college athletes students, workers, or both, and who should share in the money their labor generates?",
+     "thinkers_note": "Free markets and labor rights (Adam Smith on restraints of trade): caps on what workers can earn resemble the combinations of employers Smith criticized. The common good and institutional purpose (Aristotle, Politics): rules may limit individual gain to preserve the purpose of an institution, here education and broad athletic opportunity. Antitrust and competition law (Sherman Act): whether agreements among schools to limit athlete compensation unlawfully restrain a market, as the Supreme Court found in NCAA v. Alston (2021).",
+     "sitting_id": "c1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-2",
+     "number": 2,
+     "headline": "Teen charged in Brooklyn subway killing of Chinese immigrant chef will be tried as an adult",
+     "summary": "A Brooklyn judge ruled Monday that Naizaya Gaddist, 17, who pleaded not guilty to murder, will be tried in the youth part of adult court for the Nov. 25 beating of 42-year-old chef Liang Jiecai, who died Dec. 4; a 13-year-old co-defendant faces family court, where the initial maximum is 18 months of detention. The killing drew thousands to rallies across the U.S. on Saturday, protests in Europe and a demand from China's government that the suspects be 'severely' punished.",
+     "sources": [
+      {
+       "name": "AP via PBS News",
+       "url": "https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court",
+       "archived": "https://web.archive.org/web/20261214193932/https://www.pbs.org/newshour/nation/judge-rules-17-year-old-charged-in-nyc-subway-killing-should-be-tried-in-adult-court"
+      },
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges",
+       "archived": "https://web.archive.org/web/20261208104241/https://www.cnn.com/2026/12/08/us/brooklyn-chef-subway-death-charges"
+      }
+     ],
+     "side_a": "Those welcoming the ruling, including many Asian American community groups and commentators on the right, say a fatal attack described in court as 'blow after blow, kick after kick' deserves adult consequences, and that leniency toward violent youths and disorder on the subway has failed the public; many also say outrage over attacks on Asian Americans gets less attention than other hate cases.",
+     "side_a_label": null,
+     "side_b": "Youth-justice advocates and the defense say teenagers' brains and judgment are still developing, that adult prisons tend to produce hardened adults rather than reformed ones, and that the defense disputes the prosecution's account of how Liang fell. Some also warn against turning a horrific crime into a referendum on race or a whole community, noting the city is on track for its fewest murders since World War II.",
+     "side_b_label": null,
+     "question_underneath": "When a child commits a grave wrong, does justice call for full punishment, or for mercy that leaves room for reform?",
+     "thinkers_note": "Retributive justice: Kant's view that punishment must answer the wrong itself, and the lex talionis of Exodus 21. Rehabilitation and mercy: Ezekiel 18:23 ('Have I any pleasure in the death of the wicked... and not rather that he should turn from his ways'), and the reform tradition behind America's juvenile courts. Moral development: Aristotle's teaching that virtue is formed by habit over time, cited by those who say young offenders are not fully formed. Public order: Hobbes's Leviathan and the 'broken windows' argument that tolerated disorder invites worse crime.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-3",
+     "number": 3,
+     "headline": "Supreme Court won't step in for a Washington girl wrestler in a transgender athlete case",
+     "summary": "The Supreme Court declined to hear or grant emergency relief to Kallie Keeler, a Washington high school wrestler who says she was sexually assaulted by a male opponent who identifies as female during a December 2025 match; the seven justices in the majority gave no reason. Justice Samuel Alito, joined by Justice Clarence Thomas, dissented, saying she 'has a very strong Title IX argument' and is at serious risk of irreparable harm.",
+     "sources": [
+      {
+       "name": "EWTN News",
+       "url": "https://www.ewtnnews.com/world/us/alito-supreme-court-commits-grievous-error-in-rejecting-suit-over-allowing-boys-to-wrestle-girls",
+       "archived": "https://web.archive.org/web/20261217025134/https://www.ewtnnews.com/world/us/alito-supreme-court-commits-grievous-error-in-rejecting-suit-over-allowing-boys-to-wrestle-girls"
+      },
+      {
+       "name": "SCOTUSblog",
+       "url": "https://www.scotusblog.com/2026/12/scotus-declines-to-intervene-in-transgender-athlete-dispute/",
+       "archived": "https://web.archive.org/web/20261216143801/https://www.scotusblog.com/2026/12/scotus-declines-to-intervene-in-transgender-athlete-dispute/"
+      }
+     ],
+     "side_a": "Keeler's supporters, including many conservatives and women's-sports advocates, say sex is a physical reality, that girls' sports exist because of male physical advantages, and that Title IX was written to protect girls' safety and fair competition. They point out that Washington voters approved Initiative 638 in November to keep males out of girls' K-12 sports, and see the Court's silence as leaving a girl unprotected.",
+     "side_a_label": null,
+     "side_b": "Others note that the Court routinely denies emergency requests, that a lower court has blocked Initiative 638 while it is litigated, and that the case is still moving through normal channels. Transgender-rights advocates argue trans girls deserve to play as who they are, warn against judging a whole group by an unproven allegation about one athlete, and say sports bodies, not courts, should set eligibility rules.",
+     "side_b_label": null,
+     "question_underneath": "What does it mean to treat people equally when the sexes differ in body, and whose protection comes first when claims of dignity collide?",
+     "thinkers_note": "Natural law and the body: the Aristotelian and Thomist view that human nature, including sex, is given rather than chosen, which underpins the case for sex-based categories. Self-determination and recognition: modern liberal and Hegelian ideas of identity as something others must recognize for a person to flourish. Harm principle: Mill's limit that liberty ends where it harms others, invoked by both sides about safety and about exclusion. Procedural justice: the principle that courts decide cases in order and on a full record, which explains the majority's restraint and frustrates its critics.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-4",
+     "number": 4,
+     "headline": "NBC restores the 'Christopher Columbus' line in 'Frosty the Snowman' after a censorship backlash",
+     "summary": "Snopes confirmed that NBC muted the line in which a girl suggests naming the snowman \"Christopher Columbus\" during its Dec. 3 broadcast of the 1969 cartoon. When NBC reran the special on Wednesday, Dec. 16, the Media Research Center said the name had been restored; NBC did not respond to Fox News Digital's request for comment.",
+     "sources": [
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/media/nbc-restores-christopher-columbus-mention-frosty-snowman-censorship-backlash",
+       "archived": "https://web.archive.org/web/20261218032912/https://www.foxnews.com/media/nbc-restores-christopher-columbus-mention-frosty-snowman-censorship-backlash"
+      },
+      {
+       "name": "Snopes",
+       "url": "https://www.snopes.com/fact-check/nbc-remove-columbus-frosty-snowman/",
+       "archived": "https://web.archive.org/web/20261216090508/https://www.snopes.com//fact-check/nbc-remove-columbus-frosty-snowman/"
+      }
+     ],
+     "side_a": "Critics of the edit, including conservative media watchdogs and the Italian American Civil Rights League, say quietly cutting two words from a children's classic that has aired since 1969 is censorship driven by fear of offending, and part of what they call cultural erasure of Italian Americans. They welcomed the restoration but argued it should never have happened, and some say the episode shows the \"woke era\" is not over.",
+     "side_a_label": null,
+     "side_b": "Those uneasy with celebrating Columbus point to decades of criticism of his treatment of Indigenous peoples and to the rise of Indigenous Peoples' Day in place of Columbus Day, and argue that broadcasters editing content for modern audiences is a routine judgment, not a conspiracy. Snopes noted it could not confirm who made the edit or why, so attributing a motive remains unproven.",
+     "side_b_label": null,
+     "question_underneath": "Should the art and traditions of the past be preserved as they were made, or revised to reflect what later generations have learned, and who gets to decide?",
+     "thinkers_note": "Presentism versus historical continuity: the debate over judging the past by present standards, and Chesterton's 'democracy of the dead.' Free expression and editorial judgment: Mill's defense of open expression alongside the rights of publishers and broadcasters to choose what they air. Memory and identity: how communities keep or reshape shared symbols, from Columbus Day to Indigenous Peoples' Day. Cultural inheritance: the conservative tradition of handing down traditions intact, set against progressive calls to revise inherited stories.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-5",
+     "number": 5,
+     "headline": "'Avengers: Doomsday' draws franchise-low 42% critic score even as audiences give it 84% and record previews",
+     "summary": "Marvel's 39th film, featuring Robert Downey Jr. as Doctor Doom, opened Friday with a franchise-low 42% Rotten Tomatoes critic score—only the fourth 'rotten' entry in MCU history. Yet audiences awarded it an 84% score and propelled it to a record $75 million in Thursday domestic previews and nearly $250 million internationally.",
+     "sources": [
+      {
+       "name": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+       "archived": "https://web.archive.org/web/20261219025544/https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+      },
+      {
+       "name": "Variety",
+       "url": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/",
+       "archived": "https://web.archive.org/web/20261217192421/https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/"
+      }
+     ],
+     "side_a": "Critics who panned the film argue it exemplifies Hollywood's overreliance on multiverse nostalgia, cluttered cameos, and corporate IP recycling at the expense of coherent storytelling and artistic risk. They warn that massive opening-weekend turnout driven by hype can mask deeper franchise fatigue once word of mouth settles.",
+     "side_a_label": null,
+     "side_b": "Fans and box-office defenders counter that the wide gap between a 42% critic rating and an 84% audience score shows professional reviewers are increasingly out of step with what moviegoers actually want from theatrical event cinema. In their view, spectacle, emotional payoffs for longtime fans, and shared theater excitement are valid artistic achievements in their own right.",
+     "side_b_label": null,
+     "question_underneath": "Who defines cultural value in popular art—trained critics judging craft and originality, or mass audiences voting with their enthusiasm and ticket money?",
+     "thinkers_note": "Standards of taste and critical judgment (David Hume, 'Of the Standard of Taste'): whether enduring aesthetic standards exist beyond immediate popularity. The culture industry vs. popular pleasure (Theodor Adorno & Max Horkheimer, Dialectic of Enlightenment; Walter Benjamin, 'The Work of Art in the Age of Mechanical Reproduction'): the classic clash over whether mass-market spectacle dulls audiences or democratizes shared myth. Art as communal ritual (Aristotle, Poetics): drama's power to unite a crowd in shared catharsis and spectacle, even when intellectuals fault its polish.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "cultural-6",
+     "number": 6,
+     "headline": "Christopher Nolan says he keeps his politics out of his films, setting off a debate about art and message",
+     "summary": "In a Rolling Stone interview reported by Variety on Monday, 'The Odyssey' director Christopher Nolan said 'a movie is not a disguise for political discourse,' that he tries 'to be not didactic,' and that viewers who read strong politics into his films 'tend to assign it to me.' The comments drew wide debate online about whether any serious film can be apolitical.",
+     "sources": [
+      {
+       "name": "Variety",
+       "url": "https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/",
+       "archived": "https://web.archive.org/web/20261215024351/https://variety.com/2026/film/news/christopher-nolan-bans-politics-movies-1236973829/"
+      },
+      {
+       "name": "Fox News",
+       "url": "https://www.foxnews.com/media/odyssey-director-christopher-nolan-says-movies-should-not-be-disguise-political-discourse",
+       "archived": "https://web.archive.org/web/20261214232949/https://www.foxnews.com/media/odyssey-director-christopher-nolan-says-movies-should-not-be-disguise-political-discourse"
+      }
+     ],
+     "side_a": "Many fans and critics of message-driven Hollywood applaud Nolan: storytelling should come from sincerity and emotion, audiences resent being lectured, and films that leave room for interpretation, a 'Rorschach test' in Nolan's words, last longer and bring people of different views into the same theater.",
+     "side_a_label": null,
+     "side_b": "Others answer that every story embodies choices about power, war and human nature, so claiming neutrality is itself a stance, especially for films about the atomic bomb or an ancient war epic. They argue art has always been a vehicle for moral and political argument, and that artists should own the meanings their work carries.",
+     "side_b_label": null,
+     "question_underneath": "Is art's highest purpose to delight and reveal, or to teach and persuade?",
+     "thinkers_note": "Art for its own sake: Oscar Wilde's preface to The Picture of Dorian Gray ('All art is quite useless') and Kant's idea of disinterested beauty. Art as moral teaching: Horace's dictum that poetry should 'delight and instruct,' and Plato's Republic on the civic power of stories. Everything is political: George Orwell's 'Why I Write' ('no book is genuinely free from political bias'). Tolkien's preference for 'applicability' over allegory, which leaves readers free to find meaning without the author imposing it.",
+     "sitting_id": "c2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "cultural-7",
+     "number": 7,
+     "headline": "New report says marriage shields Americans from 'deaths of despair' and loneliness in the digital age",
+     "summary": "A report released Dec. 16 by the Institute for Family Studies and BYU's Wheatley Institute, \"More Than Ever: Why Marriage Matters for Life, Liberty and the Pursuit of Happiness,\" finds that married adults ages 25 to 54 are 78% less likely to die from suicide, overdose or alcohol, 170% more likely to own a home, and far less likely to be unhappy than unmarried peers. The authors link a growing happiness gap to unmarried adults becoming less happy amid social media, short-form video and AI companions.",
+     "sources": [
+      {
+       "name": "PR Newswire (Wheatley Institute release)",
+       "url": "https://www.prnewswire.com/news-releases/married-americans-have-lower-rates-of-deaths-of-despair-higher-incomes-and-greater-happiness-new-report-finds-302968645.html",
+       "archived": "https://web.archive.org/web/20261218032955/https://www.prnewswire.com/news-releases/married-americans-have-lower-rates-of-deaths-of-despair-higher-incomes-and-greater-happiness-new-report-finds-302968645.html"
+      },
+      {
+       "name": "Wheatley Institute",
+       "url": "https://wheatley.byu.edu/MoreThanEver",
+       "archived": "https://web.archive.org/web/20261218033039/https://wheatley.byu.edu/MoreThanEver"
+      }
+     ],
+     "side_a": "The authors and supporters of marriage promotion argue that the data show marriage is strongly tied to health, wealth and happiness across groups, and that society should make marriage more affordable, more attractive and better supported, including by protecting young people from digital substitutes for real relationships. They say the benefits hold even after controlling for education, race, ethnicity, sex and age.",
+     "side_a_label": null,
+     "side_b": "Skeptics of pro-marriage messaging caution that correlation is not causation: people who are healthier, wealthier or more stable may be more likely to marry, and many unmarried people thrive. Others argue policy should support all family forms and individuals rather than elevate one arrangement, and that loneliness has many causes beyond marital status.",
+     "side_b_label": null,
+     "question_underneath": "Is human flourishing found mainly in committed bonds with others, and can a society encourage those bonds without judging those who live differently?",
+     "thinkers_note": "Aristotle on humans as political and social animals, and on friendship and the household as foundations of the good life. Tocqueville's observation that American happiness was tied to family and associations, and Durkheim's finding that social bonds protect against despair. The Christian and Jewish traditions' view of marriage as a covenant, alongside St. Paul's praise of singleness. Liberal individualism: Mill's emphasis on diverse experiments in living, which cautions against prescribing one path.",
+     "sitting_id": "c3",
+     "sitting_match": "headline"
+    }
+   ]
+  },
+  {
+   "name": "Religious",
+   "stories": [
+    {
+     "id": "religious-1",
+     "number": 1,
+     "headline": "Pope Leo XIV's World Day of Peace message warns that military AI could 'make decisions in our place'",
+     "summary": "In his message for the 60th World Day of Peace on Jan. 1, 2027, titled \"Disarming Technology, Serving Peace: Politics as Preventive Responsibility,\" Pope Leo XIV warns that military uses of artificial intelligence can shorten \"the time available for careful and responsible human assessment.\" He calls on governments, scientists, business, civil society and religious communities to \"guide technological development in good time.\"",
+     "sources": [
+      {
+       "name": "OSV News",
+       "url": "https://www.osvnews.com/pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space/",
+       "archived": "https://web.archive.org/web/20261216024341/https://www.osvnews.com/pope-leos-2027-peace-message-raises-alarm-over-dangers-of-ai-use-in-warfare-and-space/"
+      },
+      {
+       "name": "Vatican Report",
+       "url": "https://www.vaticanreport.com/articolo/leo-xiv-s-2027-peace-message-disarm-technology-ban-autonomous-weapons-cb5e?lang=en",
+       "archived": "https://web.archive.org/web/20261216024417/https://www.vaticanreport.com/articolo/leo-xiv-s-2027-peace-message-disarm-technology-ban-autonomous-weapons-cb5e?lang=en"
+      },
+      {
+       "name": "Vatican News",
+       "url": "https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html",
+       "archived": "https://web.archive.org/web/20261216103111/https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html"
+      }
+     ],
+     "side_a": "Supporters of the Pope's appeal, including advocates for limits on lethal autonomous weapons, argue that delegating life-and-death choices to machines erodes human moral responsibility and raises the risk of miscalculation and escalation, especially if AI is tied to nuclear systems. They see international rules as a prudent safeguard.",
+     "side_a_label": null,
+     "side_b": "Skeptics of strict limits argue that rivals may not accept restraints, that AI could make targeting more precise and reduce some risks to civilians and soldiers, and that defensive capability itself deters war. Some also question whether international agreements can be verified or enforced.",
+     "side_b_label": null,
+     "question_underneath": "Must moral responsibility for taking life remain with human beings, and can technology be directed toward peace rather than destruction?",
+     "thinkers_note": "Just war tradition: Augustine and Aquinas on legitimate authority, right intention and moral responsibility in war. Human dignity and moral agency: the Catholic teaching that conscience and judgment cannot be handed over to tools. Isaiah's vision of beating swords into ploughshares, cited by the Pope. Technological ambivalence: the ancient insight, from Plato's Phaedrus onward, that inventions can serve good or ill depending on their use.",
+     "sitting_id": "r1",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-2",
+     "number": 2,
+     "headline": "Supreme Court leaves Texas and Louisiana laws requiring the Ten Commandments in classrooms in place",
+     "summary": "The Supreme Court on Monday declined, without explanation or noted dissents, to hear challenges to Texas and Louisiana laws requiring the Ten Commandments to be posted in public school classrooms, leaving in place Fifth Circuit rulings upholding them. The order sets no precedent; it leaves unresolved how the laws square with the court's 1980 Stone v. Graham decision striking down a similar Kentucky law, and an Arkansas case is pending in another appeals court.",
+     "sources": [
+      {
+       "name": "Reuters",
+       "url": "https://www.reuters.com/world/us/us-supreme-court-leaves-rulings-allowing-ten-commandments-public-schools-place-2026-12-14/",
+       "archived": "https://web.archive.org/web/20261214165604/https://www.reuters.com/world/us/us-supreme-court-leaves-rulings-allowing-ten-commandments-public-schools-place-2026-12-14/"
+      },
+      {
+       "name": "CNN",
+       "url": "https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments",
+       "archived": "https://web.archive.org/web/20261214174531/https://www.cnn.com/2026/12/14/politics/supreme-court-texas-10-commandments"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cq702ddk8w4xo",
+       "archived": "https://web.archive.org/web/20261215024528/https://www.bbc.co.uk/news/articles/cq702ddk8w4xo"
+      }
+     ],
+     "side_a": "Supporters, including Texas and Louisiana officials and Sen. Ted Cruz, say the Ten Commandments are a foundational moral and legal text in American history and heritage, that a passive poster compels no one to worship, and that removing all faith from public life is itself a form of hostility toward religion. Gov. Greg Abbott: 'Faith and freedom are the foundation of our nation.'",
+     "side_a_label": null,
+     "side_b": "The families who sued, from several faiths, say the state is putting one religion's version of a sacred text in front of children who are required to attend school, overriding parents' right to guide their children's religious upbringing; as their lawyers put it, families must 'give up their religious freedom as the price of a public education.' Some religious believers add that state sponsorship cheapens faith.",
+     "side_b_label": null,
+     "question_underneath": "Does a free society protect religion best by honoring it in public life or by keeping the state out of it entirely?",
+     "thinkers_note": "Separation: Roger Williams' 'hedge or wall of separation' to protect the church from the state, and Jefferson's 1802 letter to the Danbury Baptists. Religion as civic foundation: Washington's Farewell Address ('religion and morality are indispensable supports') and Tocqueville on faith sustaining American liberty. Natural law: the Decalogue as a summary of moral law knowable to all, from Aquinas to Blackstone. Conscience: James Madison's Memorial and Remonstrance against compelled support for religion.",
+     "sitting_id": "r2",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-3",
+     "number": 3,
+     "headline": "Texas Sen.-elect James Talarico meets Pope Leo XIV after backlash over his Houston church immigration sermon",
+     "summary": "Texas Sen.-elect James Talarico, a Democrat and Presbyterian seminarian set to be sworn in on Jan. 3, met and prayed with Pope Leo XIV at the Vatican and praised the U.S.-born pontiff's moral leadership on migrants. The meeting came days after Talarico drew sharp conservative criticism for telling a Houston-area congregation that immigration agents would detain the Holy Family if they were in the United States today.",
+     "sources": [
+      {
+       "name": "National Catholic Reporter (AP)",
+       "url": "https://www.ncronline.org/vatican/talarico-meets-pope-leo-vatican-and-praises-his-leadership-migrants",
+       "archived": "https://web.archive.org/web/20261219025659/https://www.ncronline.org/vatican/talarico-meets-pope-leo-vatican-and-praises-his-leadership-migrants"
+      },
+      {
+       "name": "EWTN Vatican",
+       "url": "https://ewtnvatican.com/articles/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy-family",
+       "archived": "https://web.archive.org/web/20261219025735/https://ewtnvatican.com/articles/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy-family"
+      },
+      {
+       "name": "Washington Examiner",
+       "url": "https://www.washingtonexaminer.com/news/senate/4837600/james-talarcio-meets-pope-leo/",
+       "archived": "https://web.archive.org/web/20261217154600/https://www.washingtonexaminer.com/news/senate/4837600/james-talarcio-meets-pope-leo/"
+      }
+     ],
+     "side_a": "Supporters of Talarico and the pope's emphasis on migrant dignity argue that Scripture—from the Flight into Egypt to Jesus's call to care for 'the least of these'—directly challenges harsh enforcement policies. They see a Protestant seminarian and the first American pope standing together as a faithful witness that Christian ethics transcend party lines.",
+     "side_a_label": null,
+     "side_b": "Critics contend Talarico is stretching biblical history for partisan point-scoring, noting that the Holy Family fled persecution under Roman imperial rule to another province of the same empire rather than violating modern national border laws. They argue Christian teaching also affirms the legitimacy of ordered nations, lawful borders, and the state's duty to uphold the rule of law.",
+     "side_b_label": null,
+     "question_underneath": "How should believers apply Scripture's commands to welcome the stranger alongside Christian traditions affirming lawful national borders and civic order?",
+     "thinkers_note": "Hospitality to the stranger vs. ordered community (Matthew 25:35–40; Thomas Aquinas, Summa Theologiae I-II, q. 105, a. 3): balancing universal charity toward migrants with prudential limits that preserve a polity's common good. Prophetic witness and partisan politics (Reinhold Niebuhr, Moral Man and Immoral Society): the danger of conflating absolute gospel ideals too neatly with any single party's policy platform. Catholic social teaching on migration (Catechism of the Catholic Church §2241): affirming both the duty to welcome foreigners in need and a nation's right to regulate immigration for the common good.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-4",
+     "number": 4,
+     "headline": "Quebec orders a Christmas star put back on a government office tree after a secularism complaint",
+     "summary": "After employees at an SAAQ (Quebec auto insurance board) office in Laval removed the star from its Christmas tree as a religious symbol, the Quebec government ordered it reinstated, saying the star is not a religious symbol to be banned and that the province's secularism laws must not be used as a pretext to erase traditions. The SAAQ said it would comply.",
+     "sources": [
+      {
+       "name": "CTV News",
+       "url": "https://www.ctvnews.ca/montreal/article/quebec-orders-star-to-be-placed-back-on-top-of-christmas-tree-at-auto-insurance-board-office/",
+       "archived": "https://web.archive.org/web/20261215233431/https://www.ctvnews.ca/montreal/article/quebec-orders-star-to-be-placed-back-on-top-of-christmas-tree-at-auto-insurance-board-office/"
+      },
+      {
+       "name": "Montreal Gazette",
+       "url": "https://montrealgazette.com/news/provincial-news/provincial-politics/christmas-tree-stars-secularism-duhaime/",
+       "archived": "https://web.archive.org/web/20261217025309/https://montrealgazette.com/news/provincial-news/provincial-politics/christmas-tree-stars-secularism-duhaime/"
+      }
+     ],
+     "side_a": "The government and many Quebecers say the star is part of the province's shared heritage, a holiday decoration rather than an act of worship, and that secularism means state neutrality, not scrubbing every trace of the culture's Christian past. Removing it, they argue, shows how secular rules can turn into hostility toward a majority's traditions.",
+     "side_a_label": null,
+     "side_b": "Critics point out that the same government bans public workers from wearing hijabs, kippahs and crosses under Bill 21, and ask why a Christian symbol gets a 'heritage' pass that minority faiths do not. Some secularists say the employees were simply applying the rules consistently, and that calling the star 'cultural' empties it of its religious meaning.",
+     "side_b_label": null,
+     "question_underneath": "Can a society be neutral about religion while still honoring the faith that shaped it, and is a sacred symbol still sacred once it becomes 'heritage'?",
+     "thinkers_note": "Laïcité versus accommodation: the French-style model of a strictly secular public square versus the Anglo-American model of neutral but welcoming pluralism. Tradition as inherited wisdom: Burke and Chesterton's 'democracy of the dead,' cited by those who see the star as part of a people's identity. Equal treatment and consistency: the Kantian test of whether a rule can be applied universally, raised by critics of a Christian exception. Secularization of the sacred: a long Christian worry, from Kierkegaard's critique of 'Christendom' on, that faith tamed into culture loses its power.",
+     "sitting_id": "r3",
+     "sitting_match": "headline"
+    },
+    {
+     "id": "religious-5",
+     "number": 5,
+     "headline": "AP: Taxpayer-funded scholarships fuel a Catholic school revival in Florida as public schools strain",
+     "summary": "An AP report published Dec. 20 describes a Catholic school revival in Florida driven largely by the state's school choice scholarships, which distributed $4 billion last year and, since 2023, offer nearly every school-age child about $8,000 a year regardless of need. The Diocese of Venice's Catholic schools have grown 42% in six years to 6,300 students, while public school leaders blame the program for enrollment declines and budget crises.",
+     "sources": [
+      {
+       "name": "Newsday (AP)",
+       "url": "https://www.newsday.com/news/nation/florida-catholic-school-choice-revival-scholarships-t12497",
+       "archived": "https://web.archive.org/web/20261221025018/https://www.newsday.com/news/nation/florida-catholic-school-choice-revival-scholarships-t12497"
+      }
+     ],
+     "side_a": "Catholic educators and school choice supporters say public funding finally lets families choose a faith-based education regardless of income. Miami Archbishop Thomas Wenski said bishops had been 'lobbying for this for a couple of generations,' and Venice's education vicar said he had never seen such resources in 30 years.",
+     "side_a_label": null,
+     "side_b": "Public school leaders and church-state separation advocates argue that sending public money to religious schools drains district budgets, contributing to staff cuts and closures, and blurs the line between church and state by making taxpayers fund religious instruction.",
+     "side_b_label": null,
+     "question_underneath": "Should public money follow children to the schools their parents choose, including religious schools, or be reserved for a common public system?",
+     "thinkers_note": "Parental rights in education (Pierce v. Society of Sisters, 1925): parents may direct their children's upbringing and education. Separation of church and state (Jefferson's 'wall of separation'; Everson v. Board of Education, 1947) versus neutrality toward religion (Zelman v. Simmons-Harris, 2002). The common school ideal (Horace Mann): public education as a shared civic institution that binds a diverse society together.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-6",
+     "number": 6,
+     "headline": "UK law lets Catholic and Jewish prime ministers advise the King on Church of England appointments",
+     "summary": "The Church Appointments (Repeal of Discriminatory Provision) Act received Royal Assent on December 14, removing a historic restriction that barred a Roman Catholic or Jewish prime minister from advising the monarch on Church of England appointments. Cabinet Office minister Hamish Falconer said 'equality of faith and democracy should go hand in hand.'",
+     "sources": [
+      {
+       "name": "Cabinet Office press release via Wired-Gov",
+       "url": "https://www.wired-gov.net/wg/news.nsf/articles/Bill+to+remove+historic+restrictions+on+Catholic+and+Jewish+Prime+Ministers+receives+Royal+Assent+15122026161000?open",
+       "archived": "https://web.archive.org/web/20261217025415/https://www.wired-gov.net/wg/news.nsf/articles/Bill+to+remove+historic+restrictions+on+Catholic+and+Jewish+Prime+Ministers+receives+Royal+Assent+15122026161000?open"
+      },
+      {
+       "name": "UK Parliament",
+       "url": "https://bills.parliament.uk/bills/4296/stages/21360",
+       "archived": "https://web.archive.org/web/20261217025456/https://bills.parliament.uk/bills/4296/stages/21360"
+      },
+      {
+       "name": "Religion Media Centre",
+       "url": "https://religionmediacentre.org.uk/morning-news-bulletin/religion-news-16-december-2026/",
+       "archived": "https://web.archive.org/web/20261217025522/https://religionmediacentre.org.uk/morning-news-bulletin/religion-news-16-december-2026/"
+      }
+     ],
+     "side_a": "Supporters say it ends an outdated religious test that treated Catholic and Jewish citizens as second-class in public office, and that a modern democracy shouldn't bar anyone from a constitutional duty because of their faith.",
+     "side_a_label": null,
+     "side_b": "Some traditionalists and disestablishment advocates make different objections: some ask why a prime minister of another faith, or of none, should help choose bishops for a church they don't belong to, while others say the real lesson is that the church should choose its own leaders and the state should step out entirely.",
+     "side_b_label": null,
+     "question_underneath": "Should a national church be governed by the nation's elected leaders, and can a state honor equality of faith while keeping an established religion?",
+     "thinkers_note": "Establishment and the 'two swords': the medieval debate over spiritual and temporal power, and Hooker's Laws of Ecclesiastical Polity defending a church and commonwealth bound together. Religious tests and toleration: Locke's Letter Concerning Toleration and the end of the Test Acts in 1828–29, which this law continues. Freedom of the church: the tradition, from Becket to the Oxford Movement and Kuyper's 'sphere sovereignty,' that a church must govern itself. Liberal neutrality: the modern view that public offices should carry no religious conditions at all.",
+     "sitting_id": null,
+     "sitting_match": null
+    },
+    {
+     "id": "religious-7",
+     "number": 7,
+     "headline": "Senator-elect James Talarico says ICE would pick up Joseph, reviving the debate over whether the Holy Family were refugees",
+     "summary": "Speaking at a Sugar Land, Texas, church on Sunday, Texas Senator-elect James Talarico said 'Mary and Joseph were refugees' fleeing Herod and that 'if the Holy Family came to America today, Joseph would be picked up by ICE on his way to work.' ICE replied on X that 'comparing the Holy Family to criminal illegal aliens is a choice,' and conservative pastors, Heritage Foundation president Kevin Roberts and Sen. Rick Scott pushed back.",
+     "sources": [
+      {
+       "name": "Religion News Service",
+       "url": "https://religionnews.com/2026/12/14/was-jesus-a-refugee-talaricos-comments-spark-renewed-debate-over-holy-familys-immigration-status/",
+       "archived": "https://web.archive.org/web/20261215011848/https://religionnews.com/2026/12/14/was-jesus-a-refugee-talaricos-comments-spark-renewed-debate-over-holy-familys-immigration-status/"
+      },
+      {
+       "name": "The Christian Post",
+       "url": "https://www.christianpost.com/news/talarico-ice-would-lock-up-jesus-mary-and-joseph-if-in-the-us.html",
+       "archived": "http://web.archive.org/web/20261218031700/https://www.christianpost.com/news/talarico-ice-would-lock-up-jesus-mary-and-joseph-if-in-the-us.html"
+      }
+     ],
+     "side_a": "Those who agree with Talarico point to Matthew 2, where the family flees for their lives to Egypt, and to a long tradition, from Pius XII's 1952 Exsul Familia to Pope Francis and a 2011 Southern Baptist resolution, calling the Holy Family the archetype of every refugee family. They say Christians should see Christ in today's migrants and judge enforcement by how it treats the vulnerable.",
+     "side_a_label": null,
+     "side_b": "Critics say the analogy misreads Scripture: the family traveled within the Roman Empire, obeyed the census law and returned home, and Herod was a murderous despot while ICE enforces laws passed by elected representatives. Some, like former SBC president James Merritt, accept that the family were refugees and support asylum, but say it is 'a leap across the Grand Canyon' to turn the passage into immigration policy; others called the remark mocking or blasphemous.",
+     "side_b_label": null,
+     "question_underneath": "How should love for the stranger be balanced against the duty to uphold law and borders?",
+     "thinkers_note": "Hospitality to the stranger: Leviticus 19:34, Matthew 25:35 ('I was a stranger and you welcomed me'), and Pius XII's Exsul Familia. Ordered love and the common good: Augustine's ordo amoris and Aquinas on the ruler's duty to his own people, invoked by those who stress nations' right to set borders. Romans 13: the Christian teaching that governing authorities are instituted for order, cited by critics of the comparison. Hermeneutics: the long debate, from Augustine's On Christian Doctrine onward, over drawing direct policy from biblical narrative.",
+     "sitting_id": null,
+     "sitting_match": null
+    }
+   ]
+  }
+ ]
+}
