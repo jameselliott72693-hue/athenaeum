@@ -6,7 +6,7 @@
     <atom:link href="https://jameselliott72693-hue.github.io/athenaeum/docket/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Audio editions of The Athenaeum. Each episode is one night's short sittings: the questions, and the chairs speaking from the record that was kept.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:18:38 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:18:10 GMT</lastBuildDate>
     <generator>scripts/build-podcast.js</generator>
     <itunes:author>The Athenaeum</itunes:author>
     <itunes:summary>Audio editions of The Athenaeum. Each episode is one night's short sittings.</itunes:summary>
@@ -22,6 +22,78 @@
       <link>https://jameselliott72693-hue.github.io/athenaeum/</link>
     </image>
     <podcast:guid>8d270523-e207-59da-a33b-d7bfccce0bfb</podcast:guid>
+    <item>
+      <title>Week of Dec 14 to Dec 20</title>
+      <link>https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20</link>
+      <guid isPermaLink="true">https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20</guid>
+      <pubDate>Mon, 21 Dec 2026 04:18:10 GMT</pubDate>
+      <description>&lt;p&gt;Week of Dec 14 to Dec 20&lt;/p&gt;&lt;p&gt;Drawn from the week's Discourse Reports, Monday Dec 14 to Sunday Dec 20, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.&lt;/p&gt;&lt;p&gt;Picked by prominence across the week and balance across sections: the congressional override of the veto of the Epstein records bill, the lead political story on Dec. 17; the state murder charges against a Border Patrol agent, the lead political story on Dec. 15; the Protect College Sports Act, the lead cultural story on two nights, Dec. 15 and Dec. 20; and Pope Leo XIV's peace message on military AI, the lead religious story on two nights, Dec. 15 and Dec. 17.&lt;/p&gt;&lt;p&gt;Short edition:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;strong&gt;Congress overrides Trump's veto of the Epstein Files Transparency Act II, the first override of his second term&lt;/strong&gt;&lt;br/&gt;Who should hold the secrets of the powerful: the executive that keeps them, the legislature that demands them, or the citizens and victims who seek them, and how should the public's right to know be weighed against the privacy of those caught up in an investigation?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Minnesota charges a Border Patrol agent with murder in the killing of Alex Pretti&lt;/strong&gt;&lt;br/&gt;Who guards the guardians, and when the national government and a state disagree over the use of force, whose justice should prevail?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Congress passes the Protect College Sports Act, sending a national overhaul of athlete pay and transfers to Trump&lt;/strong&gt;&lt;br/&gt;Is college sport an education to be protected or a labor market to be freed, and who should it serve first?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Pope Leo XIV's World Day of Peace message warns that military AI could make decisions in our place&lt;/strong&gt;&lt;br/&gt;Must moral responsibility for taking life remain with human beings, and can technology be directed toward peace rather than destruction?&lt;/li&gt;&lt;/ol&gt;</description>
+      <itunes:title>Week of Dec 14 to Dec 20</itunes:title>
+      <itunes:summary>Week of Dec 14 to Dec 20
+Drawn from the week's Discourse Reports, Monday Dec 14 to Sunday Dec 20, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.
+Picked by prominence across the week and balance across sections: the congressional override of the veto of the Epstein records bill, the lead political story on Dec. 17; the state murder charges against a Border Patrol agent, the lead political story on Dec. 15; the Protect College Sports Act, the lead cultural story on two nights, Dec. 15 and Dec. 20; and Pope Leo XIV's peace message on military AI, the lead religious story on two nights, Dec. 15 and Dec. 17.
+Short edition:
+
+1. Congress overrides Trump's veto of the Epstein Files Transparency Act II, the first override of his second term
+Who should hold the secrets of the powerful: the executive that keeps them, the legislature that demands them, or the citizens and victims who seek them, and how should the public's right to know be weighed against the privacy of those caught up in an investigation?
+
+2. Minnesota charges a Border Patrol agent with murder in the killing of Alex Pretti
+Who guards the guardians, and when the national government and a state disagree over the use of force, whose justice should prevail?
+
+3. Congress passes the Protect College Sports Act, sending a national overhaul of athlete pay and transfers to Trump
+Is college sport an education to be protected or a labor market to be freed, and who should it serve first?
+
+4. Pope Leo XIV's World Day of Peace message warns that military AI could make decisions in our place
+Must moral responsibility for taking life remain with human beings, and can technology be directed toward peace rather than destruction?</itunes:summary>
+      <itunes:duration>00:24:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-12-20.mp3" length="11277836" type="audio/mpeg"/>
+      <podcast:chapters url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-12-20.chapters.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20"/>
+        <psc:chapter start="00:00:35.601" title="1. Congress overrides Trump's veto of the Epstein Files Transparency Act II, the first override of his second term — Who should hold the secrets of the powerful: the executive that keeps them, the legislature that demands them, or the citizens and victims who seek them, and how should the public's right to know be weighed against the privacy of those caught up in an investigation?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20#sitting-p1"/>
+        <psc:chapter start="00:07:11.173" title="2. Minnesota charges a Border Patrol agent with murder in the killing of Alex Pretti — Who guards the guardians, and when the national government and a state disagree over the use of force, whose justice should prevail?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20#sitting-p2"/>
+        <psc:chapter start="00:13:09.389" title="3. Congress passes the Protect College Sports Act, sending a national overhaul of athlete pay and transfers to Trump — Is college sport an education to be protected or a labor market to be freed, and who should it serve first?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20#sitting-c1"/>
+        <psc:chapter start="00:18:33.408" title="4. Pope Leo XIV's World Day of Peace message warns that military AI could make decisions in our place — Must moral responsibility for taking life remain with human beings, and can technology be directed toward peace rather than destruction?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20#sitting-r1"/>
+      </psc:chapters>
+    </item>
+    <item>
+      <title>Week of Dec 7 to Dec 13</title>
+      <link>https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-13</link>
+      <guid isPermaLink="true">https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-13</guid>
+      <pubDate>Mon, 14 Dec 2026 04:28:46 GMT</pubDate>
+      <description>&lt;p&gt;Week of Dec 7 to Dec 13&lt;/p&gt;&lt;p&gt;Drawn from the week's Discourse Reports, Monday Dec 7 to Sunday Dec 13, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.&lt;/p&gt;&lt;p&gt;Picked by prominence across the week and balance across sections: the stopgap that averted a shutdown with no limits on the Iran war, the most-reported political story of the week, on three nights; the AfD's first state premiership and the marches that followed, the lead political story on two nights; Time's AI Person of the Year, the lead cultural story on Dec. 11; and the home prayer-group case at the Supreme Court, reported on two nights and the lead religious story on Dec. 10.&lt;/p&gt;&lt;p&gt;Short edition:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;strong&gt;Senate passes stopgap 82-14, averting a shutdown with no limits on the Iran war&lt;/strong&gt;&lt;br/&gt;When the legislature controls the money, does it share responsibility for a war it funds but never authorizes, and how much should it risk to force the question?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Tens of thousands march across Germany after the AfD wins its first state premiership in Saxony-Anhalt&lt;/strong&gt;&lt;br/&gt;Can a democracy protect itself from parties it considers anti-democratic without overruling the voters it exists to serve?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Time names Anthropic CEO Dario Amodei its 2026 Person of the Year&lt;/strong&gt;&lt;br/&gt;Can the people building a powerful new technology also be trusted to warn us about it and set its limits?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Supreme Court hears the case of an Orthodox Jewish man told he needed a permit to host a prayer group in his own home&lt;/strong&gt;&lt;br/&gt;Is the home a sanctuary where conscience and worship stand beyond the state's ordinary rules, or are neighbors and cities right to regulate what happens there like any other use of land?&lt;/li&gt;&lt;/ol&gt;</description>
+      <itunes:title>Week of Dec 7 to Dec 13</itunes:title>
+      <itunes:summary>Week of Dec 7 to Dec 13
+Drawn from the week's Discourse Reports, Monday Dec 7 to Sunday Dec 13, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.
+Picked by prominence across the week and balance across sections: the stopgap that averted a shutdown with no limits on the Iran war, the most-reported political story of the week, on three nights; the AfD's first state premiership and the marches that followed, the lead political story on two nights; Time's AI Person of the Year, the lead cultural story on Dec. 11; and the home prayer-group case at the Supreme Court, reported on two nights and the lead religious story on Dec. 10.
+Short edition:
+
+1. Senate passes stopgap 82-14, averting a shutdown with no limits on the Iran war
+When the legislature controls the money, does it share responsibility for a war it funds but never authorizes, and how much should it risk to force the question?
+
+2. Tens of thousands march across Germany after the AfD wins its first state premiership in Saxony-Anhalt
+Can a democracy protect itself from parties it considers anti-democratic without overruling the voters it exists to serve?
+
+3. Time names Anthropic CEO Dario Amodei its 2026 Person of the Year
+Can the people building a powerful new technology also be trusted to warn us about it and set its limits?
+
+4. Supreme Court hears the case of an Orthodox Jewish man told he needed a permit to host a prayer group in his own home
+Is the home a sanctuary where conscience and worship stand beyond the state's ordinary rules, or are neighbors and cities right to regulate what happens there like any other use of land?</itunes:summary>
+      <itunes:duration>00:24:16</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-12-13.mp3" length="11298692" type="audio/mpeg"/>
+      <podcast:chapters url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-12-13.chapters.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-13"/>
+        <psc:chapter start="00:00:33.028" title="1. Senate passes stopgap 82-14, averting a shutdown with no limits on the Iran war — When the legislature controls the money, does it share responsibility for a war it funds but never authorizes, and how much should it risk to force the question?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-13#sitting-p1"/>
+        <psc:chapter start="00:07:08.009" title="2. Tens of thousands march across Germany after the AfD wins its first state premiership in Saxony-Anhalt — Can a democracy protect itself from parties it considers anti-democratic without overruling the voters it exists to serve?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-13#sitting-p2"/>
+        <psc:chapter start="00:13:01.612" title="3. Time names Anthropic CEO Dario Amodei its 2026 Person of the Year — Can the people building a powerful new technology also be trusted to warn us about it and set its limits?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-13#sitting-c1"/>
+        <psc:chapter start="00:18:45.961" title="4. Supreme Court hears the case of an Orthodox Jewish man told he needed a permit to host a prayer group in his own home — Is the home a sanctuary where conscience and worship stand beyond the state's ordinary rules, or are neighbors and cities right to regulate what happens there like any other use of land?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-13#sitting-r1"/>
+      </psc:chapters>
+    </item>
     <item>
       <title>Week of Nov 30 to Dec 6</title>
       <link>https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-06</link>

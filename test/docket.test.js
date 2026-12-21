@@ -145,28 +145,34 @@ const kept = docket.sanitizeParagraph(
 );
 assert.ok(kept.includes('<q class="vq">A real sentence.</q>'));
 
-assert.strictEqual(index.nights[0].date, "2026-12-06");
-assert.strictEqual(index.nights[0].file, "2026-12-06.json");
-assert.strictEqual(index.nights[0].report, "2026-12-06-report.json");
-assert.strictEqual(index.nights[1].date, "2026-11-29");
-assert.strictEqual(index.nights[1].file, "2026-11-29.json");
-assert.strictEqual(index.nights[1].report, "2026-11-29-report.json");
-assert.strictEqual(index.nights[2].date, "2026-11-22");
-assert.strictEqual(index.nights[2].file, "2026-11-22.json");
-assert.strictEqual(index.nights[2].report, "2026-11-22-report.json");
-assert.strictEqual(index.nights[3].date, "2026-11-17");
-assert.strictEqual(index.nights[3].file, "2026-11-17.json");
-assert.strictEqual(index.nights[3].report, "2026-11-17-report.json");
-assert.strictEqual(index.nights[4].date, "2026-11-16");
-assert.strictEqual(index.nights[4].file, "2026-11-16.json");
-assert.strictEqual(index.nights[4].report, "2026-11-16-report.json");
-assert.strictEqual(index.nights[5].date, "2026-11-15");
-assert.strictEqual(index.nights[5].file, "2026-11-15.json");
-assert.strictEqual(index.nights[5].report, "2026-11-15-report.json");
-assert.strictEqual(index.nights[6].date, "2026-11-14");
-assert.strictEqual(index.nights[6].file, "2026-11-14.json");
-assert.strictEqual(index.nights[6].report, "2026-11-14-report.json");
-assert.strictEqual(index.nights.length, 7);
+assert.strictEqual(index.nights[0].date, "2026-12-20");
+assert.strictEqual(index.nights[0].file, "2026-12-20.json");
+assert.strictEqual(index.nights[0].report, "2026-12-20-report.json");
+assert.strictEqual(index.nights[1].date, "2026-12-13");
+assert.strictEqual(index.nights[1].file, "2026-12-13.json");
+assert.strictEqual(index.nights[1].report, "2026-12-13-report.json");
+assert.strictEqual(index.nights[2].date, "2026-12-06");
+assert.strictEqual(index.nights[2].file, "2026-12-06.json");
+assert.strictEqual(index.nights[2].report, "2026-12-06-report.json");
+assert.strictEqual(index.nights[3].date, "2026-11-29");
+assert.strictEqual(index.nights[3].file, "2026-11-29.json");
+assert.strictEqual(index.nights[3].report, "2026-11-29-report.json");
+assert.strictEqual(index.nights[4].date, "2026-11-22");
+assert.strictEqual(index.nights[4].file, "2026-11-22.json");
+assert.strictEqual(index.nights[4].report, "2026-11-22-report.json");
+assert.strictEqual(index.nights[5].date, "2026-11-17");
+assert.strictEqual(index.nights[5].file, "2026-11-17.json");
+assert.strictEqual(index.nights[5].report, "2026-11-17-report.json");
+assert.strictEqual(index.nights[6].date, "2026-11-16");
+assert.strictEqual(index.nights[6].file, "2026-11-16.json");
+assert.strictEqual(index.nights[6].report, "2026-11-16-report.json");
+assert.strictEqual(index.nights[7].date, "2026-11-15");
+assert.strictEqual(index.nights[7].file, "2026-11-15.json");
+assert.strictEqual(index.nights[7].report, "2026-11-15-report.json");
+assert.strictEqual(index.nights[8].date, "2026-11-14");
+assert.strictEqual(index.nights[8].file, "2026-11-14.json");
+assert.strictEqual(index.nights[8].report, "2026-11-14-report.json");
+assert.strictEqual(index.nights.length, 9);
 assert.ok(!dates.includes("2026-11-13"));
 assert.ok(!dates.includes("2026-11-12"));
 assert.ok(!dates.includes("2026-11-11"));
@@ -220,6 +226,26 @@ archive.nights.forEach((night) => {
   assert.ok(fs.existsSync(path.join(__dirname, "../docket", night.file)), night.file);
   assert.ok(fs.existsSync(path.join(__dirname, "../docket", night.report)), night.report);
 });
+const decemberTwentieth = JSON.parse(fs.readFileSync(path.join(__dirname, "../docket/2026-12-20.json"), "utf8"));
+assert.strictEqual(decemberTwentieth.date, "2026-12-20");
+assert.strictEqual(decemberTwentieth.date_long, "Week of Dec 14 to Dec 20");
+assert.strictEqual(decemberTwentieth.sittings.length, 10);
+assert.strictEqual(decemberTwentieth.integrity.quotes_verified, 86);
+const decemberTwentiethSections = decemberTwentieth.sittings.reduce((counts, sitting) => {
+  counts[sitting.section] = (counts[sitting.section] || 0) + 1;
+  return counts;
+}, {});
+assert.deepStrictEqual(decemberTwentiethSections, { Political: 4, Cultural: 3, Religious: 3 });
+const decemberThirteenth = JSON.parse(fs.readFileSync(path.join(__dirname, "../docket/2026-12-13.json"), "utf8"));
+assert.strictEqual(decemberThirteenth.date, "2026-12-13");
+assert.strictEqual(decemberThirteenth.date_long, "Week of Dec 7 to Dec 13");
+assert.strictEqual(decemberThirteenth.sittings.length, 10);
+assert.strictEqual(decemberThirteenth.integrity.quotes_verified, 106);
+const decemberThirteenthSections = decemberThirteenth.sittings.reduce((counts, sitting) => {
+  counts[sitting.section] = (counts[sitting.section] || 0) + 1;
+  return counts;
+}, {});
+assert.deepStrictEqual(decemberThirteenthSections, { Political: 4, Cultural: 3, Religious: 3 });
 const decemberSixth = JSON.parse(fs.readFileSync(path.join(__dirname, "../docket/2026-12-06.json"), "utf8"));
 assert.strictEqual(decemberSixth.date, "2026-12-06");
 assert.strictEqual(decemberSixth.date_long, "Week of Nov 30 to Dec 6");
@@ -435,8 +461,8 @@ const sunday = JSON.parse(fs.readFileSync(path.join(__dirname, "../docket/2026-1
 assert.strictEqual(sunday.sittings.length, 11);
 assert.ok(!sunday.sittings.some((sitting) => sitting.id === "r4"));
 const openable = docket.openableNights(index.nights, archive.nights);
-assert.strictEqual(docket.nightFromLocation({ search: "", hash: "" }, index.nights), "2026-12-06");
-assert.strictEqual(docket.nightFromLocation({ search: "", hash: "" }, openable), "2026-12-06");
+assert.strictEqual(docket.nightFromLocation({ search: "", hash: "" }, index.nights), "2026-12-20");
+assert.strictEqual(docket.nightFromLocation({ search: "", hash: "" }, openable), "2026-12-20");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-22", hash: "" }, index.nights), "");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-10-23", hash: "" }, index.nights), "");
 assert.strictEqual(docket.nightFromLocation({ search: "", hash: "#night=2026-10-22" }, index.nights), "");
@@ -488,6 +514,8 @@ assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-17", hash:
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-22", hash: "" }, index.nights), "2026-11-22");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-11-29", hash: "" }, index.nights), "2026-11-29");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-12-06", hash: "" }, index.nights), "2026-12-06");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-12-13", hash: "" }, index.nights), "2026-12-13");
+assert.strictEqual(docket.nightFromLocation({ search: "?night=2026-12-20", hash: "" }, index.nights), "2026-12-20");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=1999-01-01", hash: "" }, index.nights), "");
 assert.strictEqual(docket.nightFromLocation({ search: "?night=garbage", hash: "" }, index.nights), "");
 assert.strictEqual(docket.nightQuery({ search: "?night=1999-01-01", hash: "" }), "1999-01-01");
@@ -843,12 +871,18 @@ assert.strictEqual(docket.audioHtml(""), "");
 assert.strictEqual(docket.audioHtml(null), "");
 assert.deepStrictEqual(
   index.nights.filter((night) => night.audio).map((night) => [night.date, night.audio]),
-  [["2026-12-06", "audio/2026-12-06.mp3"], ["2026-11-29", "audio/2026-11-29.mp3"], ["2026-11-22", "audio/2026-11-22.mp3"], ["2026-11-17", "audio/2026-11-17.mp3"], ["2026-11-16", "audio/2026-11-16.mp3"], ["2026-11-15", "audio/2026-11-15.mp3"], ["2026-11-14", "audio/2026-11-14.mp3"]]
+  [["2026-12-20", "audio/2026-12-20.mp3"], ["2026-12-13", "audio/2026-12-13.mp3"], ["2026-12-06", "audio/2026-12-06.mp3"], ["2026-11-29", "audio/2026-11-29.mp3"], ["2026-11-22", "audio/2026-11-22.mp3"], ["2026-11-17", "audio/2026-11-17.mp3"], ["2026-11-16", "audio/2026-11-16.mp3"], ["2026-11-15", "audio/2026-11-15.mp3"], ["2026-11-14", "audio/2026-11-14.mp3"]]
 );
 assert.deepStrictEqual(
   archive.nights.filter((night) => night.audio).map((night) => [night.date, night.audio]),
   [["2026-11-13", "audio/2026-11-13.mp3"], ["2026-11-12", "audio/2026-11-12.mp3"], ["2026-11-11", "audio/2026-11-11.mp3"], ["2026-11-10", "audio/2026-11-10.mp3"], ["2026-11-09", "audio/2026-11-09.mp3"], ["2026-11-08", "audio/2026-11-08.mp3"]]
 );
+const decemberTwentiethAudio = fs.readFileSync(path.join(__dirname, "../docket/audio/2026-12-20.mp3"));
+assert.strictEqual(crypto.createHash("md5").update(decemberTwentiethAudio).digest("hex"), "b8dca544dcef6e701dfc4a660c7c60a5");
+assert.strictEqual(decemberTwentiethAudio.length, 11277836);
+const decemberThirteenthAudio = fs.readFileSync(path.join(__dirname, "../docket/audio/2026-12-13.mp3"));
+assert.strictEqual(crypto.createHash("md5").update(decemberThirteenthAudio).digest("hex"), "6d5c1ddfd4ee41a4e90299c3b1625d6f");
+assert.strictEqual(decemberThirteenthAudio.length, 11298692);
 const decemberSixthAudio = fs.readFileSync(path.join(__dirname, "../docket/audio/2026-12-06.mp3"));
 assert.strictEqual(crypto.createHash("md5").update(decemberSixthAudio).digest("hex"), "6bd988344496c70c28952670a5810984");
 assert.strictEqual(decemberSixthAudio.length, 10902020);

@@ -1,0 +1,34 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run every test file
+        run: |
+          set -euo pipefail
+          found=0
+          for file in test/*.js; do
+            if [ ! -f "$file" ]; then
+              continue
+            fi
+            found=1
+            echo "node $file"
+            node "$file"
+          done
+          if [ "$found" -eq 0 ]; then
+            echo "No test files in test/" >&2
+            exit 1
+          fi
