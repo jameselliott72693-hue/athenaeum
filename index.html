@@ -30,7 +30,7 @@
       <div>
         <p class="kicker">A reading room</p>
         <h1>The Athenaeum</h1>
-        <p class="lede">Choose a table. Seat who you want. Each chair answers from his writings, or sits out when the shelf has nothing on the point.</p>
+        <p class="lede">Choose a table, or send a story through the tradition rooms. Each chair answers from his writings, or sits out when the shelf has nothing on the point.</p>
       </div>
     </div>
     <div class="header-tools">
@@ -51,6 +51,7 @@
     </div>
     <nav class="site-nav" aria-label="Site">
       <a href="index.html" aria-current="page">The room</a>
+      <a href="rooms.html">Tradition rooms</a>
       <a href="docket.html">Tonight's docket</a>
       <a href="thinkers.html">Thinkers</a>
       <a href="encounters.html">Further encounters</a>
@@ -60,6 +61,14 @@
   </header>
 
   <main id="content" tabindex="-1">
+    <section class="rooms-callout pane" aria-labelledby="rooms-callout-heading">
+      <div>
+        <p class="kicker">Tradition rooms</p>
+        <h2 id="rooms-callout-heading">Find the chair who can speak</h2>
+        <p class="lede">Submit stories or discourses to a room. The room ranks its thinkers from their books, names an optimal chair, and can seat the chosen representatives at the open table.</p>
+      </div>
+      <a class="solid-link" href="rooms.html">Open the tradition rooms</a>
+    </section>
     <section class="hub" aria-labelledby="hub-heading">
       <p class="kicker">Choose a table</p>
       <h2 id="hub-heading">One tradition, or an open table</h2>
@@ -228,6 +237,7 @@
   <script src="store.js"></script>
   <script src="seating.js"></script>
   <script src="share.js"></script>
+  <script src="rooms.js"></script>
   <script src="keys.js"></script>
   <script src="reader.js"></script>
   <script src="encounters.js"></script>
