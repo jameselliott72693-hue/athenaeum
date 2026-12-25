@@ -191,7 +191,8 @@
       return `<button type="button" class="hub-card" data-table="${esc(t.id)}" aria-pressed="${on ? "true" : "false"}">
         <span class="kicker">${esc(t.tradition)}</span>
         <strong>${esc(t.name)}</strong>
-        <span class="meta">${n} chairs</span>
+        <span class="meta">${esc(t.blurb || "")}</span>
+        <span class="hub-count">${n} chairs</span>
       </button>`;
     }).join("");
   }
@@ -2276,6 +2277,23 @@
     if (typeof savedTable === "string" && tableById(savedTable) && state.seated.every((id) => onTable(byId(id), savedTable))) {
       state.tableFilter = savedTable;
     } else if (state.seated.length) state.tableFilter = inferTable(state.seated);
+    const Rooms = window.AthenaeumRooms;
+    const fromRooms = new URLSearchParams(location.search).get("fromRooms");
+    const brought = fromRooms && Rooms ? Rooms.readBring(localStorage) : null;
+    if (brought && Array.isArray(brought.ids)) {
+      const ids = brought.ids.filter((id) => byId(id));
+      const mixed = tableById("mixed");
+      const min = mixed && mixed.limits ? mixed.limits.min : 2;
+      const max = mixed && mixed.limits ? mixed.limits.hardMax : 12;
+      if (ids.length >= min && ids.length <= max) {
+        state.tableFilter = "mixed";
+        state.seated = ids;
+        saveJson("athenaeum.seated", state.seated);
+        saveJson("athenaeum.table", state.tableFilter);
+        if (brought.topic) saveJson("athenaeum.draft", { topic: brought.topic, brief: brought.brief || "" });
+      }
+      Rooms.clearBring(localStorage);
+    }
     await migrateLocalHistory();
     state.minutes = (await Store.all("sittings")).filter((m) => m && m.topic);
     state.seatings = await Store.all("seatings");
@@ -2304,6 +2322,7 @@
     bind();
     renderRoster();
     renderTable();
+    if (brought && subjectText().length >= 3) scheduleScore();
     renderShelf();
     renderSeatings();
     renderBookmarks();
