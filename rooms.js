@@ -193,8 +193,8 @@
 
   function compareRank(a, b) {
     if (b.speaks !== a.speaks) return Number(b.speaks) - Number(a.speaks);
-    if (b.overall !== a.overall) return b.overall - a.overall;
     if (b.speaksOn !== a.speaksOn) return b.speaksOn - a.speaksOn;
+    if (b.overall !== a.overall) return b.overall - a.overall;
     return String(a.name || a.id).localeCompare(String(b.name || b.id));
   }
 

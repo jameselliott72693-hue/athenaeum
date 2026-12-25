@@ -99,6 +99,9 @@ two.ranked.forEach((row) => {
   assert.strictEqual(row.perStory.length, 2);
 });
 assert.ok(two.speakers.length >= 1);
+if (two.ranked.some((row) => row.speaksOn === 2)) {
+  assert.strictEqual(two.optimal.speaksOn, 2, "the optimal chair should cover as many submitted pieces as the room can");
+}
 
 const silent = rooms.rankRoom({
   table: christian,
