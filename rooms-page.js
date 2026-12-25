@@ -91,7 +91,6 @@
     return rows.map((row) => {
       const place = `${esc(row.work)}${row.loc ? ", " + esc(row.loc) : ""}`;
       if (row.quoted) {
-        const mark = row.fromText ? "From the full text. " : "";
         return `<li><span class="meta">${esc(row.kind)}.</span> ${place}: “${esc(row.claim)}”</li>`;
       }
       return `<li><span class="meta">Summary, not a quotation.</span> ${place}: ${esc(row.claim)}</li>`;
@@ -152,7 +151,7 @@
         <span class="kicker">${esc(room.tradition)}</span>
         <strong>${esc(room.name)}</strong>
         <span class="meta">${esc(room.blurb)}</span>
-        <span class="room-card-foot">${esc(note)} · ${esc(pickLabel(room.id))}</span>
+        <span class="room-card-foot">${esc(pickLabel(room.id))}</span>
       </a>`;
     }).join("");
   }
@@ -181,17 +180,20 @@
     }
     const row = ranking.optimal;
     const person = row.thinker || byId(row.id);
+    const pick = state.picks[ranking.roomId];
+    const accepted = pick && pick.action === "accept";
     panel.innerHTML = `<p class="kicker">Optimal thinker</p>
       <div class="optimal-head">
         ${person ? `<img class="avatar" src="${esc(person.portrait)}" alt="" width="64" height="64" />` : ""}
         <div>
           <h3>${esc(row.name)}</h3>
           <p class="meta">Overall relevance ${esc(String(Math.round(row.overall * 10) / 10))} across ${row.perStory.length} submitted ${row.perStory.length === 1 ? "piece" : "pieces"} · speaks on ${row.speaksOn}</p>
+          ${accepted ? `<p class="meta">Accepted for this room.</p>` : ""}
         </div>
       </div>
       <p class="hint">The ranking uses the same shelf scores as the reading room: curated cards, then passages from the public-domain books when the index is loaded.</p>
       <div class="row-btns">
-        <button type="button" class="solid" data-accept="${esc(ranking.roomId)}">Accept ${esc(row.name)}</button>
+        <button type="button" class="solid" data-accept="${esc(ranking.roomId)}">${accepted ? "Accepted" : `Accept ${esc(row.name)}`}</button>
         <button type="button" data-skip="${esc(ranking.roomId)}">Skip this room</button>
       </div>
       <p class="kicker">Per story</p>

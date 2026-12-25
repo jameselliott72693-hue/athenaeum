@@ -30,8 +30,8 @@
     if (!story) return "";
     const title = String(story.title || "").trim();
     const text = String(story.text || "").trim();
-    if (title && text && text.indexOf(title) !== 0) return `${title} ${text}`.trim();
-    return (text || title).trim();
+    if (text.length >= 3) return text;
+    return title;
   }
 
   function usableStories(stories) {
@@ -77,7 +77,7 @@
 
   function distinctiveWords(text) {
     const stop = new Set("a an the of to and or in on for with by from that this it is be as at into over than not no its his her their our your should would could may might must will shall about against under between what who when where which how ever they them take ask whether have has been was were are".split(" "));
-    const generic = new Set("importance shared society social people human moral compass good life man men city state thing things make made public order common just only really very more most such".split(" "));
+    const generic = new Set("importance shared society social people human moral compass good life man men city state thing things make made public order common just only really very more most such every become require near ground".split(" "));
     return [...new Set(String(text || "").toLowerCase().match(/[a-z]{4,}/g) || [])].filter((w) => !stop.has(w) && !generic.has(w));
   }
 
@@ -89,11 +89,16 @@
     Object.keys(lexicon).forEach((topic) => {
       if ((lexicon[topic] || []).some((key) => wordIn(text, key))) topics.push(topic);
     });
-    const hitTopics = ((match && match.hitTopics) || entry.topics || []).filter((topic) => topics.includes(topic));
-    if (hitTopics.length) return true;
+    const hitTopics = ((match && match.hitTopics) || []).filter((topic) => topics.includes(topic));
+    const cardTopics = (entry.topics || []).filter((topic) => topics.includes(topic));
     const hits = distinctiveWords(text).filter((word) => wordIn(blob, word));
     if ((match && match.lexical || []).length) return true;
-    if (topics.length) return hits.length > 0;
+    if (entry.fromText) {
+      if (topics.length) return hitTopics.length > 0 && (distinctiveWords(text).length === 0 || hits.length >= 2);
+      return hits.length >= 2;
+    }
+    if (hitTopics.length || cardTopics.length) return true;
+    if (topics.length) return hits.length >= 1;
     return hits.length >= 2;
   }
 
@@ -150,7 +155,15 @@
         hits: scored.hits || matches.length,
         topics: scored.topics || [],
         matches,
-        evidence: matches.slice(0, 4).map(evidenceOf)
+        evidence: matches.slice().sort((a, b) => {
+          const at = (a.hitTopics || []).length;
+          const bt = (b.hitTopics || []).length;
+          if (bt !== at) return bt - at;
+          const ac = a.entry && a.entry.fromText ? 1 : 0;
+          const bc = b.entry && b.entry.fromText ? 1 : 0;
+          if (ac !== bc) return ac - bc;
+          return (b.score || 0) - (a.score || 0);
+        }).slice(0, 4).map(evidenceOf)
       };
     });
     const overall = perStory.reduce((n, row) => n + row.score, 0);
