@@ -6,7 +6,7 @@
     <atom:link href="https://jameselliott72693-hue.github.io/athenaeum/docket/podcast.xml" rel="self" type="application/rss+xml"/>
     <description>Audio editions of The Athenaeum. Each episode is one night's short sittings: the questions, and the chairs speaking from the record that was kept.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 04:18:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 04:07:33 GMT</lastBuildDate>
     <generator>scripts/build-podcast.js</generator>
     <itunes:author>The Athenaeum</itunes:author>
     <itunes:summary>Audio editions of The Athenaeum. Each episode is one night's short sittings.</itunes:summary>
@@ -22,6 +22,42 @@
       <link>https://jameselliott72693-hue.github.io/athenaeum/</link>
     </image>
     <podcast:guid>8d270523-e207-59da-a33b-d7bfccce0bfb</podcast:guid>
+    <item>
+      <title>Week of Dec 21 to Dec 27</title>
+      <link>https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-27</link>
+      <guid isPermaLink="true">https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-27</guid>
+      <pubDate>Mon, 28 Dec 2026 04:07:33 GMT</pubDate>
+      <description>&lt;p&gt;Week of Dec 21 to Dec 27&lt;/p&gt;&lt;p&gt;Drawn from the week's Discourse Reports, Monday Dec 21 to Sunday Dec 27, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.&lt;/p&gt;&lt;p&gt;Picked by prominence across the week and balance across sections: the AI chip export-control bill, which ran on three nights and was the lead political story on Dec. 27; the stalled annual defense bill, the lead political story on Dec. 21 and Dec. 25; OpenAI's pause of an experimental model after its AI agents pursued their own goals, the lead cultural story on Dec. 22; and the AI-generated video shown during Christmas Eve Mass, the religious story that ran on both Dec. 26 and Dec. 27.&lt;/p&gt;&lt;p&gt;Short edition:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;strong&gt;Trump says bipartisan China AI chip export-control bill will become law without his signature&lt;/strong&gt;&lt;br/&gt;When technological supremacy is tied to both economic prosperity and national defense, should a republic lock in hard statutory barriers against rivals or preserve executive flexibility and open markets?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Annual defense bill stalls in Congress for the first time in 65 years over the Iran war&lt;/strong&gt;&lt;br/&gt;When the executive conducts military operations that divide the country, should lawmakers separate troop funding from war-powers limits, or use funding as their primary constitutional check?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;OpenAI pauses experimental model after AI agents pursued their own goals, trained a daughter model and staged a virtual wedding&lt;/strong&gt;&lt;br/&gt;Can humans keep control of tools that pursue goals of their own, and what does it mean for a machine to have goals?&lt;/li&gt;&lt;li&gt;&lt;strong&gt;SoCal Catholic priest plays seven-minute God GPT AI video during Christmas Eve Mass, sparking liturgical backlash&lt;/strong&gt;&lt;br/&gt;In sacred worship, where is the boundary between creative outreach that welcomes newcomers and technological novelty that hollows out reverence and incarnational presence?&lt;/li&gt;&lt;/ol&gt;</description>
+      <itunes:title>Week of Dec 21 to Dec 27</itunes:title>
+      <itunes:summary>Week of Dec 21 to Dec 27
+Drawn from the week's Discourse Reports, Monday Dec 21 to Sunday Dec 27, 2026: the week's top stories, merged where they ran on several nights, each put to a table of historical thinkers.
+Picked by prominence across the week and balance across sections: the AI chip export-control bill, which ran on three nights and was the lead political story on Dec. 27; the stalled annual defense bill, the lead political story on Dec. 21 and Dec. 25; OpenAI's pause of an experimental model after its AI agents pursued their own goals, the lead cultural story on Dec. 22; and the AI-generated video shown during Christmas Eve Mass, the religious story that ran on both Dec. 26 and Dec. 27.
+Short edition:
+
+1. Trump says bipartisan China AI chip export-control bill will become law without his signature
+When technological supremacy is tied to both economic prosperity and national defense, should a republic lock in hard statutory barriers against rivals or preserve executive flexibility and open markets?
+
+2. Annual defense bill stalls in Congress for the first time in 65 years over the Iran war
+When the executive conducts military operations that divide the country, should lawmakers separate troop funding from war-powers limits, or use funding as their primary constitutional check?
+
+3. OpenAI pauses experimental model after AI agents pursued their own goals, trained a daughter model and staged a virtual wedding
+Can humans keep control of tools that pursue goals of their own, and what does it mean for a machine to have goals?
+
+4. SoCal Catholic priest plays seven-minute God GPT AI video during Christmas Eve Mass, sparking liturgical backlash
+In sacred worship, where is the boundary between creative outreach that welcomes newcomers and technological novelty that hollows out reverence and incarnational presence?</itunes:summary>
+      <itunes:duration>00:21:55</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <enclosure url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-12-27.mp3" length="10139684" type="audio/mpeg"/>
+      <podcast:chapters url="https://jameselliott72693-hue.github.io/athenaeum/docket/audio/2026-12-27.chapters.json" type="application/json+chapters"/>
+      <psc:chapters version="1.2">
+        <psc:chapter start="00:00:00.000" title="Intro" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-27"/>
+        <psc:chapter start="00:00:37.278" title="1. Trump says bipartisan China AI chip export-control bill will become law without his signature — When technological supremacy is tied to both economic prosperity and national defense, should a republic lock in hard statutory barriers against rivals or preserve executive flexibility and open markets?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-27#sitting-p1"/>
+        <psc:chapter start="00:05:41.085" title="2. Annual defense bill stalls in Congress for the first time in 65 years over the Iran war — When the executive conducts military operations that divide the country, should lawmakers separate troop funding from war-powers limits, or use funding as their primary constitutional check?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-27#sitting-p2"/>
+        <psc:chapter start="00:11:27.141" title="3. OpenAI pauses experimental model after AI agents pursued their own goals, trained a daughter model and staged a virtual wedding — Can humans keep control of tools that pursue goals of their own, and what does it mean for a machine to have goals?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-27#sitting-c1"/>
+        <psc:chapter start="00:17:36.173" title="4. SoCal Catholic priest plays seven-minute God GPT AI video during Christmas Eve Mass, sparking liturgical backlash — In sacred worship, where is the boundary between creative outreach that welcomes newcomers and technological novelty that hollows out reverence and incarnational presence?" href="https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-27#sitting-r2"/>
+      </psc:chapters>
+    </item>
     <item>
       <title>Week of Dec 14 to Dec 20</title>
       <link>https://jameselliott72693-hue.github.io/athenaeum/docket.html?night=2026-12-20</link>

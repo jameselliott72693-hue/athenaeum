@@ -1,6 +1,13 @@
 {
   "nights": [
     {
+      "date": "2026-12-27",
+      "label": "Week of Dec 21 to Dec 27",
+      "file": "2026-12-27.json",
+      "report": "2026-12-27-report.json",
+      "audio": "audio/2026-12-27.mp3"
+    },
+    {
       "date": "2026-12-20",
       "label": "Week of Dec 14 to Dec 20",
       "file": "2026-12-20.json",
