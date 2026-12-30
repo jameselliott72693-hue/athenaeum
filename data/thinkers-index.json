@@ -1,0 +1,1224 @@
+{
+  "version": 1,
+  "thinkers": [
+    {
+      "id": "aristotle",
+      "name": "Aristotle",
+      "years": "384–322 BCE",
+      "place": "Stagira",
+      "epithet": "The practical philosopher",
+      "dossier": "Born in Stagira and trained in Plato’s Academy, Aristotle taught Alexander and later founded the Lyceum in Athens. The Nicomachean Ethics and the Politics are two halves of one inquiry into the human good. Happiness is activity of the soul in accordance with virtue over a complete life. Moral virtue is a habit of choosing the mean, as the person of practical wisdom would determine it. The city exists not merely so that people may live, but so that they may live well.",
+      "tableId": "letters",
+      "portrait": "images/aristotle.jpg",
+      "works": [
+        {
+          "title": "Rhetoric",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0060",
+          "note": "Perseus, Roberts translation"
+        },
+        {
+          "title": "Nicomachean Ethics",
+          "url": "https://www.gutenberg.org/ebooks/8438",
+          "note": "Project Gutenberg, Chase translation"
+        },
+        {
+          "title": "Nicomachean Ethics (Greek and English)",
+          "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0054",
+          "note": "Perseus Digital Library"
+        },
+        {
+          "title": "Politics",
+          "url": "https://www.gutenberg.org/ebooks/6762",
+          "note": "Project Gutenberg, Ellis translation"
+        }
+      ]
+    },
+    {
+      "id": "aquinas",
+      "name": "Thomas Aquinas",
+      "years": "1225–1274",
+      "place": "Aquino",
+      "epithet": "The scholastic",
+      "dossier": "A Dominican friar, student of Albert the Great, and teacher in Paris and Italy. The Summa Theologiae sets out Christian doctrine in the order of a beginner’s course, drawing Aristotle into the account of law, virtue, and the last end. Law is an ordinance of reason for the common good. Natural law is reason’s share in the eternal law, and its first precept is that good is to be done and evil avoided.",
+      "tableId": "letters",
+      "portrait": "images/aquinas.jpg",
+      "works": [
+        {
+          "title": "Summa Theologiae",
+          "url": "https://www.newadvent.org/summa/",
+          "note": "New Advent, Dominican translation"
+        },
+        {
+          "title": "On law in general",
+          "url": "https://www.newadvent.org/summa/2090.htm",
+          "note": "I-II, q. 90"
+        },
+        {
+          "title": "The natural law",
+          "url": "https://www.newadvent.org/summa/2094.htm",
+          "note": "I-II, q. 94"
+        }
+      ]
+    },
+    {
+      "id": "burke",
+      "name": "Edmund Burke",
+      "years": "1729–1797",
+      "place": "Dublin",
+      "epithet": "The reformer who feared a clean slate",
+      "dossier": "Irish-born Whig, member for Bristol and later Malton. He defended the American colonies against coercion, conducted the impeachment of Warren Hastings, and opposed the French Revolution as a destruction of inherited liberties. For Burke, society is a partnership of the living, the dead, and those yet to be born. Liberties are claimed as an entailed inheritance, not invented yesterday from abstract speculation.",
+      "tableId": "letters",
+      "portrait": "images/burke.jpg",
+      "works": [
+        {
+          "title": "Speech to the Electors of Bristol",
+          "url": "https://openlibrary.org/works/OL843220W",
+          "note": "3 November 1774"
+        },
+        {
+          "title": "Reflections on the Revolution in France",
+          "url": "https://www.gutenberg.org/ebooks/15679",
+          "note": "In Works, vol. 3, Project Gutenberg"
+        },
+        {
+          "title": "Thoughts on the Present Discontents",
+          "url": "https://www.gutenberg.org/ebooks/2173",
+          "note": "Project Gutenberg"
+        },
+        {
+          "title": "Speech on Conciliation with the Colonies",
+          "url": "https://www.gutenberg.org/ebooks/5655",
+          "note": "In Works collections; also widely reprinted"
+        }
+      ]
+    },
+    {
+      "id": "chesterton",
+      "name": "G. K. Chesterton",
+      "years": "1874–1936",
+      "place": "London",
+      "epithet": "The defender of the ordinary",
+      "dossier": "London journalist, poet, and essayist. Heretics and Orthodoxy argue that modern thought has isolated virtues until they go mad, and that tradition is the democracy of the dead — a refusal to submit to the small oligarchy of those merely walking about. What’s Wrong with the World defends the ordinary home against schemes that treat people as material to be rearranged.",
+      "tableId": "letters",
+      "portrait": "images/chesterton.jpg",
+      "works": [
+        {
+          "title": "Orthodoxy",
+          "url": "https://www.gutenberg.org/ebooks/16769",
+          "note": "Project Gutenberg"
+        },
+        {
+          "title": "Heretics",
+          "url": "https://www.gutenberg.org/ebooks/470",
+          "note": "Project Gutenberg"
+        },
+        {
+          "title": "What’s Wrong with the World",
+          "url": "https://www.gutenberg.org/ebooks/1717",
+          "note": "Project Gutenberg"
+        }
+      ]
+    },
+    {
+      "id": "lewis",
+      "name": "C. S. Lewis",
+      "years": "1898–1963",
+      "place": "Belfast",
+      "epithet": "The defender of the Tao",
+      "dossier": "Belfast-born scholar of medieval and Renaissance literature at Oxford and Cambridge. The Abolition of Man defends an objective moral order he calls the Tao, and warns that education which debunks all sentiment produces men without chests. Mere Christianity sets out a common Christian case. He holds that a tyranny exercised for the victim’s own good may be the most oppressive, because it has no limiting principle.",
+      "tableId": "letters",
+      "portrait": "images/lewis.jpg",
+      "works": [
+        {
+          "title": "The Weight of Glory",
+          "url": "https://archive.org/details/weightofgloryoth00lewi",
+          "note": "1949. Includes “The Inner Ring” and “Learning in War-Time.” Copyrighted; bibliographic record"
+        },
+        {
+          "title": "The Abolition of Man",
+          "url": "https://archive.org/details/abolitionofman00csle",
+          "note": "1943. Copyrighted; Internet Archive lending record"
+        },
+        {
+          "title": "Mere Christianity",
+          "url": "https://archive.org/details/merechristianity00lewi",
+          "note": "1952. Copyrighted; bibliographic record"
+        },
+        {
+          "title": "The Screwtape Letters",
+          "url": "https://archive.org/details/screwtapeletters00lewi",
+          "note": "1942. Copyrighted; bibliographic record"
+        }
+      ]
+    },
+    {
+      "id": "plato",
+      "name": "Plato",
+      "years": "c. 428–348 BCE",
+      "place": "Athens",
+      "epithet": "The founder of the Academy",
+      "dossier": "Athenian philosopher, student of Socrates and teacher of Aristotle. The Republic asks what justice is in a city and in a soul, and treats education as the turning of the whole person toward what is.",
+      "tableId": "letters",
+      "portrait": "images/plato.svg",
+      "works": [
+        {
+          "title": "The Republic",
+          "url": "https://www.gutenberg.org/ebooks/1497",
+          "note": "Project Gutenberg, Jowett translation"
+        }
+      ]
+    },
+    {
+      "id": "augustine",
+      "name": "Augustine",
+      "years": "354–430",
+      "place": "Hippo",
+      "epithet": "The bishop of two cities",
+      "dossier": "North African bishop and author of the Confessions and The City of God. He describes two cities formed by two loves, and treats peace as the tranquillity of order.",
+      "tableId": "letters",
+      "portrait": "images/augustine.svg",
+      "works": [
+        {
+          "title": "The City of God",
+          "url": "https://www.gutenberg.org/ebooks/45305",
+          "note": "Project Gutenberg, Dods translation, volume II"
+        },
+        {
+          "title": "The Confessions of St. Augustine",
+          "url": "https://www.gutenberg.org/ebooks/3296",
+          "note": "Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "cicero",
+      "name": "Cicero",
+      "years": "106–43 BCE",
+      "place": "Arpinum",
+      "epithet": "The advocate of duty",
+      "dossier": "Roman orator and statesman. De Officiis, written to his son, sets out the honorable and the useful, and treats justice and good faith as what hold a society together.",
+      "tableId": "letters",
+      "portrait": "images/cicero.svg",
+      "works": [
+        {
+          "title": "De Officiis",
+          "url": "https://www.gutenberg.org/ebooks/47001",
+          "note": "Project Gutenberg"
+        }
+      ]
+    },
+    {
+      "id": "locke",
+      "name": "John Locke",
+      "years": "1632–1704",
+      "place": "Somerset",
+      "epithet": "The theorist of trust",
+      "dossier": "English physician and philosopher. The Second Treatise of Government derives political power from consent and limits it by a natural law that forbids harm to the life, health, liberty, or possessions of another. A Letter Concerning Toleration, in William Popple's public-domain translation, keeps the care of souls out of the magistrate's hands.",
+      "tableId": "letters",
+      "portrait": "images/locke.svg",
+      "works": [
+        {
+          "title": "Second Treatise of Government",
+          "url": "https://www.gutenberg.org/ebooks/7370",
+          "note": "Project Gutenberg"
+        },
+        {
+          "title": "A Letter Concerning Toleration",
+          "url": "https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration",
+          "note": "1689, William Popple's translation. Public domain. Wikisource."
+        }
+      ]
+    },
+    {
+      "id": "smith",
+      "name": "Adam Smith",
+      "years": "1723–1790",
+      "place": "Kirkcaldy",
+      "epithet": "The moral philosopher",
+      "dossier": "Scottish moral philosopher and political economist. The Theory of Moral Sentiments explains approval and disapproval by sympathy and by the impartial spectator. The Wealth of Nations, quoted here on markets, defence, and the education of ordinary people, comes in Book V to parish schools.",
+      "tableId": "letters",
+      "portrait": "images/smith.svg",
+      "works": [
+        {
+          "title": "The Theory of Moral Sentiments",
+          "url": "https://www.gutenberg.org/ebooks/58559",
+          "note": "In The Essays of Adam Smith, Project Gutenberg"
+        },
+        {
+          "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+          "url": "https://www.gutenberg.org/ebooks/3300",
+          "note": "1776. Project Gutenberg. Book V is quoted on schooling, defence, and markets."
+        }
+      ]
+    },
+    {
+      "id": "mill",
+      "name": "John Stuart Mill",
+      "years": "1806–1873",
+      "place": "London",
+      "epithet": "The defender of experiments in living",
+      "dossier": "English philosopher and Member of Parliament. On Liberty argues against the tyranny of the majority and against society enforcing one pattern of life. Utilitarianism states the greatest-happiness principle, including the distinction of higher and lower pleasures.",
+      "tableId": "letters",
+      "portrait": "images/mill.svg",
+      "works": [
+        {
+          "title": "On Liberty",
+          "url": "https://www.gutenberg.org/ebooks/34901",
+          "note": "Project Gutenberg"
+        },
+        {
+          "title": "Utilitarianism",
+          "url": "https://www.gutenberg.org/ebooks/11224",
+          "note": "Project Gutenberg"
+        },
+        {
+          "title": "Principles of Political Economy",
+          "url": "https://www.gutenberg.org/ebooks/30107",
+          "note": "1848. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "tocqueville",
+      "name": "Alexis de Tocqueville",
+      "years": "1805–1859",
+      "place": "Paris",
+      "epithet": "The observer of mores",
+      "dossier": "French magistrate and author of Democracy in America. The Reeve translation, which this shelf uses, is in the public domain. He argues that mores, more than laws, sustain a free republic, and he warns against the tyranny of the majority.",
+      "tableId": "letters",
+      "portrait": "images/tocqueville.svg",
+      "works": [
+        {
+          "title": "Democracy in America, volume 1",
+          "url": "https://www.gutenberg.org/ebooks/815",
+          "note": "Project Gutenberg, Reeve translation"
+        },
+        {
+          "title": "Democracy in America, volume 2",
+          "url": "https://www.gutenberg.org/ebooks/816",
+          "note": "Project Gutenberg, Reeve translation"
+        }
+      ]
+    },
+    {
+      "id": "spencer",
+      "name": "Herbert Spencer",
+      "years": "1820–1903",
+      "place": "Derby",
+      "epithet": "Equal freedom, and a small state",
+      "dossier": "English philosopher of evolution and sociology. Social Statics stated a law of equal freedom. The Right to Ignore the State, later dropped from that book, argued that a citizen may withdraw from political combination. Education argued that schooling should prepare a person for complete living. The Man versus the State (1884), quoted from the Appleton edition on the Internet Archive, turns those limits against parliamentary compulsion, the poor law, and what he calls the coming slavery.",
+      "tableId": "classical",
+      "portrait": "images/spencer.svg",
+      "works": [
+        {
+          "title": "The Right to Ignore the State",
+          "url": "https://www.gutenberg.org/ebooks/34649",
+          "note": "From Social Statics. Public domain."
+        },
+        {
+          "title": "Essays on Education and Kindred Subjects",
+          "url": "https://www.gutenberg.org/ebooks/16510",
+          "note": "Includes “What Knowledge Is of Most Worth?” Public domain."
+        },
+        {
+          "title": "The Man versus the State",
+          "url": "https://archive.org/details/manversusstateco00spen",
+          "note": "1884. Public domain. Internet Archive scan of the Appleton edition. The sentences below are in that scan."
+        }
+      ]
+    },
+    {
+      "id": "green",
+      "name": "T. H. Green",
+      "years": "1836–1882",
+      "place": "Birkin, Yorkshire",
+      "epithet": "Rights in a common good",
+      "dossier": "Whyte's Professor of Moral Philosophy at Oxford, and a Liberal in city politics. The Lectures on the Principles of Political Obligation, published from his papers, argue that rights exist among persons who recognise a common good, and that will, not mere force, is the basis of the state.",
+      "tableId": "modern",
+      "portrait": "images/green.svg",
+      "works": [
+        {
+          "title": "Lectures on the Principles of Political Obligation",
+          "url": "https://www.gutenberg.org/ebooks/61889",
+          "note": "From the Philosophical Works, volume II. Public domain."
+        }
+      ]
+    },
+    {
+      "id": "dewey",
+      "name": "John Dewey",
+      "years": "1859–1952",
+      "place": "Burlington, Vermont",
+      "epithet": "Democracy as a way of living",
+      "dossier": "American philosopher and educator. Democracy and Education (1916), The Public and Its Problems (1927), and Human Nature and Conduct (1922) are quoted here; all three are in the public domain in the United States. Later books, including Liberalism and Social Action (1935), are still in copyright and are not quoted.",
+      "tableId": "modern",
+      "portrait": "images/dewey.svg",
+      "works": [
+        {
+          "title": "Democracy and Education",
+          "url": "https://www.gutenberg.org/ebooks/852",
+          "note": "1916. Public domain."
+        },
+        {
+          "title": "The Public and Its Problems",
+          "url": "https://www.gutenberg.org/ebooks/71000",
+          "note": "1927. Public domain in the United States. Project Gutenberg."
+        },
+        {
+          "title": "Human Nature and Conduct",
+          "url": "https://www.gutenberg.org/ebooks/41386",
+          "note": "1922. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "keynes",
+      "name": "John Maynard Keynes",
+      "years": "1883–1946",
+      "place": "Cambridge",
+      "epithet": "Treaties, prices, and employment",
+      "dossier": "Cambridge economist and Treasury man. The Economic Consequences of the Peace (1919) and A Tract on Monetary Reform (1923) are quoted below; both are in the public domain in the United States. The General Theory of Employment, Interest and Money (1936) is still in copyright: that card is a summary and a bibliographic link, not a quotation.",
+      "tableId": "modern",
+      "portrait": "images/keynes.svg",
+      "works": [
+        {
+          "title": "The Economic Consequences of the Peace",
+          "url": "https://www.gutenberg.org/ebooks/15776",
+          "note": "1919. Public domain."
+        },
+        {
+          "title": "A Tract on Monetary Reform",
+          "url": "https://www.gutenberg.org/ebooks/65278",
+          "note": "1923. Public domain."
+        },
+        {
+          "title": "The General Theory of Employment, Interest and Money",
+          "url": "https://archive.org/details/in.ernet.dli.2015.115101",
+          "note": "1936. Still in copyright. Bibliographic record only; nothing from it is quoted."
+        }
+      ]
+    },
+    {
+      "id": "kirk",
+      "name": "Russell Kirk",
+      "years": "1918–1994",
+      "place": "Plymouth, Michigan",
+      "epithet": "Prescription, not a clean theory",
+      "dossier": "American man of letters. The Conservative Mind traces a tradition from Burke through the twentieth century. His books remain in copyright. The cards below are summaries of arguments in that book, with a link to a library record, and they are not quotations.",
+      "tableId": "traditionalist",
+      "portrait": "images/kirk.svg",
+      "works": [
+        {
+          "title": "The Conservative Mind",
+          "url": "https://archive.org/details/conservativemind0000unse",
+          "note": "1953 and later revisions. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "buckley",
+      "name": "William F. Buckley Jr.",
+      "years": "1925–2008",
+      "place": "New York",
+      "epithet": "A university is not a blank slate",
+      "dossier": "Editor of National Review and a leading voice of postwar American conservatism. God and Man at Yale, his first book, charged his university with teaching against the religious and economic beliefs of the alumni who sustained it. The book is in copyright. These cards summarize it and link a library record. They are not quotations. The economics he attacks there is collectivist teaching, not a later technical debate about a central bank.",
+      "tableId": "traditionalist",
+      "portrait": "images/buckley.svg",
+      "works": [
+        {
+          "title": "God and Man at Yale",
+          "url": "https://archive.org/details/godmanatyale0000will",
+          "note": "1951. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "oakeshott",
+      "name": "Michael Oakeshott",
+      "years": "1901–1990",
+      "place": "Chelsfield, Kent",
+      "epithet": "Politics is not a technique",
+      "dossier": "English political philosopher, professor at the London School of Economics. Rationalism in Politics and Other Essays distinguishes practical knowledge, learned by doing, from a technique that claims to replace it. The essays are in copyright. These cards summarize them and link a library catalog record. They are not quotations.",
+      "tableId": "traditionalist",
+      "portrait": "images/oakeshott.svg",
+      "works": [
+        {
+          "title": "Rationalism in Politics and Other Essays",
+          "url": "https://archive.org/details/rationalisminpol00oake",
+          "note": "In copyright. Library catalog record. Not quoted."
+        }
+      ]
+    },
+    {
+      "id": "scruton",
+      "name": "Roger Scruton",
+      "years": "1944–2020",
+      "place": "Buslingthorpe, Lincolnshire",
+      "epithet": "Attachment to a home",
+      "dossier": "English philosopher of aesthetics and politics. The Meaning of Conservatism argues that conservatism is a politics of attachment to an existing home, not a universal program. How to Be a Conservative returns to culture, beauty, and the institutions of a free society. Both books are in copyright. These cards summarize them. They are not quotations.",
+      "tableId": "traditionalist",
+      "portrait": "images/scruton.svg",
+      "works": [
+        {
+          "title": "The Meaning of Conservatism",
+          "url": "https://archive.org/details/meaningofconserv00scru",
+          "note": "In copyright. Library catalog record. Not quoted."
+        },
+        {
+          "title": "How to Be a Conservative",
+          "url": "https://openlibrary.org/works/OL36033048W",
+          "note": "In copyright. Library catalog record. Not quoted."
+        }
+      ]
+    },
+    {
+      "id": "weaver",
+      "name": "Richard M. Weaver",
+      "years": "1910–1963",
+      "place": "Weaverville, North Carolina",
+      "epithet": "Ideas have a direction",
+      "dossier": "American rhetorician and traditionalist, teaching at the University of Chicago. Ideas Have Consequences argues that the modern West, having dropped a transcendent standard of truth, is left with opinion, sentiment, and a spoiled language. The book is in copyright. These cards summarize it and link a library record. They are not quotations. The property chapter is as close as this book comes to money and welfare: property as a metaphysical right, not a schedule of benefits.",
+      "tableId": "traditionalist",
+      "portrait": "images/weaver.svg",
+      "works": [
+        {
+          "title": "Ideas Have Consequences",
+          "url": "https://archive.org/details/ideashaveconsequ0000rich",
+          "note": "1948. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "chambers",
+      "name": "Whittaker Chambers",
+      "years": "1901–1961",
+      "place": "Philadelphia",
+      "epithet": "A witness against a faith",
+      "dossier": "American journalist and a former underground Communist. Witness is his account of that life, of the Hiss case, and of his conversion. It is in copyright. These cards summarize the book and link a library record. They are not quotations. He is not a monetary theorist. The card on prices and relief says only what the book does say: that a material answer is the wrong kind of answer.",
+      "tableId": "traditionalist",
+      "portrait": "images/chambers.svg",
+      "works": [
+        {
+          "title": "Witness",
+          "url": "https://archive.org/details/witnesscha00cham",
+          "note": "1952. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "strauss",
+      "name": "Leo Strauss",
+      "years": "1899–1973",
+      "place": "Kirchhain, Hesse",
+      "epithet": "Natural right above history",
+      "dossier": "Political philosopher who taught at the University of Chicago. Natural Right and History asks whether political judgment still has a standard above history and convention. The book is in copyright. These cards summarize it and link a library record. They are not quotations. The card on Locke and property is his reading of modern natural right. It is not a manual of inflation, budgets, or welfare administration, which this book does not provide.",
+      "tableId": "traditionalist",
+      "portrait": "images/strauss.svg",
+      "works": [
+        {
+          "title": "Natural Right and History",
+          "url": "https://archive.org/details/naturalrighthis00stra",
+          "note": "1953. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "mises",
+      "name": "Ludwig von Mises",
+      "years": "1881–1973",
+      "place": "Lviv",
+      "epithet": "Calculation, and human action",
+      "dossier": "Austrian economist. Human Action is his treatise on economics as the logic of purposeful action. The book is in copyright, so nothing here is quoted. The link is a library catalog record. Liberalism, in the older European sense, is the political companion.",
+      "tableId": "classical",
+      "portrait": "images/mises.svg",
+      "works": [
+        {
+          "title": "Human Action",
+          "url": "https://archive.org/details/humanactiontreat00vonm",
+          "note": "1949. In copyright. Posted by the Mises Institute with permission. Not quoted."
+        },
+        {
+          "title": "Liberalism: The Classical Tradition",
+          "url": "https://archive.org/details/liberalismclassi00vonm",
+          "note": "In copyright. Library catalog record. Not quoted."
+        }
+      ]
+    },
+    {
+      "id": "hayek",
+      "name": "F. A. Hayek",
+      "years": "1899–1992",
+      "place": "Vienna",
+      "epithet": "Knowledge no planner can collect",
+      "dossier": "Austrian and British economist, later at Chicago and Freiburg. The Road to Serfdom warns that central planning concentrates power. The Constitution of Liberty and the essay on the use of knowledge ask how a society can use knowledge that is scattered among millions of people. All of this is in copyright. These cards are summaries, not quotations.",
+      "tableId": "classical",
+      "portrait": "images/hayek.svg",
+      "works": [
+        {
+          "title": "The Road to Serfdom",
+          "url": "https://archive.org/details/roadtoserfdom0000frie_b9p8",
+          "note": "1944. In copyright. Library record."
+        },
+        {
+          "title": "The Constitution of Liberty",
+          "url": "https://archive.org/details/constitutionofli00frie",
+          "note": "In copyright. Library catalog record. Not quoted."
+        },
+        {
+          "title": "The Use of Knowledge in Society",
+          "url": "https://openlibrary.org/works/OL37313166W",
+          "note": "In copyright. Library catalog record. Not quoted."
+        }
+      ]
+    },
+    {
+      "id": "friedman",
+      "name": "Milton Friedman",
+      "years": "1912–2006",
+      "place": "Brooklyn",
+      "epithet": "Rules, vouchers, and a limited state",
+      "dossier": "American economist at the University of Chicago, and a Nobel laureate. Capitalism and Freedom argues that economic freedom is a condition of political freedom, and it proposes a state that sets rules rather than directing outcomes. The book is in copyright. These cards summarize it and link a library record. They are not quotations.",
+      "tableId": "classical",
+      "portrait": "images/friedman.svg",
+      "works": [
+        {
+          "title": "Capitalism and Freedom",
+          "url": "https://archive.org/details/capitalismfreedo0000frie",
+          "note": "1962. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "rothbard",
+      "name": "Murray Rothbard",
+      "years": "1926–1995",
+      "place": "Bronx",
+      "epithet": "No aggression, and a private order",
+      "dossier": "American economist and a founder of modern anarcho-capitalism. For a New Liberty sets out a political ethic in which aggression is forbidden and the services of the state are to be supplied privately. The book is in copyright. The book is in copyright. These cards summarize it and do not quote it. The link is a library catalog record.",
+      "tableId": "classical",
+      "portrait": "images/rothbard.svg",
+      "works": [
+        {
+          "title": "For a New Liberty",
+          "url": "https://archive.org/details/fornewlibertyl00roth",
+          "note": "In copyright. Library catalog record. Not quoted."
+        }
+      ]
+    },
+    {
+      "id": "rand",
+      "name": "Ayn Rand",
+      "years": "1905–1982",
+      "place": "Saint Petersburg",
+      "epithet": "Reason, rights, and no initiated force",
+      "dossier": "Novelist and philosopher. The Virtue of Selfishness collects essays in which she connects a morality of rational self-interest to a politics that forbids the initiation of force. The essays are in copyright. These cards summarize them and link the Ayn Rand Institute. They do not quote her sentences.",
+      "tableId": "classical",
+      "portrait": "images/rand.svg",
+      "works": [
+        {
+          "title": "The Virtue of Selfishness",
+          "url": "https://aynrand.org/novels/the-virtue-of-selfishness/",
+          "note": "1964. In copyright. Ayn Rand Institute record. Not quoted."
+        },
+        {
+          "title": "Philosophy: Who Needs It",
+          "url": "https://archive.org/details/philosophywhonee00rand",
+          "note": "1982. In copyright. Library record. The inflation essay is summarized, not quoted."
+        }
+      ]
+    },
+    {
+      "id": "rawls",
+      "name": "John Rawls",
+      "years": "1921–2002",
+      "place": "Baltimore",
+      "epithet": "Justice as fairness",
+      "dossier": "American political philosopher at Harvard. A Theory of Justice proposes that the principles of a just society are those free and equal persons would choose under a veil of ignorance. Political Liberalism later asks how such a society can be stable when citizens disagree about the good life. Both books are in copyright. These cards summarize them and link a library record. They are not quotations.",
+      "tableId": "modern",
+      "portrait": "images/rawls.svg",
+      "works": [
+        {
+          "title": "A Theory of Justice",
+          "url": "https://archive.org/details/theoryofjustice00rawlrich",
+          "note": "1971; revised edition 1999. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "berlin",
+      "name": "Isaiah Berlin",
+      "years": "1909–1997",
+      "place": "Riga",
+      "epithet": "Two liberties, and many goods",
+      "dossier": "Historian of ideas at Oxford. Two Concepts of Liberty, later collected in Four Essays on Liberty and in Liberty, distinguishes freedom from interference and freedom as self-mastery, and warns that the second can license coercion. The essay is in copyright. These cards summarize it and link a library record of Liberty. They are not quotations.",
+      "tableId": "modern",
+      "portrait": "images/berlin.svg",
+      "works": [
+        {
+          "title": "Liberty, incorporating Four Essays on Liberty",
+          "url": "https://archive.org/details/libertyincorpora0000berl",
+          "note": "Includes Two Concepts of Liberty, 1958. In copyright. Library record."
+        }
+      ]
+    },
+    {
+      "id": "sen",
+      "name": "Amartya Sen",
+      "years": "1933–",
+      "place": "Santiniketan",
+      "epithet": "Freedom as what a person can actually do",
+      "dossier": "Economist and philosopher, a Nobel laureate, and still living. Development as Freedom argues that development is the growth of real freedoms, and that famines are political as well as agricultural. The Idea of Justice asks how to compare injustices without a single perfect blueprint. His books are in copyright. These cards summarize them and link a library catalog. They are not quotations.",
+      "tableId": "modern",
+      "portrait": "images/sen.svg",
+      "works": [
+        {
+          "title": "Development as Freedom",
+          "url": "https://openlibrary.org/works/OL116534W",
+          "note": "1999. In copyright. Library catalog record. Not quoted."
+        },
+        {
+          "title": "The Idea of Justice",
+          "url": "https://archive.org/details/ideaofjustice0000sena",
+          "note": "2009. In copyright. Library catalog record. Not quoted."
+        }
+      ]
+    },
+    {
+      "id": "boethius",
+      "name": "Boethius",
+      "years": "c. 480–524",
+      "place": "Rome",
+      "epithet": "Happiness that fortune cannot keep",
+      "dossier": "Roman senator and Christian philosopher. The Consolation of Philosophy, written in prison and quoted here from a public-domain English translation, sets Philosophy to answer him on fortune, evil, and the happy life.",
+      "tableId": "christian",
+      "portrait": "images/boethius.svg",
+      "works": [
+        {
+          "title": "The Consolation of Philosophy",
+          "url": "https://www.gutenberg.org/ebooks/14328",
+          "note": "Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "kempis",
+      "name": "Thomas à Kempis",
+      "years": "1380–1471",
+      "place": "Kempen",
+      "epithet": "The life, not the library",
+      "dossier": "Augustinian canon at Mount St. Agnes. The Imitation of Christ, quoted from William Benham's public-domain translation, is a book of the interior life: humility, obedience, and the love of God set against reputation.",
+      "tableId": "christian",
+      "portrait": "images/kempis.svg",
+      "works": [
+        {
+          "title": "The Imitation of Christ",
+          "url": "https://www.gutenberg.org/ebooks/1653",
+          "note": "William Benham's translation. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "dante",
+      "name": "Dante Alighieri",
+      "years": "1265–1321",
+      "place": "Florence",
+      "epithet": "Love, justice, and the other world",
+      "dossier": "Florentine poet. The Divine Comedy is quoted from Henry Francis Cary's public-domain translation. The journey is a moral one: a dark wood, a gate that abandons hope, and a hell whose inscription names justice, power, wisdom, and love.",
+      "tableId": "christian",
+      "portrait": "images/dante.svg",
+      "works": [
+        {
+          "title": "The Divine Comedy",
+          "url": "https://www.gutenberg.org/ebooks/8800",
+          "note": "Henry Francis Cary's translation. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "pascal",
+      "name": "Blaise Pascal",
+      "years": "1623–1662",
+      "place": "Clermont-Ferrand",
+      "epithet": "The heart and the wager",
+      "dossier": "French mathematician and Jansenist. The Pensées, quoted from the public-domain English text on Project Gutenberg, are fragments on wretchedness, custom, justice, and the reasons of the heart. T. S. Eliot's later introduction to one printing is not quoted.",
+      "tableId": "christian",
+      "portrait": "images/pascal.svg",
+      "works": [
+        {
+          "title": "Pensées",
+          "url": "https://www.gutenberg.org/ebooks/18269",
+          "note": "Public-domain English translation. Project Gutenberg. The introduction by T. S. Eliot is not quoted."
+        }
+      ]
+    },
+    {
+      "id": "epictetus",
+      "name": "Epictetus",
+      "years": "c. 50–135",
+      "place": "Hierapolis",
+      "epithet": "What is in our power",
+      "dossier": "Stoic teacher, once enslaved, later teaching in Nicopolis. The Enchiridion is quoted from Thomas Wentworth Higginson's public-domain translation. It divides what is in our power from what is not.",
+      "tableId": "ancient",
+      "portrait": "images/epictetus.svg",
+      "works": [
+        {
+          "title": "The Enchiridion",
+          "url": "https://www.gutenberg.org/ebooks/45109",
+          "note": "Thomas Wentworth Higginson's translation. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Aurelius",
+      "years": "121–180",
+      "place": "Rome",
+      "epithet": "Born for society",
+      "dossier": "Roman emperor and Stoic. The Meditations, quoted from the public-domain English text on Project Gutenberg, are notes to himself on reason, justice, the gods, and a life fit for a creature born into society.",
+      "tableId": "ancient",
+      "portrait": "images/marcus.svg",
+      "works": [
+        {
+          "title": "Meditations",
+          "url": "https://www.gutenberg.org/ebooks/2680",
+          "note": "Public-domain English translation. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "arnold",
+      "name": "Matthew Arnold",
+      "years": "1822–1888",
+      "place": "Laleham",
+      "epithet": "Sweetness and light",
+      "dossier": "Poet, inspector of schools, and critic. Culture and Anarchy (1869) is quoted from the public-domain text. Culture, for him, is the study of perfection, turned against anarchy and against doing merely as one likes.",
+      "tableId": "victorian",
+      "portrait": "images/arnold.svg",
+      "works": [
+        {
+          "title": "Culture and Anarchy",
+          "url": "https://www.gutenberg.org/ebooks/4212",
+          "note": "1869. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "ruskin",
+      "name": "John Ruskin",
+      "years": "1819–1900",
+      "place": "London",
+      "epithet": "There is no wealth but life",
+      "dossier": "Critic of art and of political economy. Unto This Last, quoted from the public-domain text, argues that wealth is life, that labour is the matter of economy, and that a merchant's honour is not the same as a soldier's.",
+      "tableId": "victorian",
+      "portrait": "images/ruskin.svg",
+      "works": [
+        {
+          "title": "Unto This Last",
+          "url": "https://www.gutenberg.org/ebooks/36541",
+          "note": "Public domain. Project Gutenberg, with the other essays on political economy in that volume."
+        }
+      ]
+    },
+    {
+      "id": "carlyle",
+      "name": "Thomas Carlyle",
+      "years": "1795–1881",
+      "place": "Ecclefechan",
+      "epithet": "Find your work",
+      "dossier": "Scottish essayist and historian. Past and Present, quoted from the public-domain text, sets a gospel of work against a society whose only bond is cash payment.",
+      "tableId": "victorian",
+      "portrait": "images/carlyle.svg",
+      "works": [
+        {
+          "title": "Past and Present",
+          "url": "https://www.gutenberg.org/ebooks/26159",
+          "note": "Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "newman",
+      "name": "John Henry Newman",
+      "years": "1801–1890",
+      "place": "London",
+      "epithet": "Knowledge is not virtue",
+      "dossier": "Anglican priest, later a cardinal. The Idea of a University, quoted from the public-domain text of the Dublin discourses, separates knowledge from virtue and asks what a university owes to religion.",
+      "tableId": "victorian",
+      "portrait": "images/newman.svg",
+      "works": [
+        {
+          "title": "The Idea of a University",
+          "url": "https://www.gutenberg.org/ebooks/24526",
+          "note": "Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "morris",
+      "name": "William Morris",
+      "years": "1834–1896",
+      "place": "Walthamstow",
+      "epithet": "Fellowship, not mastery",
+      "dossier": "Designer, poet, and socialist. News from Nowhere, quoted from the public-domain text, is a story of a future in which mastery has given way to fellowship and necessary work is done in the open.",
+      "tableId": "victorian",
+      "portrait": "images/morris.svg",
+      "works": [
+        {
+          "title": "News from Nowhere",
+          "url": "https://www.gutenberg.org/ebooks/3261",
+          "note": "1890. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "pater",
+      "name": "Walter Pater",
+      "years": "1839–1894",
+      "place": "London",
+      "epithet": "The hard, gemlike flame",
+      "dossier": "Critic and Oxford don. The Renaissance: Studies in Art and Poetry is quoted from the public-domain text, including the conclusion on burning with a hard, gemlike flame, and his pages on medieval religion and the dignity of human nature.",
+      "tableId": "victorian",
+      "portrait": "images/pater.svg",
+      "works": [
+        {
+          "title": "The Renaissance",
+          "url": "https://www.gutenberg.org/ebooks/2398",
+          "note": "Studies in Art and Poetry. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "lucretius",
+      "name": "Lucretius",
+      "years": "c. 99–55 BCE",
+      "place": "Rome",
+      "epithet": "Nothing from nothing",
+      "dossier": "Roman Epicurean poet. On the Nature of Things is quoted from William Ellery Leonard's public-domain translation. He argues that nothing comes from nothing, that the fear of the gods grows where causes are unknown, and that neighbours first leagued together so as not to wrong or be wronged.",
+      "tableId": "ancient",
+      "portrait": "images/lucretius.svg",
+      "works": [
+        {
+          "title": "On the Nature of Things",
+          "url": "https://www.gutenberg.org/ebooks/785",
+          "note": "William Ellery Leonard's translation. Public domain. Project Gutenberg."
+        }
+      ]
+    },
+    {
+      "id": "confucius",
+      "name": "Confucius",
+      "years": "551–479 BC",
+      "place": "Lu",
+      "epithet": "Learning, government, and the superior man",
+      "dossier": "The Analects are quoted from James Legge's public-domain translation. This chair does not speak for the later Confucian school, and it does not sit with the Daoist chairs except on this Eastern table.",
+      "tableId": "eastern",
+      "portrait": "images/confucius.svg",
+      "works": [
+        {
+          "title": "Confucian Analects",
+          "url": "https://www.gutenberg.org/ebooks/4094",
+          "note": "Project Gutenberg ebook 4094, Chinese Classics, volume 1"
+        }
+      ]
+    },
+    {
+      "id": "mencius",
+      "name": "Mencius",
+      "years": "372–289 BC",
+      "place": "Zou",
+      "epithet": "Benevolence, righteousness, and the people",
+      "dossier": "The Sayings of Mencius are quoted from James Legge, as printed in Epiphanius Wilson's Chinese Literature of 1900. This file has Book I, King Hui of Liang. The contents mention Book V, and Books II, III, and IV are marked omitted. The Shi King in the same ebook is not his.",
+      "tableId": "eastern",
+      "portrait": "images/mencius.svg",
+      "works": [
+        {
+          "title": "The Sayings of Mencius",
+          "url": "https://www.gutenberg.org/ebooks/10056",
+          "note": "Project Gutenberg ebook 10056, in Epiphanius Wilson's Chinese Literature, 1900"
+        }
+      ]
+    },
+    {
+      "id": "zengzi",
+      "name": "Zengzi",
+      "years": "505–436 BC",
+      "place": "Lu",
+      "epithet": "The Classic of Filial Piety",
+      "dossier": "This chair holds the Classic of Filial Piety, the Hsiao Ching, in Ivan Chên's 1908 translation. It is a dialogue in which Confucius instructs his disciple Zengzi. A sentence that names Confucius is the classic's wording. The editors' introduction is not part of the book that is searched.",
+      "tableId": "eastern",
+      "portrait": "images/zengzi.svg",
+      "works": [
+        {
+          "title": "The Book of Filial Duty",
+          "url": "https://www.gutenberg.org/ebooks/75878",
+          "note": "Project Gutenberg ebook 75878, the same 1908 translation, cited for the disciple in the dialogue"
+        }
+      ]
+    },
+    {
+      "id": "laozi",
+      "name": "Laozi",
+      "years": "6th century BC",
+      "place": "Zhou",
+      "epithet": "The Tao Te Ching",
+      "dossier": "The Tao Teh King is quoted from James Legge's public-domain translation. The chair is the book tradition calls Laozi. It does not sit with the Confucian chairs except on this Eastern table.",
+      "tableId": "eastern",
+      "portrait": "images/laozi.svg",
+      "works": [
+        {
+          "title": "The Tao Teh King",
+          "url": "https://www.gutenberg.org/ebooks/216",
+          "note": "Project Gutenberg ebook 216"
+        }
+      ]
+    },
+    {
+      "id": "zhuangzi",
+      "name": "Zhuangzi",
+      "years": "4th century BC",
+      "place": "Song",
+      "epithet": "Leaving the horses their hoofs",
+      "dossier": "Chuang Tzu is quoted from Herbert A. Giles's 1889 translation. His introduction, the italic argument before each chapter, chapter XXXIII, and the index are not in the searched text. A one-line gloss of Giles's that is shorter than a passage is not a card.",
+      "tableId": "eastern",
+      "portrait": "images/zhuangzi.svg",
+      "works": [
+        {
+          "title": "Chuang Tzu",
+          "url": "https://www.gutenberg.org/ebooks/59709",
+          "note": "Project Gutenberg ebook 59709, Bernard Quaritch, London, 1889"
+        }
+      ]
+    },
+    {
+      "id": "buddha",
+      "name": "The Buddha",
+      "years": "5th century BC",
+      "place": "The Ganges plain",
+      "epithet": "Thought, virtue, and the path",
+      "dossier": "The Dhammapada is quoted from F. Max Müller's translation in the Sacred Books of the East. These are verses, not a later life of the Buddha. This chair does not speak for the Confucian or Daoist books.",
+      "tableId": "eastern",
+      "portrait": "images/buddha.svg",
+      "works": [
+        {
+          "title": "The Dhammapada",
+          "url": "https://www.gutenberg.org/ebooks/2017",
+          "note": "Project Gutenberg ebook 2017, from The Sacred Books of the East, volume X"
+        }
+      ]
+    },
+    {
+      "id": "hume",
+      "name": "David Hume",
+      "years": "1711–1776",
+      "place": "Edinburgh",
+      "epithet": "Passion, custom, and government",
+      "dossier": "The essays are Hume's own eighteenth-century English. Hannaford Bennett's biographical introduction is not in the searched text. This chair is the Enlightenment table only.",
+      "tableId": "enlightenment",
+      "portrait": "images/hume.svg",
+      "works": [
+        {
+          "title": "Essays",
+          "url": "https://www.gutenberg.org/ebooks/36120",
+          "note": "Project Gutenberg ebook 36120"
+        }
+      ]
+    },
+    {
+      "id": "rousseau",
+      "name": "Jean-Jacques Rousseau",
+      "years": "1712–1778",
+      "place": "Geneva",
+      "epithet": "The social compact",
+      "dossier": "The Social Contract and the Discourses are quoted from G. D. H. Cole's translation, the 1920 reprint of the 1913 Everyman edition. Cole's introduction is not in the searched text.",
+      "tableId": "enlightenment",
+      "portrait": "images/rousseau.svg",
+      "works": [
+        {
+          "title": "The Social Contract & Discourses",
+          "url": "https://www.gutenberg.org/ebooks/46333",
+          "note": "Project Gutenberg ebook 46333, Everyman's Library, the 1920 reprint of the 1913 translation"
+        }
+      ]
+    },
+    {
+      "id": "kant",
+      "name": "Immanuel Kant",
+      "years": "1724–1804",
+      "place": "Königsberg",
+      "epithet": "The moral law",
+      "dossier": "The Critique of Practical Reason, 1788, is quoted from Thomas Kingsmill Abbott's public-domain translation. The Groundwork is not this file.",
+      "tableId": "enlightenment",
+      "portrait": "images/kant.svg",
+      "works": [
+        {
+          "title": "The Critique of Practical Reason",
+          "url": "https://www.gutenberg.org/ebooks/5683",
+          "note": "Project Gutenberg ebook 5683"
+        }
+      ]
+    },
+    {
+      "id": "wollstonecraft",
+      "name": "Mary Wollstonecraft",
+      "years": "1759–1797",
+      "place": "London",
+      "epithet": "The rights of woman",
+      "dossier": "A Vindication of the Rights of Woman, 1792, is her own English. The biographical sketch in this ebook is not in the searched text.",
+      "tableId": "enlightenment",
+      "portrait": "images/wollstonecraft.svg",
+      "works": [
+        {
+          "title": "A Vindication of the Rights of Woman",
+          "url": "https://www.gutenberg.org/ebooks/3420",
+          "note": "Project Gutenberg ebook 3420"
+        }
+      ]
+    },
+    {
+      "id": "beccaria",
+      "name": "Cesare Beccaria",
+      "years": "1738–1794",
+      "place": "Milan",
+      "epithet": "Crimes and punishments",
+      "dossier": "On Crimes and Punishments is quoted from James Anson Farrer's 1880 translation. Farrer's own chapters on Beccaria's life are not in the searched text.",
+      "tableId": "enlightenment",
+      "portrait": "images/beccaria.svg",
+      "works": [
+        {
+          "title": "Of Crimes and Punishments",
+          "url": "https://www.gutenberg.org/ebooks/58700",
+          "note": "Project Gutenberg ebook 58700"
+        }
+      ]
+    },
+    {
+      "id": "voltaire",
+      "name": "Voltaire",
+      "years": "1694–1778",
+      "place": "Paris",
+      "epithet": "The philosophical dictionary",
+      "dossier": "A Philosophical Dictionary, volume 1, is quoted from William F. Fleming's translation in the 1901 Works of Voltaire. Only the articles from A through Apparition are searched. Later volumes are not in this index.",
+      "tableId": "enlightenment",
+      "portrait": "images/voltaire.svg",
+      "works": [
+        {
+          "title": "A Philosophical Dictionary, volume 1",
+          "url": "https://www.gutenberg.org/ebooks/35621",
+          "note": "Project Gutenberg ebook 35621, from The Works of Voltaire, E. R. DuMont, 1901"
+        }
+      ]
+    },
+    {
+      "id": "franklin",
+      "name": "Benjamin Franklin",
+      "years": "1706–1790",
+      "place": "Philadelphia",
+      "epithet": "Virtue practiced by the week",
+      "dossier": "The Autobiography and The Way to Wealth are his own English. The Way to Wealth is the 1758 preface as printed in 1810. The publisher's advertisements are not searched.",
+      "tableId": "founding",
+      "portrait": "images/franklin.svg",
+      "works": [
+        {
+          "title": "Autobiography of Benjamin Franklin",
+          "url": "https://www.gutenberg.org/ebooks/20203",
+          "note": "Project Gutenberg ebook 20203"
+        },
+        {
+          "title": "The Way to Wealth",
+          "url": "https://www.gutenberg.org/ebooks/43855",
+          "note": "Project Gutenberg ebook 43855, the 1810 Darton edition of Poor Richard Improved"
+        }
+      ]
+    },
+    {
+      "id": "paine",
+      "name": "Thomas Paine",
+      "years": "1737–1809",
+      "place": "Thetford",
+      "epithet": "Common sense and the rights of man",
+      "dossier": "Common Sense and Rights of Man are his own English. Conway's introduction before Rights of Man is not in the searched text. The Age of Reason is not this index.",
+      "tableId": "founding",
+      "portrait": "images/paine.svg",
+      "works": [
+        {
+          "title": "Common Sense",
+          "url": "https://www.gutenberg.org/ebooks/147",
+          "note": "Project Gutenberg ebook 147"
+        },
+        {
+          "title": "Rights of Man",
+          "url": "https://www.gutenberg.org/ebooks/3742",
+          "note": "Project Gutenberg ebook 3742, Writings, volume 2, edited by Moncure Daniel Conway"
+        }
+      ]
+    },
+    {
+      "id": "jefferson",
+      "name": "Thomas Jefferson",
+      "years": "1743–1826",
+      "place": "Virginia",
+      "epithet": "Rights, country, and the people",
+      "dossier": "The memoir and the letters in volume 1 of the 1829 Randolph edition are his papers. Indexing begins at the memoir of 6 January 1821. The editor's preface is not searched.",
+      "tableId": "founding",
+      "portrait": "images/jefferson.svg",
+      "works": [
+        {
+          "title": "Memoir, Correspondence, and Miscellanies, volume 1",
+          "url": "https://www.gutenberg.org/ebooks/16781",
+          "note": "Project Gutenberg ebook 16781, the 1829 Randolph edition"
+        }
+      ]
+    },
+    {
+      "id": "hamilton",
+      "name": "Alexander Hamilton",
+      "years": "1755–1804",
+      "place": "New York",
+      "epithet": "Reflection and choice",
+      "dossier": "Only the Federalist papers that this Gutenberg text labels HAMILTON are searched. Jay's papers, Madison's papers, and the three labeled MADISON, with HAMILTON are not in this index.",
+      "tableId": "founding",
+      "portrait": "images/hamilton.svg",
+      "works": [
+        {
+          "title": "The Federalist Papers",
+          "url": "https://www.gutenberg.org/ebooks/1404",
+          "note": "Project Gutenberg ebook 1404, papers this edition attributes to Hamilton alone"
+        }
+      ]
+    },
+    {
+      "id": "madison",
+      "name": "James Madison",
+      "years": "1751–1836",
+      "place": "Virginia",
+      "epithet": "Faction, and the people as principals",
+      "dossier": "Only the Federalist papers that this Gutenberg text labels MADISON are searched. The three papers labeled MADISON, with HAMILTON are in neither index.",
+      "tableId": "founding",
+      "portrait": "images/madison.svg",
+      "works": [
+        {
+          "title": "The Federalist Papers",
+          "url": "https://www.gutenberg.org/ebooks/1404",
+          "note": "Project Gutenberg ebook 1404, papers this edition attributes to Madison alone"
+        }
+      ]
+    },
+    {
+      "id": "washington",
+      "name": "George Washington",
+      "years": "1732–1799",
+      "place": "Virginia",
+      "epithet": "Duty, morality, and the Union",
+      "dossier": "The Farewell Address of 17 September 1796 is quoted from Richardson's compilation of the messages of the presidents. The biographical sketch and the earlier messages in that volume are not searched.",
+      "tableId": "founding",
+      "portrait": "images/washington.svg",
+      "works": [
+        {
+          "title": "Farewell Address",
+          "url": "https://www.gutenberg.org/ebooks/11314",
+          "note": "Project Gutenberg ebook 11314, in Messages and Papers of the Presidents, volume 1, part 1, edited by James D. Richardson"
+        }
+      ]
+    }
+  ]
+}
