@@ -188,6 +188,41 @@
     return response.json();
   }
 
+  function shelfCovers(shelf, tables) {
+    const have = new Set(((shelf && shelf.thinkers) || []).map((row) => row && row.id).filter(Boolean));
+    return (tables.thinkers || []).every((id) => have.has(String(id)));
+  }
+
+  function nightsCover(index, nights) {
+    const have = new Set(((index && index.nights) || []).map((row) => row && row.date).filter(Boolean));
+    return (nights || []).every((entry) => !entry || !entry.file || have.has(entry.date));
+  }
+
+  async function loadShelfAndNights(tables, nights) {
+    try {
+      const [shelf, nightIndex] = await Promise.all([
+        loadJson("data/thinkers-index.json"),
+        loadJson("docket/thinkers-nights.json")
+      ]);
+      if (!shelfCovers(shelf, tables) || !nightsCover(nightIndex, nights)) throw new Error("stale thinkers index");
+      return { thinkers: shelf.thinkers || [], records: nightIndex.nights || [] };
+    } catch (err) {
+      const ids = (tables.thinkers || []).filter((id) => /^[A-Za-z0-9-]+$/.test(String(id)));
+      const thinkers = (await Promise.all(ids.map((id) => loadJson(`data/thinkers/${id}.json`).catch(() => null)))).filter(Boolean);
+      const records = (await Promise.all(nights.map(async (entry) => {
+        const file = safeFile(entry.file);
+        if (!file) return null;
+        try {
+          const night = await loadJson(`docket/${file}`);
+          return { date: entry.date, label: entry.label || (night && night.date_long) || entry.date, night };
+        } catch (loadErr) {
+          return null;
+        }
+      }))).filter(Boolean);
+      return { thinkers, records };
+    }
+  }
+
   async function boot() {
     const stored = (() => { try { return localStorage.getItem("athenaeum.theme"); } catch (err) { return null; } })();
     const prefer = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
@@ -201,23 +236,12 @@
       loadJson("docket/archive.json").catch(() => ({ nights: [] })),
       loadJson("docket/agreements.json")
     ]);
-    const ids = (tables.thinkers || []).filter((id) => /^[A-Za-z0-9-]+$/.test(String(id)));
-    const thinkerFiles = (await Promise.all(ids.map((id) => loadJson(`data/thinkers/${id}.json`).catch(() => null)))).filter(Boolean);
     const nights = D.openableNights(index.nights || [], (archive && archive.nights) || []);
-    const records = (await Promise.all(nights.map(async (entry) => {
-      const file = safeFile(entry.file);
-      if (!file) return null;
-      try {
-        const night = await loadJson(`docket/${file}`);
-        return { date: entry.date, label: entry.label || (night && night.date_long) || entry.date, night };
-      } catch (err) {
-        return null;
-      }
-    }))).filter(Boolean);
+    const loaded = await loadShelfAndNights(tables, nights);
     state.model = T.assemble({
       tables,
-      thinkers: thinkerFiles,
-      records,
+      thinkers: loaded.thinkers,
+      records: loaded.records,
       agreementRows: (agreements && agreements.discussions) || []
     });
     fillFilters();

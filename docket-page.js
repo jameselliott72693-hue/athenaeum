@@ -2,7 +2,7 @@
   const D = window.AthenaeumDocket;
   let ratingsCtl = null;
   const $ = (id) => document.getElementById(id);
-  const state = { nights: [], openable: [], archiveNights: [], night: null, report: null, entry: null, timers: {}, read: {}, ratings: { version: 1, ratings: {} }, unknown: "", fileNote: "", spaceTurn: false, agreements: {}, agreementRows: [], catalog: null, chair: "", encounters: null };
+  const state = { nights: [], openable: [], archiveNights: [], night: null, report: null, entry: null, timers: {}, read: {}, ratings: { version: 1, ratings: {} }, unknown: "", fileNote: "", spaceTurn: false, agreements: {}, agreementRows: [], catalog: null, searchCatalog: null, chair: "", encounters: null };
   let searchTimer = 0;
   let requestSeq = 0;
   let encountersPromise = null;
@@ -332,6 +332,28 @@
     return rows;
   }
 
+  function searchIndexCovers(rows) {
+    const have = new Set((rows || []).map((row) => row && row.date).filter(Boolean));
+    return (state.nights || []).every((night) => night && night.date && have.has(night.date));
+  }
+
+  async function loadSearchCatalog() {
+    if (state.searchCatalog) return state.searchCatalog;
+    try {
+      const response = await fetch("docket/search-index.json");
+      if (!response.ok) throw new Error("missing search index");
+      const data = await response.json();
+      const rows = (data && data.nights) || [];
+      if (!searchIndexCovers(rows)) throw new Error("stale search index");
+      state.searchCatalog = rows;
+      return rows;
+    } catch (err) {
+      const rows = await loadCatalog();
+      state.searchCatalog = rows;
+      return rows;
+    }
+  }
+
   async function runSearch(value) {
     const status = $("docket-search-status");
     const host = $("docket-search-results");
@@ -343,7 +365,7 @@
       return;
     }
     if (status) status.textContent = "Searching the live nights.";
-    const catalog = await loadCatalog();
+    const catalog = await loadSearchCatalog();
     if (!input || input.value.trim() !== query) return;
     const results = D.searchNights(catalog, query);
     if (host) host.innerHTML = D.searchResultHtml(results);
